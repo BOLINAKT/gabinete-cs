@@ -170582,14 +170582,77 @@ DACH CS Masters/Season 6/Division 3,C,2026-11-15 15:00,austrian force,kanngu bla
 DACH CS Masters/Season 6/Division 3,C,2026-11-15 18:15,huskies esport academy,austrian force,1,Mirage,13,6,ct,1,0,
 DACH CS Masters/Season 6/Division 3,C,2026-11-15 18:15,huskies esport academy,austrian force,2,Anubis,10,13,t,2,0,
 DACH CS Masters/Season 6/Division 3,C,2026-11-15 18:15,huskies esport academy,austrian force,3,Ancient,6,13,t,2,0,
-XPrime/Championship Series/2,C,2026-11-27 13:00,evermore (ukrainian team),next up,1,Ancient,13,11,ct,1,0,
-XPrime/Championship Series/2,C,2026-11-27 13:00,evermore (ukrainian team),next up,2,Dust II,13,9,t,1,0,
-XPrime/Championship Series/2,C,2026-11-27 19:00,svinjokolj,fraternity (latvian team),1,Inferno,1,13,ct,2,0,
-XPrime/Championship Series/2,C,2026-11-27 19:00,svinjokolj,fraternity (latvian team),2,Dust II,1,13,t,2,0,
-XPrime/Championship Series/2,C,2026-11-27 16:00,eyeforeye,checkmom,1,Inferno,13,3,ct,1,0,
-XPrime/Championship Series/2,C,2026-11-27 16:00,eyeforeye,checkmom,2,Dust II,13,5,ct,1,0,
-XPrime/Championship Series/2,C,2026-11-27 21:00,bangaranga,rainmakerz,1,Dust II,13,5,ct,1,0,
-XPrime/Championship Series/2,C,2026-11-27 21:00,bangaranga,rainmakerz,2,Inferno,13,8,t,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-15 18:00,axorfy,9z academy,1,Ancient,13,6,t,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-15 18:00,axorfy,9z academy,2,Mirage,13,9,ct,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-14 20:45,streetdogs,meia noite,1,Dust II,5,13,ct,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-14 20:45,streetdogs,meia noite,2,Mirage,3,13,t,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-15 20:45,borracheiros,mira,1,Ancient,13,4,ct,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-15 20:45,borracheiros,mira,2,Mirage,4,13,t,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-15 20:45,borracheiros,mira,3,Anubis,4,13,ct,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-14 20:45,alka,arroba,1,Dust II,13,9,t,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-14 20:45,alka,arroba,2,Mirage,13,4,ct,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-15 18:00,red canids academy,los ninos,1,Ancient,9,13,ct,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-15 18:00,red canids academy,los ninos,2,Cache,15,19,t,2,2,
+CCT/2026/South America/Challengers 4,C,2026-11-15 20:45,quintessencia,disfarcados,1,Cache,13,16,t,2,1,
+CCT/2026/South America/Challengers 4,C,2026-11-15 20:45,quintessencia,disfarcados,2,Ancient,11,13,ct,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-14 18:00,pain.a,underworld,1,Inferno,13,4,ct,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-14 18:00,pain.a,underworld,2,Mirage,13,4,t,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-16 20:45,mira,rush gaming,1,Dust II,8,13,ct,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-16 20:45,mira,rush gaming,2,Mirage,4,13,t,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-17 20:45,alka,los ninos,1,Dust II,13,11,t,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-17 20:45,alka,los ninos,2,Ancient,13,9,ct,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-17 21:00,disfarcados,pain.a,1,Mirage,9,13,ct,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-17 21:00,disfarcados,pain.a,2,Inferno,13,11,t,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-17 21:00,disfarcados,pain.a,3,Dust II,8,13,ct,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-19 20:45,meia noite,rush gaming,1,Dust II,13,6,ct,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-19 20:45,meia noite,rush gaming,2,Inferno,13,6,t,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-19 20:45,alka,pain.a,1,Mirage,13,3,ct,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-19 20:45,alka,pain.a,2,Nuke,13,9,t,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-21 18:00,meia noite,alka,1,Mirage,13,8,ct,1,0,2400740
+CCT/2026/South America/Challengers 4,C,2026-11-21 18:00,meia noite,alka,2,Nuke,13,16,t,2,1,2400740
+CCT/2026/South America/Challengers 4,C,2026-11-21 18:00,meia noite,alka,3,Dust II,7,13,ct,2,0,2400740
+CCT/2026/South America/Challengers 4,C,2026-11-16 18:00,9z academy,streetdogs,1,Mirage,13,10,ct,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-16 18:00,9z academy,streetdogs,2,Ancient,13,16,t,2,1,
+CCT/2026/South America/Challengers 4,C,2026-11-16 18:00,9z academy,streetdogs,3,Dust II,16,12,t,1,1,
+CCT/2026/South America/Challengers 4,C,2026-11-17 18:00,arroba,red canids academy,1,Ancient,6,13,ct,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-17 18:00,arroba,red canids academy,2,Dust II,13,6,t,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-17 18:00,arroba,red canids academy,3,Mirage,13,11,ct,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-17 18:00,quintessencia,underworld,1,Cache,13,10,t,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-17 18:00,quintessencia,underworld,2,Dust II,4,13,ct,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-17 18:00,quintessencia,underworld,3,Inferno,10,13,ct,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-18 20:45,disfarcados,9z.a,1,Mirage,8,13,ct,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-18 20:45,disfarcados,9z.a,2,Cache,5,12,t,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-18 18:00,los ninos,borracheiros,1,Inferno,13,5,t,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-18 18:00,los ninos,borracheiros,2,Ancient,13,5,ct,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-18 18:00,mira,arroba,1,Mirage,13,1,ct,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-18 18:00,mira,arroba,2,Anubis,13,9,t,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-19 18:00,9z.a,los ninos,1,Dust II,7,13,t,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-19 18:00,9z.a,los ninos,2,Inferno,4,13,ct,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-19 18:00,mira,underworld,1,Dust II,13,1,ct,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-19 18:00,mira,underworld,2,Ancient,13,7,t,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-20 18:00,pain.a,los ninos,1,Anubis,13,16,ct,2,1,
+CCT/2026/South America/Challengers 4,C,2026-11-20 18:00,pain.a,los ninos,2,Inferno,10,13,ct,2,0,
+CCT/2026/South America/Challengers 4,C,2026-11-20 20:45,rush gaming,mira,1,Ancient,13,7,ct,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-20 20:45,rush gaming,mira,2,Dust II,13,11,t,1,0,
+CCT/2026/South America/Challengers 4,C,2026-11-21 20:55,los ninos,rush gaming,1,Ancient,13,6,t,1,0,2400741
+CCT/2026/South America/Challengers 4,C,2026-11-21 20:55,los ninos,rush gaming,2,Dust II,3,13,ct,2,0,2400741
+CCT/2026/South America/Challengers 4,C,2026-11-21 20:55,los ninos,rush gaming,3,Nuke,11,13,ct,2,0,2400741
+CCT/2026/South America/Challengers 4,C,2026-11-22 18:00,meia noite,rush gaming,1,Dust II,19,15,ct,1,2,2400753
+CCT/2026/South America/Challengers 4,C,2026-11-22 18:00,meia noite,rush gaming,2,Inferno,1,13,t,2,0,2400753
+CCT/2026/South America/Challengers 4,C,2026-11-22 18:00,meia noite,rush gaming,3,Mirage,2,13,t,2,0,2400753
+CCT/2026/South America/Challengers 4,C,2026-11-22 21:25,alka,rush gaming,1,Dust II,13,8,ct,1,0,2400754
+CCT/2026/South America/Challengers 4,C,2026-11-22 21:25,alka,rush gaming,2,Nuke,2,13,t,2,0,2400754
+CCT/2026/South America/Challengers 4,C,2026-11-22 21:25,alka,rush gaming,3,Cache,4,13,t,2,0,2400754
+XPrime/Championship Series/2,C,2026-11-27 12:00,evermore (ukrainian team),next up,1,Ancient,13,11,ct,1,0,
+XPrime/Championship Series/2,C,2026-11-27 12:00,evermore (ukrainian team),next up,2,Dust II,13,9,t,1,0,
+XPrime/Championship Series/2,C,2026-11-27 18:00,svinjokolj,fraternity (latvian team),1,Inferno,1,13,ct,2,0,
+XPrime/Championship Series/2,C,2026-11-27 18:00,svinjokolj,fraternity (latvian team),2,Dust II,1,13,t,2,0,
+XPrime/Championship Series/2,C,2026-11-27 15:00,eyeforeye,checkmom,1,Inferno,13,3,ct,1,0,
+XPrime/Championship Series/2,C,2026-11-27 15:00,eyeforeye,checkmom,2,Dust II,13,5,ct,1,0,
+XPrime/Championship Series/2,C,2026-11-27 20:00,bangaranga,rainmakerz,1,Dust II,13,5,ct,1,0,
+XPrime/Championship Series/2,C,2026-11-27 20:00,bangaranga,rainmakerz,2,Inferno,13,8,t,1,0,
+XPrime/Championship Series/2,C,2026-11-28 15:00,evermore (ukrainian team),fraternity (latvian team),1,Nuke,13,2,ct,1,0,
+XPrime/Championship Series/2,C,2026-11-28 15:00,evermore (ukrainian team),fraternity (latvian team),2,Dust II,13,11,t,1,0,
 CCT/2026/Europe/Series 15,B,2026-11-25 13:00,butterfly,lunacy team,1,Nuke,13,10,t,1,0,2400654
 CCT/2026/Europe/Series 15,B,2026-11-25 13:00,butterfly,lunacy team,2,Dust II,11,13,ct,2,0,2400654
 CCT/2026/Europe/Series 15,B,2026-11-25 13:00,butterfly,lunacy team,3,Ancient,10,13,t,2,0,2400654
@@ -170609,13 +170672,18 @@ CCT/2026/Europe/Series 15,B,2026-11-26 16:15,baks,npg,2,Cache,13,11,t,1,0,240065
 CCT/2026/Europe/Series 15,B,2026-11-26 19:45,lir,spirit academy,1,Ancient,13,5,ct,1,0,2400660
 CCT/2026/Europe/Series 15,B,2026-11-26 19:45,lir,spirit academy,2,Mirage,7,13,ct,2,0,2400660
 CCT/2026/Europe/Series 15,B,2026-11-26 19:45,lir,spirit academy,3,Anubis,5,13,t,2,0,2400660
+CCT/2026/Europe/Series 15,B,2026-11-28 10:00,forze reload,leo team,1,Cache,13,8,t,1,0,2400665
+CCT/2026/Europe/Series 15,B,2026-11-28 10:00,forze reload,leo team,2,Nuke,8,13,ct,2,0,2400665
+CCT/2026/Europe/Series 15,B,2026-11-28 10:00,forze reload,leo team,3,Ancient,11,13,t,2,0,2400665
+CCT/2026/Europe/Series 15,B,2026-11-28 13:20,team aces,lunacy team,1,Dust II,9,13,t,2,0,2400666
+CCT/2026/Europe/Series 15,B,2026-11-28 13:20,team aces,lunacy team,2,Mirage,4,13,ct,2,0,2400666
 CCT/2026/Europe/Series 15,B,2026-11-27 13:00,lir,drama.rs,1,Ancient,13,9,ct,1,0,2400662
 CCT/2026/Europe/Series 15,B,2026-11-27 13:00,lir,drama.rs,2,Mirage,13,8,t,1,0,2400662
 CCT/2026/Europe/Series 15,B,2026-11-27 16:00,npg,xmeta,1,Cache,13,6,t,1,0,2400663
 CCT/2026/Europe/Series 15,B,2026-11-27 16:00,npg,xmeta,2,Mirage,3,13,ct,2,0,2400663
 CCT/2026/Europe/Series 15,B,2026-11-27 16:00,npg,xmeta,3,Ancient,10,13,ct,2,0,2400663
-CCT/2026/Europe/Series 15,B,2026-11-27 19:00,ex-butterfly),maybe.ua,1,Mirage,13,8,ct,1,0,2400664
-CCT/2026/Europe/Series 15,B,2026-11-27 19:00,ex-butterfly),maybe.ua,2,Nuke,13,8,t,1,0,2400664
+CCT/2026/Europe/Series 15,B,2026-11-27 19:00,ex-butterfly,maybe.ua,1,Mirage,13,8,ct,1,0,2400664
+CCT/2026/Europe/Series 15,B,2026-11-27 19:00,ex-butterfly,maybe.ua,2,Nuke,13,8,t,1,0,2400664
 CCT/2026/Europe/Series 16/Play-In,C,2026-11-25 10:00,spirit academy,quintessence,1,Dust II,13,2,t,1,0,2400798
 CCT/2026/Europe/Series 16/Play-In,C,2026-11-25 10:00,spirit academy,quintessence,2,Cache,13,11,ct,1,0,2400798
 CCT/2026/Europe/Series 16/Play-In,C,2026-11-25 13:00,saw youngsters,noir verse,1,Anubis,19,16,t,1,2,2400799
@@ -170703,6 +170771,15 @@ PGL/2026/Singapore/Stage 2,S,2026-11-28 13:10,astralis,imp,1,Inferno,13,9,ct,1,0
 PGL/2026/Singapore/Stage 2,S,2026-11-28 14:15,g2,tl,1,Mirage,13,8,ct,1,0,2400586
 PGL/2026/Singapore/Stage 2,S,2026-11-28 14:15,1w,ef,1,Cache,13,10,t,1,0,2400587
 PGL/2026/Singapore/Stage 2,S,2026-11-28 15:20,navi,pvision,1,Ancient,13,10,ct,1,0,2400588
+PGL/2026/Singapore/Stage 2,S,2026-11-28 15:25,mibr,100t,1,Cache,11,13,ct,2,0,2400589
+PGL/2026/Singapore/Stage 2,S,2026-11-28 17:25,g2,nip,1,Ancient,13,10,ct,1,0,2400590
+PGL/2026/Singapore/Stage 2,S,2026-11-28 18:30,1w,mongolz,1,Mirage,13,10,ct,1,0,2400592
+PGL/2026/Singapore/Stage 2,S,2026-11-28 19:40,fut,100t,1,Cache,13,8,ct,1,0,2400594
+PGL/2026/Singapore/Stage 2,S,2026-11-28 20:45,navi,astralis,1,Ancient,11,13,ct,2,0,2400596
+PGL/2026/Singapore/Stage 2,S,2026-11-28 17:25,nemiga,lvg,1,Ancient,13,1,ct,1,0,2400591
+PGL/2026/Singapore/Stage 2,S,2026-11-28 18:15,tl,ef,1,Anubis,19,17,t,1,2,2400593
+PGL/2026/Singapore/Stage 2,S,2026-11-28 20:00,mibr,imp,1,Mirage,16,14,ct,1,1,2400595
+PGL/2026/Singapore/Stage 2,S,2026-11-28 21:30,fq,pvision,1,Inferno,16,14,ct,1,1,2400597
 CyberClash/Women,C,2026-11-23 16:00,ozempeek,needachance,1,Ancient,13,10,t,1,0,
 CyberClash/Women,C,2026-11-23 16:00,ozempeek,needachance,2,Cache,13,2,ct,1,0,
 CyberClash/Women,C,2026-11-24 16:00,ec2-dw,desperategirls,1,Cache,13,10,t,1,0,
@@ -170726,6 +170803,8 @@ CyberClash/Women,C,2026-11-26 19:00,overpeek,idk (female team),2,Mirage,10,13,ct
 CyberClash/Women,C,2026-11-27 16:00,overpeek,el macaron,1,Dust II,13,9,t,1,0,
 CyberClash/Women,C,2026-11-27 16:00,overpeek,el macaron,2,Ancient,10,13,ct,2,0,
 CyberClash/Women,C,2026-11-27 16:00,overpeek,el macaron,3,Cache,6,13,t,2,0,
+CyberClash/Women,C,2026-11-28 16:00,ozempeek,el macaron,1,Ancient,13,6,ct,1,0,2400896
+CyberClash/Women,C,2026-11-28 16:00,ozempeek,el macaron,2,Dust II,13,6,t,1,0,2400896
 European Pro League/Series 11/Play-In,C,2026-11-23 10:00,sokerorg,bebop,1,Mirage,6,13,t,2,0,
 European Pro League/Series 11/Play-In,C,2026-11-23 10:00,sokerorg,bebop,2,Dust II,13,6,ct,1,0,
 European Pro League/Series 11/Play-In,C,2026-11-23 10:00,sokerorg,bebop,3,Anubis,11,13,t,2,0,
@@ -170738,6 +170817,8 @@ European Pro League/Series 11/Play-In,C,2026-11-24 10:00,masonic,ex-sashi academ
 European Pro League/Series 11/Play-In,C,2026-11-24 10:00,masonic,ex-sashi academy,2,Nuke,13,11,t,1,0,
 European Pro League/Series 11/Play-In,C,2026-11-24 12:30,donstu,fortress,1,Cache,13,10,ct,1,0,
 European Pro League/Series 11/Play-In,C,2026-11-24 12:30,donstu,fortress,2,Anubis,13,7,t,1,0,
+European Pro League/Series 11/Play-In,C,2026-11-28 10:00,ex-sashi academy,fortress,1,Anubis,10,13,t,2,0,
+European Pro League/Series 11/Play-In,C,2026-11-28 10:00,ex-sashi academy,fortress,2,Cache,8,13,ct,2,0,
 European Pro League/Series 11/Play-In,C,2026-11-25 10:00,maybe.ua,glitch agency,1,Cache,8,13,ct,2,0,
 European Pro League/Series 11/Play-In,C,2026-11-25 10:00,maybe.ua,glitch agency,2,Anubis,16,14,t,1,1,
 European Pro League/Series 11/Play-In,C,2026-11-25 10:00,maybe.ua,glitch agency,3,Dust II,6,13,ct,2,0,
@@ -170763,9 +170844,14 @@ United21/Season 59,C,2026-11-24 12:30,ic academy,passion academy,2,Ancient,13,2,
 United21/Season 59,C,2026-11-24 15:00,infinite talent,tcgg,1,Mirage,9,13,t,2,0,
 United21/Season 59,C,2026-11-24 15:00,infinite talent,tcgg,2,Dust II,13,10,ct,1,0,
 United21/Season 59,C,2026-11-24 15:00,infinite talent,tcgg,3,Ancient,11,13,ct,2,0,
-United21/Season 59,C,2026-11-25 10:00,the prodigies,eac,1,Inferno,3,13,ct,2,0,
-United21/Season 59,C,2026-11-25 10:00,the prodigies,eac,2,Mirage,13,7,t,1,0,
-United21/Season 59,C,2026-11-25 10:00,the prodigies,eac,3,Anubis,13,7,t,1,0,
+United21/Season 59,C,2026-11-28 10:00,ic academy,tcgg,1,Anubis,13,5,ct,1,0,
+United21/Season 59,C,2026-11-28 10:00,ic academy,tcgg,2,Cache,13,2,ct,1,0,
+United21/Season 59,C,2026-11-28 12:30,passion academy,infinite talent,1,Ancient,13,7,t,1,0,
+United21/Season 59,C,2026-11-28 12:30,passion academy,infinite talent,2,Dust II,10,13,ct,2,0,
+United21/Season 59,C,2026-11-28 12:30,passion academy,infinite talent,3,Mirage,13,7,t,1,0,
+United21/Season 59,C,2026-11-25 10:00,prodigies (czech team),eac,1,Inferno,3,13,ct,2,0,
+United21/Season 59,C,2026-11-25 10:00,prodigies (czech team),eac,2,Mirage,13,7,t,1,0,
+United21/Season 59,C,2026-11-25 10:00,prodigies (czech team),eac,3,Anubis,13,7,t,1,0,
 United21/Season 59,C,2026-11-26 12:55,wraith pcific,bad beavers,1,Inferno,13,7,t,1,0,
 United21/Season 59,C,2026-11-26 12:55,wraith pcific,bad beavers,2,Anubis,13,11,ct,1,0,
 United21/Season 59,C,2026-11-26 15:00,navi jr,wopa,1,Mirage,13,2,t,1,0,
@@ -171195,8 +171281,8 @@ Esports Mediterranean Games/2026,C,2026-11-23 20:00,kosovo,slovenia,1,Dust II,13
 Esports Mediterranean Games/2026,C,2026-11-23 20:00,kosovo,slovenia,2,Anubis,13,8,t,1,0,
 Esports Mediterranean Games/2026,C,2026-11-21 20:30,tunisia,lebanon,1,Dust II,12,16,ct,2,1,
 Esports Mediterranean Games/2026,C,2026-11-21 20:30,tunisia,lebanon,2,Inferno,1,13,t,2,0,
-Esports Mediterranean Games/2026,C,2026-11-27 22:30,serbia,portugal,1,Mirage,13,3,t,1,0,
-Esports Mediterranean Games/2026,C,2026-11-27 22:30,serbia,portugal,2,Ancient,13,4,ct,1,0,
+Esports Mediterranean Games/2026,C,2026-11-27 22:00,serbia,portugal,1,Mirage,13,3,t,1,0,
+Esports Mediterranean Games/2026,C,2026-11-27 22:00,serbia,portugal,2,Ancient,13,4,ct,1,0,
 Esports Mediterranean Games/2026,C,2026-11-27 20:00,kosovo,lebanon,1,Dust II,16,14,ct,1,1,
 Esports Mediterranean Games/2026,C,2026-11-27 20:00,kosovo,lebanon,2,Mirage,13,6,t,1,0,
 Fiesta Series/4,C,2026-11-17 13:00,misa,evermore.ua,1,Dust II,4,13,ct,2,0,
@@ -171263,6 +171349,11 @@ Fiesta Series/4,C,2026-11-26 13:00,quazar,infurity,1,Inferno,13,10,t,1,0,2400881
 Fiesta Series/4,C,2026-11-26 13:00,quazar,infurity,2,Cache,19,16,t,1,2,2400881
 Fiesta Series/4,C,2026-11-26 16:00,forze reload,morrow esports,1,Ancient,13,9,t,1,0,2400882
 Fiesta Series/4,C,2026-11-26 16:00,forze reload,morrow esports,2,Cache,16,12,t,1,1,2400882
+Fiesta Series/4,C,2026-11-28 13:00,rune eaters,ex-inox,1,Dust II,13,4,t,1,0,2400901
+Fiesta Series/4,C,2026-11-28 13:00,rune eaters,ex-inox,2,Inferno,11,13,ct,2,0,2400901
+Fiesta Series/4,C,2026-11-28 13:00,rune eaters,ex-inox,3,Ancient,11,13,t,2,0,2400901
+Fiesta Series/4,C,2026-11-28 10:00,kamui,quazar,1,Mirage,11,13,ct,2,0,2400900
+Fiesta Series/4,C,2026-11-28 10:00,kamui,quazar,2,Anubis,11,13,t,2,0,2400900
 Fiesta Series/4/Qualifier,C,2026-11-13 16:00,revise,esuba,1,Inferno,0,1,ct,2,0,
 Fiesta Series/4/Qualifier,C,2026-11-13 16:00,revise,esuba,2,Ancient,16,19,t,2,2,
 Fiesta Series/4/Qualifier,C,2026-11-13 19:00,kamui,aurora yb,1,Mirage,13,11,t,1,0,
@@ -171343,64 +171434,3 @@ PLAYzone/RUSH Brno/2026,B,2026-11-21 19:50,bbl,sinners,3,Cache,15,19,t,2,2,24005
 PLAYzone/RUSH Brno/2026,B,2026-11-22 17:30,nv,sinners,1,Ancient,13,8,ct,1,0,2400530
 PLAYzone/RUSH Brno/2026,B,2026-11-22 17:30,nv,sinners,2,Nuke,2,13,t,2,0,2400530
 PLAYzone/RUSH Brno/2026,B,2026-11-22 17:30,nv,sinners,3,Dust II,11,13,ct,2,0,2400530
-CCT/2026/South America/Challengers 4,C,2026-11-15 18:00,axorfy,9z academy,1,Ancient,13,6,t,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-15 18:00,axorfy,9z academy,2,Mirage,13,9,ct,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-14 20:45,streetdogs,meia noite,1,Dust II,5,13,ct,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-14 20:45,streetdogs,meia noite,2,Mirage,3,13,t,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-15 20:45,borracheiros,mira,1,Ancient,13,4,ct,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-15 20:45,borracheiros,mira,2,Mirage,4,13,t,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-15 20:45,borracheiros,mira,3,Anubis,4,13,ct,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-14 20:45,alka,arroba,1,Dust II,13,9,t,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-14 20:45,alka,arroba,2,Mirage,13,4,ct,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-15 18:00,red canids academy,los ninos,1,Ancient,9,13,ct,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-15 18:00,red canids academy,los ninos,2,Cache,15,19,t,2,2,
-CCT/2026/South America/Challengers 4,C,2026-11-15 20:45,quintessencia,disfarcados,1,Cache,13,16,t,2,1,
-CCT/2026/South America/Challengers 4,C,2026-11-15 20:45,quintessencia,disfarcados,2,Ancient,11,13,ct,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-14 18:00,pain.a,underworld,1,Inferno,13,4,ct,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-14 18:00,pain.a,underworld,2,Mirage,13,4,t,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-16 20:45,mira,rush gaming,1,Dust II,8,13,ct,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-16 20:45,mira,rush gaming,2,Mirage,4,13,t,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-17 20:45,alka,los ninos,1,Dust II,13,11,t,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-17 20:45,alka,los ninos,2,Ancient,13,9,ct,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-17 21:00,disfarcados,pain.a,1,Mirage,9,13,ct,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-17 21:00,disfarcados,pain.a,2,Inferno,13,11,t,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-17 21:00,disfarcados,pain.a,3,Dust II,8,13,ct,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-19 20:45,meia noite,rush gaming,1,Dust II,13,6,ct,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-19 20:45,meia noite,rush gaming,2,Inferno,13,6,t,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-19 20:45,alka,pain.a,1,Mirage,13,3,ct,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-19 20:45,alka,pain.a,2,Nuke,13,9,t,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-21 18:00,meia noite,alka,1,Mirage,13,8,ct,1,0,2400740
-CCT/2026/South America/Challengers 4,C,2026-11-21 18:00,meia noite,alka,2,Nuke,13,16,t,2,1,2400740
-CCT/2026/South America/Challengers 4,C,2026-11-21 18:00,meia noite,alka,3,Dust II,7,13,ct,2,0,2400740
-CCT/2026/South America/Challengers 4,C,2026-11-16 18:00,9z academy,streetdogs,1,Mirage,13,10,ct,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-16 18:00,9z academy,streetdogs,2,Ancient,13,16,t,2,1,
-CCT/2026/South America/Challengers 4,C,2026-11-16 18:00,9z academy,streetdogs,3,Dust II,16,12,t,1,1,
-CCT/2026/South America/Challengers 4,C,2026-11-17 18:00,arroba,red canids academy,1,Ancient,6,13,ct,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-17 18:00,arroba,red canids academy,2,Dust II,13,6,t,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-17 18:00,arroba,red canids academy,3,Mirage,13,11,ct,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-17 18:00,quintessencia,underworld,1,Cache,13,10,t,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-17 18:00,quintessencia,underworld,2,Dust II,4,13,ct,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-17 18:00,quintessencia,underworld,3,Inferno,10,13,ct,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-18 20:45,disfarcados,9z.a,1,Mirage,8,13,ct,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-18 20:45,disfarcados,9z.a,2,Cache,5,12,t,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-18 18:00,los ninos,borracheiros,1,Inferno,13,5,t,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-18 18:00,los ninos,borracheiros,2,Ancient,13,5,ct,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-18 18:00,mira,arroba,1,Mirage,13,1,ct,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-18 18:00,mira,arroba,2,Anubis,13,9,t,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-19 18:00,9z.a,los ninos,1,Dust II,7,13,t,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-19 18:00,9z.a,los ninos,2,Inferno,4,13,ct,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-19 18:00,mira,underworld,1,Dust II,13,1,ct,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-19 18:00,mira,underworld,2,Ancient,13,7,t,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-20 18:00,pain.a,los ninos,1,Anubis,13,16,ct,2,1,
-CCT/2026/South America/Challengers 4,C,2026-11-20 18:00,pain.a,los ninos,2,Inferno,10,13,ct,2,0,
-CCT/2026/South America/Challengers 4,C,2026-11-20 20:45,rush gaming,mira,1,Ancient,13,7,ct,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-20 20:45,rush gaming,mira,2,Dust II,13,11,t,1,0,
-CCT/2026/South America/Challengers 4,C,2026-11-21 20:55,los ninos,rush gaming,1,Ancient,13,6,t,1,0,2400741
-CCT/2026/South America/Challengers 4,C,2026-11-21 20:55,los ninos,rush gaming,2,Dust II,3,13,ct,2,0,2400741
-CCT/2026/South America/Challengers 4,C,2026-11-21 20:55,los ninos,rush gaming,3,Nuke,11,13,ct,2,0,2400741
-CCT/2026/South America/Challengers 4,C,2026-11-22 18:00,meia noite,rush gaming,1,Dust II,19,15,ct,1,2,2400753
-CCT/2026/South America/Challengers 4,C,2026-11-22 18:00,meia noite,rush gaming,2,Inferno,1,13,t,2,0,2400753
-CCT/2026/South America/Challengers 4,C,2026-11-22 18:00,meia noite,rush gaming,3,Mirage,2,13,t,2,0,2400753
-CCT/2026/South America/Challengers 4,C,2026-11-22 21:25,alka,rush gaming,1,Dust II,13,8,ct,1,0,2400754
-CCT/2026/South America/Challengers 4,C,2026-11-22 21:25,alka,rush gaming,2,Nuke,2,13,t,2,0,2400754
-CCT/2026/South America/Challengers 4,C,2026-11-22 21:25,alka,rush gaming,3,Cache,4,13,t,2,0,2400754

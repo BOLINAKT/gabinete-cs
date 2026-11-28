@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-28T08:25:44+00:00",
+ "atualizado_em": "2026-11-28T17:49:26+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -532,6 +532,62 @@
    "time_b": "100 Thieves",
    "inicio_utc": "2026-11-28T07:25:00+00:00",
    "placar": "11-13",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "G2 Esports",
+   "time_b": "Ninjas in Pyjamas",
+   "inicio_utc": "2026-11-28T09:25:00+00:00",
+   "placar": "13-10",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "Nemiga Gaming",
+   "time_b": "Lynn Vision Gaming",
+   "inicio_utc": "2026-11-28T09:25:00+00:00",
+   "placar": "13-1",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "Team Liquid",
+   "time_b": "Eternal Fire",
+   "inicio_utc": "2026-11-28T10:15:00+00:00",
+   "placar": "19-17",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "The One",
+   "time_b": "The MongolZ",
+   "inicio_utc": "2026-11-28T10:30:00+00:00",
+   "placar": "13-10",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "FUT Esports",
+   "time_b": "100 Thieves",
+   "inicio_utc": "2026-11-28T11:40:00+00:00",
+   "placar": "13-8",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "MIBR",
+   "time_b": "Imperial Esports",
+   "inicio_utc": "2026-11-28T12:00:00+00:00",
+   "placar": "16-14",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "Natus Vincere",
+   "time_b": "Astralis",
+   "inicio_utc": "2026-11-28T12:45:00+00:00",
+   "placar": "11-13",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "FlyQuest",
+   "time_b": "PVISION",
+   "inicio_utc": "2026-11-28T13:30:00+00:00",
+   "placar": "16-14",
    "torneio": "PGL Major Singapore 2026"
   }
  ]

@@ -1,114 +1,6 @@
 {
- "lido_em": "2026-11-28T08:25:43Z",
+ "lido_em": "2026-11-28T17:49:25Z",
  "jogos": [
-  {
-   "pagina": "PGL/2026/Singapore/Stage 2",
-   "tier": "S",
-   "inicio_utc": "2026-11-28T07:25:00Z",
-   "time1": "mibr",
-   "time2": "100t",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 15",
-   "tier": "B",
-   "inicio_utc": "2026-11-28T09:00:00Z",
-   "time1": "forze reload",
-   "time2": "leo team",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 16/Play-In",
-   "tier": "C",
-   "inicio_utc": "2026-11-28T09:00:00Z",
-   "time1": "masonic",
-   "time2": "azuolas",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "European Pro League/Series 11/Play-In",
-   "tier": "C",
-   "inicio_utc": "2026-11-28T09:00:00Z",
-   "time1": "ex-sashi academy",
-   "time2": "fortress",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "United21/Season 59",
-   "tier": "C",
-   "inicio_utc": "2026-11-28T09:00:00Z",
-   "time1": "ic academy",
-   "time2": "tcgg",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "GG Arena/2026/Fall",
-   "tier": "C",
-   "inicio_utc": "2026-11-28T10:00:00Z",
-   "time1": "asterix division",
-   "time2": "grannys knockers",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "European Pro League/Series 11/Play-In",
-   "tier": "C",
-   "inicio_utc": "2026-11-28T11:30:00Z",
-   "time1": "masonic",
-   "time2": "donstu",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "United21/Season 59",
-   "tier": "C",
-   "inicio_utc": "2026-11-28T11:30:00Z",
-   "time1": "passion academy",
-   "time2": "infinite talent",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 15",
-   "tier": "B",
-   "inicio_utc": "2026-11-28T12:00:00Z",
-   "time1": "team aces",
-   "time2": "lunacy team",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 16/Play-In",
-   "tier": "C",
-   "inicio_utc": "2026-11-28T12:00:00Z",
-   "time1": "walczaki",
-   "time2": "megoshort",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "GG Arena/2026/Fall",
-   "tier": "C",
-   "inicio_utc": "2026-11-28T13:00:00Z",
-   "time1": "galaxy gaming",
-   "time2": "99firepower 1utility",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "XPrime/Championship Series/2",
-   "tier": "C",
-   "inicio_utc": "2026-11-28T14:00:00Z",
-   "time1": "evermore (ukrainian team)",
-   "time2": "fraternity (latvian team)",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
   {
    "pagina": "CCT/2026/Europe/Series 15",
    "tier": "B",
@@ -124,6 +16,15 @@
    "inicio_utc": "2026-11-28T15:00:00Z",
    "time1": "mnxt",
    "time2": "honved",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Fiesta Series/4",
+   "tier": "C",
+   "inicio_utc": "2026-11-28T15:35:00Z",
+   "time1": "genone",
+   "time2": "wraith pcific",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -155,6 +56,24 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "CyberClash/Women",
+   "tier": "C",
+   "inicio_utc": "2026-11-28T18:00:00Z",
+   "time1": "desperategirls",
+   "time2": "idk (female team)",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Fiesta Series/4",
+   "tier": "C",
+   "inicio_utc": "2026-11-28T18:00:00Z",
+   "time1": "revise",
+   "time2": "forze reload",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "Esports Mediterranean Games/2026",
    "tier": "C",
    "inicio_utc": "2026-11-28T19:00:00Z",
@@ -170,6 +89,60 @@
    "time1": "serbia",
    "time2": "kosovo",
    "bo": 5,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Stage 2",
+   "tier": "S",
+   "inicio_utc": "2026-11-29T06:00:00Z",
+   "time1": "nip",
+   "time2": "mibr",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Stage 2",
+   "tier": "S",
+   "inicio_utc": "2026-11-29T06:00:00Z",
+   "time1": "100t",
+   "time2": "nemiga",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Stage 2",
+   "tier": "S",
+   "inicio_utc": "2026-11-29T07:00:00Z",
+   "time1": "navi",
+   "time2": "tl",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Stage 2",
+   "tier": "S",
+   "inicio_utc": "2026-11-29T07:00:00Z",
+   "time1": "mongolz",
+   "time2": "fq",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Stage 2",
+   "tier": "S",
+   "inicio_utc": "2026-11-29T08:00:00Z",
+   "time1": "g2",
+   "time2": "1w",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Stage 2",
+   "tier": "S",
+   "inicio_utc": "2026-11-29T08:00:00Z",
+   "time1": "ef",
+   "time2": "lvg",
+   "bo": 3,
    "mapas_jogados": 0
   },
   {
@@ -191,11 +164,20 @@
    "mapas_jogados": 0
   },
   {
-   "pagina": "United21/Season 59",
-   "tier": "C",
-   "inicio_utc": "2026-11-29T09:00:00Z",
-   "time1": "the prodigies",
-   "time2": "fire flux",
+   "pagina": "PGL/2026/Singapore/Stage 2",
+   "tier": "S",
+   "inicio_utc": "2026-11-29T10:30:00Z",
+   "time1": "fut",
+   "time2": "astralis",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Stage 2",
+   "tier": "S",
+   "inicio_utc": "2026-11-29T10:30:00Z",
+   "time1": "imp",
+   "time2": "pvision",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -223,6 +205,24 @@
    "inicio_utc": "2026-11-29T12:00:00Z",
    "time1": "sokerorg",
    "time2": "drama.rs",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "VOID/Masters/2026/Qualifier",
+   "tier": "C",
+   "inicio_utc": "2026-11-29T19:00:00Z",
+   "time1": "beast gaming",
+   "time2": "fn (chinese team)",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "VOID/Masters/2026/Qualifier",
+   "tier": "C",
+   "inicio_utc": "2026-11-29T19:00:00Z",
+   "time1": "dqzs",
+   "time2": "the grey esports",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -308,6 +308,15 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "United21/Season 59",
+   "tier": "C",
+   "inicio_utc": "2026-12-01T11:30:00Z",
+   "time1": "tcgg",
+   "time2": "passion academy",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "European Pro League/Series 11/Play-In",
    "tier": "C",
    "inicio_utc": "2026-12-02T09:00:00Z",
@@ -331,6 +340,15 @@
    "inicio_utc": "2026-12-02T11:00:00Z",
    "time1": "nv",
    "time2": "metizport",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "European Pro League/Series 11/Play-In",
+   "tier": "C",
+   "inicio_utc": "2026-12-02T11:30:00Z",
+   "time1": "masonic",
+   "time2": "fortress",
    "bo": 3,
    "mapas_jogados": 0
   },

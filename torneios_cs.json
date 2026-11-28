@@ -72055,6 +72055,11 @@
 "inicio": "2025-11-10",
 "tier": "S"
 },
+"Slovenian Counter Strike League/Cup 1": {
+"fim": "2026-11-21",
+"inicio": "2026-11-21",
+"tier": "C"
+},
 "Slovenian Counter Strike League/Season 6": {
 "fim": "2026-05-07",
 "inicio": "2026-05-05",
@@ -78367,6 +78372,11 @@
 "VOID/Masters/2026": {
 "fim": "2026-12-30",
 "inicio": "2026-12-25",
+"tier": "C"
+},
+"VOID/Masters/2026/Qualifier": {
+"fim": "2026-11-29",
+"inicio": "2026-11-29",
 "tier": "C"
 },
 "VOID/Super League/Season 1": {
