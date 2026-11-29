@@ -1,127 +1,10 @@
 {
- "lido_em": "2026-11-28T17:49:25Z",
+ "lido_em": "2026-11-29T07:57:46Z",
  "jogos": [
   {
-   "pagina": "CCT/2026/Europe/Series 15",
-   "tier": "B",
-   "inicio_utc": "2026-11-28T15:00:00Z",
-   "time1": "hype tech",
-   "time2": "baks",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 16/Play-In",
-   "tier": "C",
-   "inicio_utc": "2026-11-28T15:00:00Z",
-   "time1": "mnxt",
-   "time2": "honved",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Fiesta Series/4",
-   "tier": "C",
-   "inicio_utc": "2026-11-28T15:35:00Z",
-   "time1": "genone",
-   "time2": "wraith pcific",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "XPrime/Championship Series/2",
-   "tier": "C",
-   "inicio_utc": "2026-11-28T17:00:00Z",
-   "time1": "eyeforeye",
-   "time2": "bangaranga",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 15",
-   "tier": "B",
-   "inicio_utc": "2026-11-28T18:00:00Z",
-   "time1": "aimclub.ro",
-   "time2": "spirit academy",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 16/Play-In",
-   "tier": "C",
-   "inicio_utc": "2026-11-28T18:00:00Z",
-   "time1": "maybe.ua",
-   "time2": "lunacy team",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CyberClash/Women",
-   "tier": "C",
-   "inicio_utc": "2026-11-28T18:00:00Z",
-   "time1": "desperategirls",
-   "time2": "idk (female team)",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Fiesta Series/4",
-   "tier": "C",
-   "inicio_utc": "2026-11-28T18:00:00Z",
-   "time1": "revise",
-   "time2": "forze reload",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Esports Mediterranean Games/2026",
-   "tier": "C",
-   "inicio_utc": "2026-11-28T19:00:00Z",
-   "time1": "portugal",
-   "time2": "lebanon",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Esports Mediterranean Games/2026",
-   "tier": "C",
-   "inicio_utc": "2026-11-28T21:30:00Z",
-   "time1": "serbia",
-   "time2": "kosovo",
-   "bo": 5,
-   "mapas_jogados": 0
-  },
-  {
    "pagina": "PGL/2026/Singapore/Stage 2",
    "tier": "S",
-   "inicio_utc": "2026-11-29T06:00:00Z",
-   "time1": "nip",
-   "time2": "mibr",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "PGL/2026/Singapore/Stage 2",
-   "tier": "S",
-   "inicio_utc": "2026-11-29T06:00:00Z",
-   "time1": "100t",
-   "time2": "nemiga",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "PGL/2026/Singapore/Stage 2",
-   "tier": "S",
-   "inicio_utc": "2026-11-29T07:00:00Z",
-   "time1": "navi",
-   "time2": "tl",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "PGL/2026/Singapore/Stage 2",
-   "tier": "S",
-   "inicio_utc": "2026-11-29T07:00:00Z",
+   "inicio_utc": "2026-11-29T07:10:00Z",
    "time1": "mongolz",
    "time2": "fq",
    "bo": 1,
@@ -147,7 +30,7 @@
   },
   {
    "pagina": "CCT/2026/Europe/Series 16/Play-In",
-   "tier": "C",
+   "tier": "B",
    "inicio_utc": "2026-11-29T09:00:00Z",
    "time1": "noir verse",
    "time2": "saw youngsters",
@@ -201,10 +84,82 @@
   },
   {
    "pagina": "CCT/2026/Europe/Series 16/Play-In",
-   "tier": "C",
+   "tier": "B",
    "inicio_utc": "2026-11-29T12:00:00Z",
    "time1": "sokerorg",
    "time2": "drama.rs",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Fiesta Series/4",
+   "tier": "C",
+   "inicio_utc": "2026-11-29T12:00:00Z",
+   "time1": "wraith pcific",
+   "time2": "ex-inox",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CCT/2026/Europe/Series 16/Play-In",
+   "tier": "B",
+   "inicio_utc": "2026-11-29T15:00:00Z",
+   "time1": "honved",
+   "time2": "azuolas",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "XPrime/Championship Series/2",
+   "tier": "C",
+   "inicio_utc": "2026-11-29T15:00:00Z",
+   "time1": "fraternity (latvian team)",
+   "time2": "eyeforeye",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CyberClash/Women",
+   "tier": "C",
+   "inicio_utc": "2026-11-29T15:00:00Z",
+   "time1": "el macaron",
+   "time2": "desperategirls",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Fiesta Series/4",
+   "tier": "C",
+   "inicio_utc": "2026-11-29T15:00:00Z",
+   "time1": "quazar",
+   "time2": "revise",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CCT/2026/Europe/Series 16/Play-In",
+   "tier": "B",
+   "inicio_utc": "2026-11-29T18:00:00Z",
+   "time1": "lunacy team",
+   "time2": "megoshort",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "XPrime/Championship Series/2",
+   "tier": "C",
+   "inicio_utc": "2026-11-29T18:00:00Z",
+   "time1": "evermore (ukrainian team)",
+   "time2": "bangaranga",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CyberClash/Women",
+   "tier": "C",
+   "inicio_utc": "2026-11-29T18:00:00Z",
+   "time1": "ozempeek",
+   "time2": "idk (female team)",
    "bo": 3,
    "mapas_jogados": 0
   },
