@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T07:57:47+00:00",
+ "atualizado_em": "2026-11-29T18:15:31+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -609,6 +609,41 @@
    "time_b": "Team Liquid",
    "inicio_utc": "2026-11-29T07:10:00+00:00",
    "placar": "13-2",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "The MongolZ",
+   "time_b": "FlyQuest",
+   "inicio_utc": "2026-11-29T07:10:00+00:00",
+   "placar": "13-8",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "G2 Esports",
+   "time_b": "The One",
+   "inicio_utc": "2026-11-29T08:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "Eternal Fire",
+   "time_b": "Lynn Vision Gaming",
+   "inicio_utc": "2026-11-29T08:20:00+00:00",
+   "placar": "2-0",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "Imperial Esports",
+   "time_b": "PVISION",
+   "inicio_utc": "2026-11-29T10:10:00+00:00",
+   "placar": "1-2",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "FUT Esports",
+   "time_b": "Astralis",
+   "inicio_utc": "2026-11-29T10:20:00+00:00",
+   "placar": "2-0",
    "torneio": "PGL Major Singapore 2026"
   }
  ]
