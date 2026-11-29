@@ -18,7 +18,7 @@ concurrency:
 jobs:
   coletar:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,12 +37,21 @@ jobs:
             exit 0
           fi
           exit "$rc"
+      # BOT DE ABERTURA EM MODO REGISTRO (29/11/2026, abertura_cs.py): mercado recem-aberto com 24 h+ ate o jogo
+      # ganha a justa do modelo e o valor; 10%+ vira alerta gravado em aberturas_cs.jsonl. Nao recomenda nada.
+      - name: Registrar aberturas
+        if: steps.coleta.outputs.rc == '0'
+        continue-on-error: true
+        run: |
+          pip install --quiet pandas==2.3.3 numpy==2.2.6 scipy==1.16.2
+          python abertura_cs.py
       - name: Commitar
         if: steps.coleta.outputs.rc == '0'
         run: |
           git config user.name "Robo GabineteCS"
           git config user.email "robo@gabinete.local"
           git add polymarket_cs.json polymarket_cs_historico.jsonl
+          [ -f aberturas_cs.jsonl ] && git add aberturas_cs.jsonl || true
           git diff --cached --quiet && exit 0
           git commit -m "Robô: jogos e precos da Polymarket (CS2)"
           for i in 1 2 3; do
