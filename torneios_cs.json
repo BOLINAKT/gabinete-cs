@@ -76715,6 +76715,18 @@
 "pendente": false,
 "tier": "C"
 },
+"UKIC Collegiate Season 8: Varsity": {
+"fim": "2025-12-11",
+"inicio": "2025-12-02",
+"pendente": true,
+"tier": "C"
+},
+"UKIC Collegiate Season 9 : Varsity": {
+"fim": "2026-03-27",
+"inicio": "2026-03-16",
+"pendente": true,
+"tier": "C"
+},
 "UKIC/League/Season 0/Division 1": {
 "fim": "2023-12-10",
 "fora": true,

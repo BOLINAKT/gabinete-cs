@@ -1,16 +1,16 @@
 {
- "quando": "2026-11-29T18:15:31+00:00",
+ "quando": "2026-11-30T14:23:04+00:00",
  "fonte": "Liquipedia:Matches",
  "janela_dias": 21,
  "prazo_horas": 8,
- "series_conferidas": 92,
+ "series_conferidas": 98,
  "faltando": [
   {
    "inicio": "2026-11-28T06:15:00+00:00",
    "a": "The One",
    "b": "Eternal Fire",
    "liga": "PGL Major Singapore 2026",
-   "placar": "13-10",
+   "placar": "",
    "motivo": "não está na base (torneio fora da coleta ou nome do time diferente)"
   },
   {
@@ -18,7 +18,7 @@
    "a": "The One",
    "b": "The MongolZ",
    "liga": "PGL Major Singapore 2026",
-   "placar": "13-10",
+   "placar": "",
    "motivo": "não está na base (torneio fora da coleta ou nome do time diferente)"
   },
   {
@@ -26,7 +26,15 @@
    "a": "G2 Esports",
    "b": "The One",
    "liga": "PGL Major Singapore 2026",
-   "placar": "2-0",
+   "placar": "",
+   "motivo": "não está na base (torneio fora da coleta ou nome do time diferente)"
+  },
+  {
+   "inicio": "2026-11-30T06:00:00+00:00",
+   "a": "The One",
+   "b": "Nemiga Gaming",
+   "liga": "PGL Major Singapore 2026",
+   "placar": "",
    "motivo": "não está na base (torneio fora da coleta ou nome do time diferente)"
   }
  ]
