@@ -19187,6 +19187,12 @@
 "sem_ano": true,
 "tier": "C"
 },
+"ESEA/Season 23/Intermediate/North America": {
+"fim": "2016-12-06",
+"fora": true,
+"inicio": "2016-09-12",
+"tier": "C"
+},
 "ESEA/Season 23/Main/Europe": {
 "fim": "2016-12-01",
 "fora": true,
@@ -76718,13 +76724,13 @@
 "UKIC Collegiate Season 8: Varsity": {
 "fim": "2025-12-11",
 "inicio": "2025-12-02",
-"pendente": true,
+"pendente": false,
 "tier": "C"
 },
 "UKIC Collegiate Season 9 : Varsity": {
 "fim": "2026-03-27",
 "inicio": "2026-03-16",
-"pendente": true,
+"pendente": false,
 "tier": "C"
 },
 "UKIC/League/Season 0/Division 1": {
@@ -78232,6 +78238,12 @@
 "inicio": "2025-07-08",
 "pendente": false,
 "sem_ano": true,
+"tier": "C"
+},
+"Urban Gaming LAN/2026": {
+"fim": "2026-07-12",
+"inicio": "2026-07-11",
+"pendente": false,
 "tier": "C"
 },
 "Urban Riga Open/1": {
