@@ -48098,6 +48098,16 @@
 "inicio": "2026-12-07",
 "tier": "C"
 },
+"IKIN/Masters/2026": {
+"fim": "2026-12-17",
+"inicio": "2026-12-14",
+"tier": "C"
+},
+"IKIN/Masters/2026/Qualifier": {
+"fim": "2026-12-09",
+"inicio": "2026-12-07",
+"tier": "C"
+},
 "IKin Open Cup/1": {
 "fim": "2026-07-20",
 "inicio": "2026-07-14",
@@ -76697,6 +76707,12 @@
 "inicio": "2017-06-21",
 "pendente": false,
 "sem_ano": true,
+"tier": "C"
+},
+"UKIC Collegiate Season 5 : Varsity": {
+"fim": "2025-03-27",
+"inicio": "2025-03-10",
+"pendente": false,
 "tier": "C"
 },
 "UKIC/League/Season 0/Division 1": {
