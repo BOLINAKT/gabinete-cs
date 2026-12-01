@@ -1,9 +1,9 @@
 {
- "quando": "2026-11-30T14:23:04+00:00",
+ "quando": "2026-12-01T06:07:10+00:00",
  "fonte": "Liquipedia:Matches",
  "janela_dias": 21,
  "prazo_horas": 8,
- "series_conferidas": 98,
+ "series_conferidas": 103,
  "faltando": [
   {
    "inicio": "2026-11-28T06:15:00+00:00",
@@ -34,6 +34,14 @@
    "a": "The One",
    "b": "Nemiga Gaming",
    "liga": "PGL Major Singapore 2026",
+   "placar": "",
+   "motivo": "não está na base (torneio fora da coleta ou nome do time diferente)"
+  },
+  {
+   "inicio": "2026-11-30T11:00:00+00:00",
+   "a": "Fnatic",
+   "b": "BRUTE",
+   "liga": "Journey Winter 2026",
    "placar": "",
    "motivo": "não está na base (torneio fora da coleta ou nome do time diferente)"
   }

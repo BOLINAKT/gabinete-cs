@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T14:23:04+00:00",
+ "atualizado_em": "2026-12-01T06:07:10+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -682,11 +682,46 @@
    "torneio": "Journey Winter 2026"
   },
   {
+   "time_a": "Betclic Apogee Esports",
+   "time_b": "Alliance",
+   "inicio_utc": "2026-11-30T11:00:00+00:00",
+   "placar": "",
+   "torneio": "Journey Winter 2026"
+  },
+  {
    "time_a": "Bad Beavers",
    "time_b": "Natus Vincere Junior",
    "inicio_utc": "2026-11-30T11:30:00+00:00",
    "placar": "",
    "torneio": "United21 Season 59"
+  },
+  {
+   "time_a": "100 Thieves",
+   "time_b": "PVISION",
+   "inicio_utc": "2026-11-30T11:50:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "Ninjas in Pyjamas",
+   "time_b": "Natus Vincere",
+   "inicio_utc": "2026-11-30T12:35:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "Fnatic",
+   "time_b": "Alliance",
+   "inicio_utc": "2026-11-30T14:40:00+00:00",
+   "placar": "",
+   "torneio": "Journey Winter 2026"
+  },
+  {
+   "time_a": "Alliance",
+   "time_b": "Betclic Apogee Esports",
+   "inicio_utc": "2026-11-30T18:00:00+00:00",
+   "placar": "",
+   "torneio": "Journey Winter 2026"
   }
  ]
 }
