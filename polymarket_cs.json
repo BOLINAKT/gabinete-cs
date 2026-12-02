@@ -1,16 +1,16 @@
 {
- "coletado_em": "2026-12-01T05:01:59+00:00",
+ "coletado_em": "2026-12-02T00:19:26+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=100780",
  "partidas": [
   {
    "time_a": "Without a Roof",
    "time_b": "Marsborne",
-   "p_a": 0.385,
-   "p_b": 0.615,
+   "p_a": 0.46,
+   "p_b": 0.54,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.05,
-   "liquidez": 6409.9022,
-   "volume": 413.79098799999997,
+   "spread": 0.04,
+   "liquidez": 30001.2275,
+   "volume": 14359.871919,
    "bo": 3,
    "torneio": "CROSSFIRE Playoffs",
    "inicio_utc": "2026-12-02 01:00:00+00",
@@ -25,9 +25,9 @@
       "Without a Roof",
       "Marsborne"
      ],
-     "p1": 0.41,
-     "spread": 0.14,
-     "liquidez": 991.3442
+     "p1": 0.475,
+     "spread": 0.05,
+     "liquidez": 3357.0737
     },
     {
      "tipo": "child_moneyline",
@@ -38,9 +38,9 @@
       "Without a Roof",
       "Marsborne"
      ],
-     "p1": 0.375,
-     "spread": 0.17,
-     "liquidez": 2487.9489
+     "p1": 0.465,
+     "spread": 0.03,
+     "liquidez": 4499.2195
     },
     {
      "tipo": "totals",
@@ -51,9 +51,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.47,
-     "spread": 0.8,
-     "liquidez": 22.1093
+     "p1": 0.495,
+     "spread": 0.07,
+     "liquidez": 169.2924
     },
     {
      "tipo": "map_handicap",
@@ -64,21 +64,21 @@
       "Marsborne",
       "Without a Roof"
      ],
-     "p1": 0.58,
-     "spread": 0.62,
-     "liquidez": 68.5174
+     "p1": 0.305,
+     "spread": 0.03,
+     "liquidez": 233.3182
     }
    ]
   },
   {
    "time_a": "Swole Patrol",
    "time_b": "regain",
-   "p_a": 0.56,
-   "p_b": 0.44,
+   "p_a": 0.595,
+   "p_b": 0.405,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 7100.2292,
-   "volume": 49.846154,
+   "spread": 0.01,
+   "liquidez": 8035.1919,
+   "volume": 1043.982137,
    "bo": 3,
    "torneio": "CROSSFIRE Playoffs",
    "inicio_utc": "2026-12-02 02:00:00+00",
@@ -93,9 +93,9 @@
       "Swole Patrol",
       "regain"
      ],
-     "p1": 0.54,
-     "spread": 0.08,
-     "liquidez": 794.1156
+     "p1": 0.565,
+     "spread": 0.13,
+     "liquidez": 2388.6948
     },
     {
      "tipo": "child_moneyline",
@@ -106,9 +106,9 @@
       "Swole Patrol",
       "regain"
      ],
-     "p1": 0.465,
-     "spread": 0.11,
-     "liquidez": 328.216
+     "p1": 0.475,
+     "spread": 0.07,
+     "liquidez": 2224.5038
     },
     {
      "tipo": "totals",
@@ -119,9 +119,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.495,
-     "spread": 0.79,
-     "liquidez": 14.1948
+     "p1": 0.465,
+     "spread": 0.67,
+     "liquidez": 18.297
     },
     {
      "tipo": "map_handicap",
@@ -132,21 +132,21 @@
       "Swole Patrol",
       "regain"
      ],
-     "p1": 0.27,
-     "spread": 0.06,
-     "liquidez": 59.53
+     "p1": 0.275,
+     "spread": 0.03,
+     "liquidez": 128.7496
     }
    ]
   },
   {
    "time_a": "Overtake",
    "time_b": "Milk",
-   "p_a": 0.795,
-   "p_b": 0.205,
+   "p_a": 0.785,
+   "p_b": 0.215,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.25,
-   "liquidez": 1931.9036,
-   "volume": 55.0,
+   "spread": 0.09,
+   "liquidez": 3769.6151,
+   "volume": 58.030304,
    "bo": 3,
    "torneio": "CROSSFIRE Playoffs",
    "inicio_utc": "2026-12-02 03:00:00+00",
@@ -161,9 +161,9 @@
       "Overtake",
       "Milk"
      ],
-     "p1": 0.51,
-     "spread": 0.9,
-     "liquidez": 9.1749
+     "p1": 0.475,
+     "spread": 0.75,
+     "liquidez": 20.772
     },
     {
      "tipo": "child_moneyline",
@@ -174,9 +174,9 @@
       "Overtake",
       "Milk"
      ],
-     "p1": 0.495,
-     "spread": 0.91,
-     "liquidez": 21.1057
+     "p1": 0.84,
+     "spread": 0.2,
+     "liquidez": 58.9887
     },
     {
      "tipo": "totals",
@@ -187,21 +187,34 @@
       "Over",
       "Under"
      ],
-     "p1": 0.495,
-     "spread": 0.01,
-     "liquidez": 41.4386
+     "p1": 0.43,
+     "spread": 0.66,
+     "liquidez": 21.168
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: OT (-1.5) vs Milk (+1.5)",
+     "grupo": "Map Handicap: OT (-1.5) vs Milk (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Overtake",
+      "Milk"
+     ],
+     "p1": 0.51,
+     "spread": 0.66,
+     "liquidez": 32.608
     }
    ]
   },
   {
    "time_a": "Iowa Stormboar",
    "time_b": "Detonate",
-   "p_a": 0.64,
-   "p_b": 0.36,
+   "p_a": 0.495,
+   "p_b": 0.505,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.1,
-   "liquidez": 4970.5276,
-   "volume": 581.001561,
+   "spread": 0.03,
+   "liquidez": 18897.3628,
+   "volume": 5937.083749,
    "bo": 3,
    "torneio": "CROSSFIRE Playoffs",
    "inicio_utc": "2026-12-02 02:00:00+00",
@@ -216,9 +229,9 @@
       "Iowa Stormboar",
       "Detonate"
      ],
-     "p1": 0.44,
-     "spread": 0.16,
-     "liquidez": 1143.9779
+     "p1": 0.395,
+     "spread": 0.23,
+     "liquidez": 1470.6914
     },
     {
      "tipo": "child_moneyline",
@@ -229,9 +242,9 @@
       "Iowa Stormboar",
       "Detonate"
      ],
-     "p1": 0.42,
-     "spread": 0.06,
-     "liquidez": 1573.2843
+     "p1": 0.415,
+     "spread": 0.25,
+     "liquidez": 819.2598
     },
     {
      "tipo": "totals",
@@ -242,21 +255,34 @@
       "Over",
       "Under"
      ],
-     "p1": 0.495,
-     "spread": 0.93,
-     "liquidez": 7.3293
+     "p1": 0.44,
+     "spread": 0.64,
+     "liquidez": 9.4988
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: IOWA (-1.5) vs Detonate (+1.5)",
+     "grupo": "Map Handicap: IOWA (-1.5) vs Detonate (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Iowa Stormboar",
+      "Detonate"
+     ],
+     "p1": 0.185,
+     "spread": 0.03,
+     "liquidez": 103.0873
     }
    ]
   },
   {
    "time_a": "LAG Gaming",
    "time_b": "EMPIRE",
-   "p_a": 0.64,
-   "p_b": 0.36,
+   "p_a": 0.795,
+   "p_b": 0.205,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.08,
-   "liquidez": 5881.2807,
-   "volume": 1905.8458660000001,
+   "spread": 0.01,
+   "liquidez": 30517.0835,
+   "volume": 14227.730818,
    "bo": 3,
    "torneio": "CROSSFIRE Playoffs",
    "inicio_utc": "2026-12-02 01:00:00+00",
@@ -271,9 +297,9 @@
       "LAG Gaming",
       "EMPIRE"
      ],
-     "p1": 0.605,
-     "spread": 0.27,
-     "liquidez": 380.8721
+     "p1": 0.645,
+     "spread": 0.23,
+     "liquidez": 3191.9596
     },
     {
      "tipo": "child_moneyline",
@@ -284,9 +310,9 @@
       "LAG Gaming",
       "EMPIRE"
      ],
-     "p1": 0.72,
-     "spread": 0.2,
-     "liquidez": 348.8745
+     "p1": 0.7,
+     "spread": 0.16,
+     "liquidez": 1032.6925
     },
     {
      "tipo": "totals",
@@ -297,9 +323,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.674,
-     "spread": 0.62,
-     "liquidez": 220.73806
+     "p1": 0.4125,
+     "spread": 0.631,
+     "liquidez": 48.92115
     },
     {
      "tipo": "map_handicap",
@@ -310,267 +336,21 @@
       "LAG Gaming",
       "EMPIRE"
      ],
-     "p1": 0.33,
-     "spread": 0.54,
-     "liquidez": 49.8896
-    }
-   ]
-  },
-  {
-   "time_a": "spray'n'pray",
-   "time_b": "ex-Copenhagen Wolves",
-   "p_a": 0.505,
-   "p_b": 0.495,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 10441.6876,
-   "volume": 299.166764,
-   "bo": 3,
-   "torneio": "United21 Group A",
-   "inicio_utc": "2026-12-01 09:00:00+00",
-   "evento": "cs2-spr2-copenh1-2026-12-01",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: spray'n'pray vs ex-Copenhagen Wolves - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "spray'n'pray",
-      "ex-Copenhagen Wolves"
-     ],
-     "p1": 0.505,
-     "spread": 0.03,
-     "liquidez": 1677.9686
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: spray'n'pray vs ex-Copenhagen Wolves - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "spray'n'pray",
-      "ex-Copenhagen Wolves"
-     ],
      "p1": 0.515,
-     "spread": 0.03,
-     "liquidez": 2215.2837
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.465,
-     "spread": 0.01,
-     "liquidez": 1550.4815
-    }
-   ]
-  },
-  {
-   "time_a": "B8",
-   "time_b": "PURE",
-   "p_a": 0.77,
-   "p_b": 0.23,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 14472.8984,
-   "volume": 2011.5991089999995,
-   "bo": 3,
-   "torneio": "ROG Journey Group B",
-   "inicio_utc": "2026-12-01 11:00:00+00",
-   "evento": "cs2-b8-pure-2026-12-01",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: B8 vs PURE - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "B8",
-      "PURE"
-     ],
-     "p1": 0.69,
-     "spread": 0.08,
-     "liquidez": 1577.49
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: B8 vs PURE - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "B8",
-      "PURE"
-     ],
-     "p1": 0.75,
-     "spread": 0.06,
-     "liquidez": 3147.4243
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.38,
-     "spread": 0.16,
-     "liquidez": 156.1249
-    },
-    {
-     "tipo": "map_handicap",
-     "pergunta": "Map Handicap: B8 (-1.5) vs PURE (+1.5)",
-     "grupo": "Map Handicap: B8 (-1.5) vs PURE (+1.5)",
-     "linha": -1.5,
-     "lados": [
-      "B8",
-      "PURE"
-     ],
-     "p1": 0.505,
-     "spread": 0.01,
-     "liquidez": 2294.2466
-    }
-   ]
-  },
-  {
-   "time_a": "Sangal",
-   "time_b": "Iberian Soul",
-   "p_a": 0.575,
-   "p_b": 0.425,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 20706.2077,
-   "volume": 6932.047616,
-   "bo": 3,
-   "torneio": "ROG Journey Group B",
-   "inicio_utc": "2026-12-01 11:00:00+00",
-   "evento": "cs2-sng2-is-2026-12-01",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Sangal vs Iberian Soul - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "Sangal",
-      "Iberian Soul"
-     ],
-     "p1": 0.545,
-     "spread": 0.01,
-     "liquidez": 4768.4568
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Sangal vs Iberian Soul - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "Sangal",
-      "Iberian Soul"
-     ],
-     "p1": 0.62,
-     "spread": 0.04,
-     "liquidez": 3449.2657
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.46,
-     "spread": 0.02,
-     "liquidez": 1582.7468
-    },
-    {
-     "tipo": "map_handicap",
-     "pergunta": "Map Handicap: SNG (-1.5) vs Iberian Soul (+1.5)",
-     "grupo": "Map Handicap: SNG (-1.5) vs Iberian Soul (+1.5)",
-     "linha": -1.5,
-     "lados": [
-      "Sangal",
-      "Iberian Soul"
-     ],
-     "p1": 0.37,
-     "spread": 0.02,
-     "liquidez": 2305.4207
-    }
-   ]
-  },
-  {
-   "time_a": "TheChampionGG",
-   "time_b": "Passion Academy",
-   "p_a": 0.455,
-   "p_b": 0.545,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 7081.4896,
-   "volume": 388.674511,
-   "bo": 3,
-   "torneio": "United21 Group B",
-   "inicio_utc": "2026-12-01 11:30:00+00",
-   "evento": "cs2-thecha-psna-2026-12-01",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: TheChampionGG vs Passion Academy - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "TheChampionGG",
-      "Passion Academy"
-     ],
-     "p1": 0.475,
-     "spread": 0.05,
-     "liquidez": 1821.6346
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: TheChampionGG vs Passion Academy - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "TheChampionGG",
-      "Passion Academy"
-     ],
-     "p1": 0.475,
-     "spread": 0.05,
-     "liquidez": 1783.9729
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.465,
-     "spread": 0.01,
-     "liquidez": 1510.7001
+     "spread": 0.79,
+     "liquidez": 19.8326
     }
    ]
   },
   {
    "time_a": "Spirit Academy Green",
    "time_b": "Revise",
-   "p_a": 0.455,
-   "p_b": 0.545,
+   "p_a": 0.395,
+   "p_b": 0.605,
    "fonte_preco": "meio_do_livro",
    "spread": 0.07,
-   "liquidez": 3447.7986,
-   "volume": null,
+   "liquidez": 4503.4413,
+   "volume": 66.348838,
    "bo": 3,
    "torneio": "European Pro League Series 11 Closed Qualifier Group A",
    "inicio_utc": "2026-12-02 09:00:00+00",
@@ -585,9 +365,9 @@
       "Spirit Academy Green",
       "Revise"
      ],
-     "p1": 0.44,
-     "spread": 0.36,
-     "liquidez": 121.0538
+     "p1": 0.42,
+     "spread": 0.24,
+     "liquidez": 608.0985
     },
     {
      "tipo": "child_moneyline",
@@ -598,9 +378,9 @@
       "Spirit Academy Green",
       "Revise"
      ],
-     "p1": 0.425,
-     "spread": 0.25,
-     "liquidez": 113.9451
+     "p1": 0.42,
+     "spread": 0.24,
+     "liquidez": 1092.2302
     },
     {
      "tipo": "totals",
@@ -611,21 +391,34 @@
       "Over",
       "Under"
      ],
-     "p1": 0.47,
-     "spread": 0.6,
-     "liquidez": 16.5278
+     "p1": 0.475,
+     "spread": 0.61,
+     "liquidez": 39.0619
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: REV (-1.5) vs Spirit Academy Green (+1.5)",
+     "grupo": "Map Handicap: REV (-1.5) vs Spirit Academy Green (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Revise",
+      "Spirit Academy Green"
+     ],
+     "p1": 0.515,
+     "spread": 0.57,
+     "liquidez": 192.529
     }
    ]
   },
   {
    "time_a": "Inner Circle Esports",
    "time_b": "Nexus",
-   "p_a": 0.645,
-   "p_b": 0.355,
+   "p_a": 0.655,
+   "p_b": 0.345,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 7438.5049,
-   "volume": 74.662308,
+   "liquidez": 12265.7389,
+   "volume": 25026.526276999997,
    "bo": 3,
    "torneio": "ROG Journey Group C",
    "inicio_utc": "2026-12-02 11:00:00+00",
@@ -640,9 +433,9 @@
       "Inner Circle Esports",
       "Nexus"
      ],
-     "p1": 0.6,
-     "spread": 0.04,
-     "liquidez": 2687.0184
+     "p1": 0.595,
+     "spread": 0.05,
+     "liquidez": 3341.2913
     },
     {
      "tipo": "child_moneyline",
@@ -653,9 +446,9 @@
       "Inner Circle Esports",
       "Nexus"
      ],
-     "p1": 0.615,
-     "spread": 0.03,
-     "liquidez": 3031.4312
+     "p1": 0.64,
+     "spread": 0.06,
+     "liquidez": 2777.8081
     },
     {
      "tipo": "totals",
@@ -666,9 +459,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.445,
-     "spread": 0.13,
-     "liquidez": 824.4778
+     "p1": 0.46,
+     "spread": 0.08,
+     "liquidez": 1100.4592
     },
     {
      "tipo": "map_handicap",
@@ -679,21 +472,21 @@
       "Inner Circle Esports",
       "Nexus"
      ],
-     "p1": 0.37,
-     "spread": 0.04,
-     "liquidez": 1534.9411
+     "p1": 0.38,
+     "spread": 0.08,
+     "liquidez": 1780.3415
     }
    ]
   },
   {
    "time_a": "Envy",
    "time_b": "Metizport",
-   "p_a": 0.625,
-   "p_b": 0.375,
+   "p_a": 0.6,
+   "p_b": 0.4,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 7257.8093,
-   "volume": 1244.625355,
+   "spread": 0.02,
+   "liquidez": 11497.8129,
+   "volume": 3232.2206509999996,
    "bo": 3,
    "torneio": "ROG Journey Group C",
    "inicio_utc": "2026-12-02 11:00:00+00",
@@ -708,9 +501,9 @@
       "Envy",
       "Metizport"
      ],
-     "p1": 0.565,
-     "spread": 0.03,
-     "liquidez": 3836.6021
+     "p1": 0.54,
+     "spread": 0.02,
+     "liquidez": 5110.9227
     },
     {
      "tipo": "child_moneyline",
@@ -721,9 +514,9 @@
       "Envy",
       "Metizport"
      ],
-     "p1": 0.62,
-     "spread": 0.04,
-     "liquidez": 3918.6202
+     "p1": 0.595,
+     "spread": 0.03,
+     "liquidez": 3679.1309
     },
     {
      "tipo": "totals",
@@ -734,9 +527,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.455,
-     "spread": 0.03,
-     "liquidez": 1796.4841
+     "p1": 0.46,
+     "spread": 0.02,
+     "liquidez": 2524.312
     },
     {
      "tipo": "map_handicap",
@@ -747,21 +540,21 @@
       "Envy",
       "Metizport"
      ],
-     "p1": 0.34,
-     "spread": 0.02,
-     "liquidez": 2274.8134
+     "p1": 0.335,
+     "spread": 0.03,
+     "liquidez": 3026.073
     }
    ]
   },
   {
    "time_a": "Fortress",
    "time_b": "MASONIC",
-   "p_a": 0.215,
-   "p_b": 0.785,
+   "p_a": 0.225,
+   "p_b": 0.775,
    "fonte_preco": "meio_do_livro",
    "spread": 0.05,
-   "liquidez": 4329.9261,
-   "volume": 54.0,
+   "liquidez": 7641.1386,
+   "volume": 132.01281799999998,
    "bo": 3,
    "torneio": "European Pro League Series 11 Closed Qualifier Group B",
    "inicio_utc": "2026-12-02 11:30:00+00",
@@ -776,9 +569,9 @@
       "Fortress",
       "MASONIC"
      ],
-     "p1": 0.555,
-     "spread": 0.73,
-     "liquidez": 107.9291
+     "p1": 0.54,
+     "spread": 0.72,
+     "liquidez": 92.4536
     },
     {
      "tipo": "child_moneyline",
@@ -789,9 +582,9 @@
       "Fortress",
       "MASONIC"
      ],
-     "p1": 0.555,
-     "spread": 0.73,
-     "liquidez": 102.0895
+     "p1": 0.51,
+     "spread": 0.42,
+     "liquidez": 176.6385
     },
     {
      "tipo": "totals",
@@ -802,89 +595,34 @@
       "Over",
       "Under"
      ],
-     "p1": 0.37,
-     "spread": 0.6,
-     "liquidez": 19.287
-    }
-   ]
-  },
-  {
-   "time_a": "Ryvex",
-   "time_b": "maybe",
-   "p_a": 0.305,
-   "p_b": 0.695,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.03,
-   "liquidez": 4240.6026,
-   "volume": 302.797419,
-   "bo": 3,
-   "torneio": "European Pro League Series 11 Closed Qualifier Group C",
-   "inicio_utc": "2026-12-01 09:00:00+00",
-   "evento": "cs2-ryvex-maybe-2026-12-01",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Ryvex vs maybe - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "Ryvex",
-      "maybe"
-     ],
-     "p1": 0.37,
-     "spread": 0.04,
-     "liquidez": 1673.2546
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Ryvex vs maybe - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "Ryvex",
-      "maybe"
-     ],
-     "p1": 0.365,
-     "spread": 0.03,
-     "liquidez": 1085.2941
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.395,
-     "spread": 0.55,
-     "liquidez": 22.9748
+     "p1": 0.39,
+     "spread": 0.24,
+     "liquidez": 41.9968
     },
     {
      "tipo": "map_handicap",
-     "pergunta": "Map Handicap: maybe (-1.5) vs Ryvex (+1.5)",
-     "grupo": "Map Handicap: maybe (-1.5) vs Ryvex (+1.5)",
+     "pergunta": "Map Handicap: MSC (-1.5) vs Fortress (+1.5)",
+     "grupo": "Map Handicap: MSC (-1.5) vs Fortress (+1.5)",
      "linha": -1.5,
      "lados": [
-      "maybe",
-      "Ryvex"
+      "MASONIC",
+      "Fortress"
      ],
-     "p1": 0.33,
-     "spread": 0.48,
-     "liquidez": 126.1189
+     "p1": 0.48,
+     "spread": 0.6,
+     "liquidez": 433.0029
     }
    ]
   },
   {
    "time_a": "BIG",
    "time_b": "EYEBALLERS",
-   "p_a": 0.695,
-   "p_b": 0.305,
+   "p_a": 0.71,
+   "p_b": 0.29,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 6674.3797,
-   "volume": 773.65857,
+   "spread": 0.02,
+   "liquidez": 6261.6052,
+   "volume": 1347.872996,
    "bo": 3,
    "torneio": "ROG Journey Group D",
    "inicio_utc": "2026-12-03 11:00:00+00",
@@ -899,9 +637,9 @@
       "BIG",
       "EYEBALLERS"
      ],
-     "p1": 0.565,
-     "spread": 0.69,
-     "liquidez": 1129.9025
+     "p1": 0.615,
+     "spread": 0.05,
+     "liquidez": 1440.4783
     },
     {
      "tipo": "child_moneyline",
@@ -912,9 +650,9 @@
       "BIG",
       "EYEBALLERS"
      ],
-     "p1": 0.455,
-     "spread": 0.55,
-     "liquidez": 1930.3523
+     "p1": 0.67,
+     "spread": 0.16,
+     "liquidez": 1850.3964
     },
     {
      "tipo": "totals",
@@ -925,9 +663,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.48,
-     "spread": 0.48,
-     "liquidez": 871.7535
+     "p1": 0.47,
+     "spread": 0.12,
+     "liquidez": 587.5586
     },
     {
      "tipo": "map_handicap",
@@ -938,21 +676,21 @@
       "BIG",
       "EYEBALLERS"
      ],
-     "p1": 0.53,
-     "spread": 0.3,
-     "liquidez": 1730.7396
+     "p1": 0.42,
+     "spread": 0.08,
+     "liquidez": 3413.9953
     }
    ]
   },
   {
    "time_a": "GamerLegion",
    "time_b": "SAW",
-   "p_a": 0.75,
-   "p_b": 0.25,
+   "p_a": 0.77,
+   "p_b": 0.23,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.04,
-   "liquidez": 4409.6479,
-   "volume": null,
+   "spread": 0.02,
+   "liquidez": 5826.7665,
+   "volume": 8.703704,
    "bo": 3,
    "torneio": "ROG Journey Group D",
    "inicio_utc": "2026-12-03 11:00:00+00",
@@ -967,9 +705,9 @@
       "GamerLegion",
       "SAW"
      ],
-     "p1": 0.515,
-     "spread": 0.59,
-     "liquidez": 1219.0949
+     "p1": 0.55,
+     "spread": 0.32,
+     "liquidez": 996.6079
     },
     {
      "tipo": "child_moneyline",
@@ -980,9 +718,9 @@
       "GamerLegion",
       "SAW"
      ],
-     "p1": 0.525,
-     "spread": 0.49,
-     "liquidez": 1311.057
+     "p1": 0.745,
+     "spread": 0.03,
+     "liquidez": 1841.7447
     },
     {
      "tipo": "totals",
@@ -993,9 +731,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.405,
-     "spread": 0.29,
-     "liquidez": 807.9505
+     "p1": 0.43,
+     "spread": 0.22,
+     "liquidez": 596.979
     },
     {
      "tipo": "map_handicap",
@@ -1006,527 +744,21 @@
       "GamerLegion",
       "SAW"
      ],
-     "p1": 0.595,
-     "spread": 0.23,
-     "liquidez": 1867.7393
-    }
-   ]
-  },
-  {
-   "time_a": "Young TigeRES",
-   "time_b": "Tulpar",
-   "p_a": 0.555,
-   "p_b": 0.445,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 6168.8654,
-   "volume": 1895.696523,
-   "bo": 3,
-   "torneio": "European Pro League Series 11 Closed Qualifier Group D",
-   "inicio_utc": "2026-12-01 11:30:00+00",
-   "evento": "cs2-ytigeres-tlpr-2026-12-01",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Young TigeRES vs Tulpar - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "Young TigeRES",
-      "Tulpar"
-     ],
-     "p1": 0.54,
-     "spread": 0.08,
-     "liquidez": 1040.278
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Young TigeRES vs Tulpar - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "Young TigeRES",
-      "Tulpar"
-     ],
-     "p1": 0.57,
-     "spread": 0.18,
-     "liquidez": 340.0596
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.46,
-     "spread": 0.64,
-     "liquidez": 23.2304
-    },
-    {
-     "tipo": "map_handicap",
-     "pergunta": "Map Handicap: Y.TigeRES (-1.5) vs Tulpar (+1.5)",
-     "grupo": "Map Handicap: Y.TigeRES (-1.5) vs Tulpar (+1.5)",
-     "linha": -1.5,
-     "lados": [
-      "Young TigeRES",
-      "Tulpar"
-     ],
-     "p1": 0.5,
-     "spread": 0.8,
-     "liquidez": 49.9623
-    }
-   ]
-  },
-  {
-   "time_a": "Nemiga",
-   "time_b": "MIBR",
-   "p_a": 0.555,
-   "p_b": 0.445,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 2508595.2119,
-   "volume": 244860.60977100002,
-   "bo": 3,
-   "torneio": "PGL Major Singapore Stage 2",
-   "inicio_utc": "2026-12-01 06:00:00+00",
-   "evento": "cs2-nemi1-mibr-2026-12-01",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Nemiga vs MIBR - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "Nemiga",
-      "MIBR"
-     ],
-     "p1": 0.515,
-     "spread": 0.01,
-     "liquidez": 104641.2826
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Nemiga vs MIBR - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "Nemiga",
-      "MIBR"
-     ],
-     "p1": 0.565,
-     "spread": 0.01,
-     "liquidez": 93439.3531
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.485,
-     "spread": 0.01,
-     "liquidez": 104563.6671
-    },
-    {
-     "tipo": "map_handicap",
-     "pergunta": "Map Handicap: NEMI (-1.5) vs MIBR (+1.5)",
-     "grupo": "Map Handicap: NEMI (-1.5) vs MIBR (+1.5)",
-     "linha": -1.5,
-     "lados": [
-      "Nemiga",
-      "MIBR"
-     ],
-     "p1": 0.31,
-     "spread": 0.02,
-     "liquidez": 126291.1936
-    },
-    {
-     "tipo": "round_handicap_game_1",
-     "pergunta": "Map 1 Rounds Handicap: Nemiga (-3.5) vs MIBR (+3.5)",
-     "grupo": "Map 1 Rounds Handicap: Nemiga (-3.5) vs MIBR (+3.5)",
-     "linha": -3.5,
-     "lados": [
-      "Nemiga",
-      "MIBR"
-     ],
-     "p1": 0.345,
-     "spread": 0.03,
-     "liquidez": 5826.3316
-    },
-    {
-     "tipo": "round_over_under_game_1",
-     "pergunta": "Map 1 Total Rounds: Over/Under 21.5",
-     "grupo": "Map 1 Total Rounds: Over/Under 21.5",
-     "linha": 21.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.51,
-     "spread": 0.02,
-     "liquidez": 5732.6051
-    },
-    {
-     "tipo": "round_over_under_game_2",
-     "pergunta": "Map 2 Total Rounds: Over/Under 21.5",
-     "grupo": "Map 2 Total Rounds: Over/Under 21.5",
-     "linha": 21.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
      "p1": 0.495,
      "spread": 0.03,
-     "liquidez": 4580.7938
-    },
-    {
-     "tipo": "round_handicap_game_2",
-     "pergunta": "Map 2 Rounds Handicap: Nemiga (-3.5) vs MIBR (+3.5)",
-     "grupo": "Map 2 Rounds Handicap: Nemiga (-3.5) vs MIBR (+3.5)",
-     "linha": -3.5,
-     "lados": [
-      "Nemiga",
-      "MIBR"
-     ],
-     "p1": 0.375,
-     "spread": 0.03,
-     "liquidez": 4636.9657
-    },
-    {
-     "tipo": "round_handicap_game_3",
-     "pergunta": "Map 3 Rounds Handicap: Nemiga (-3.5) vs MIBR (+3.5)",
-     "grupo": "Map 3 Rounds Handicap: Nemiga (-3.5) vs MIBR (+3.5)",
-     "linha": -3.5,
-     "lados": [
-      "Nemiga",
-      "MIBR"
-     ],
-     "p1": 0.51,
-     "spread": 0.88,
-     "liquidez": 11.9198
-    },
-    {
-     "tipo": "round_over_under_game_3",
-     "pergunta": "Map 3 Total Rounds: Over/Under 21.5",
-     "grupo": "Map 3 Total Rounds: Over/Under 21.5",
-     "linha": 21.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.29,
-     "spread": 0.48,
-     "liquidez": 18.2687
-    }
-   ]
-  },
-  {
-   "time_a": "TheMongolz",
-   "time_b": "Natus Vincere",
-   "p_a": 0.305,
-   "p_b": 0.695,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 1095588.422,
-   "volume": 124149.62314000001,
-   "bo": 3,
-   "torneio": "PGL Major Singapore Stage 2",
-   "inicio_utc": "2026-12-01 11:00:00+00",
-   "evento": "cs2-mglz-navi-2026-12-01",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: TheMongolz vs Natus Vincere - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "TheMongolz",
-      "Natus Vincere"
-     ],
-     "p1": 0.345,
-     "spread": 0.01,
-     "liquidez": 28604.785
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: TheMongolz vs Natus Vincere - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "TheMongolz",
-      "Natus Vincere"
-     ],
-     "p1": 0.405,
-     "spread": 0.01,
-     "liquidez": 26705.2402
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.46,
-     "spread": 0.02,
-     "liquidez": 52899.9174
-    },
-    {
-     "tipo": "map_handicap",
-     "pergunta": "Map Handicap: NAVI (-1.5) vs TheMongolz (+1.5)",
-     "grupo": "Map Handicap: NAVI (-1.5) vs TheMongolz (+1.5)",
-     "linha": -1.5,
-     "lados": [
-      "Natus Vincere",
-      "TheMongolz"
-     ],
-     "p1": 0.395,
-     "spread": 0.01,
-     "liquidez": 63248.0794
-    },
-    {
-     "tipo": "round_handicap_game_1",
-     "pergunta": "Map 1 Rounds Handicap: Natus Vincere (-3.5) vs TheMongolz (+3.5)",
-     "grupo": "Map 1 Rounds Handicap: Natus Vincere (-3.5) vs TheMongolz (+3.5)",
-     "linha": -3.5,
-     "lados": [
-      "Natus Vincere",
-      "TheMongolz"
-     ],
-     "p1": 0.455,
-     "spread": 0.01,
-     "liquidez": 5839.7493
-    },
-    {
-     "tipo": "round_over_under_game_1",
-     "pergunta": "Map 1 Total Rounds: Over/Under 21.5",
-     "grupo": "Map 1 Total Rounds: Over/Under 21.5",
-     "linha": 21.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.49,
-     "spread": 0.04,
-     "liquidez": 1435.1538
-    },
-    {
-     "tipo": "round_handicap_game_2",
-     "pergunta": "Map 2 Rounds Handicap: Natus Vincere (-3.5) vs TheMongolz (+3.5)",
-     "grupo": "Map 2 Rounds Handicap: Natus Vincere (-3.5) vs TheMongolz (+3.5)",
-     "linha": -3.5,
-     "lados": [
-      "Natus Vincere",
-      "TheMongolz"
-     ],
-     "p1": 0.38,
-     "spread": 0.02,
-     "liquidez": 1563.5141
-    },
-    {
-     "tipo": "round_over_under_game_2",
-     "pergunta": "Map 2 Total Rounds: Over/Under 21.5",
-     "grupo": "Map 2 Total Rounds: Over/Under 21.5",
-     "linha": 21.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.5,
-     "spread": 0.02,
-     "liquidez": 684.7173
-    },
-    {
-     "tipo": "round_handicap_game_3",
-     "pergunta": "Map 3 Rounds Handicap: Natus Vincere (-3.5) vs TheMongolz (+3.5)",
-     "grupo": "Map 3 Rounds Handicap: Natus Vincere (-3.5) vs TheMongolz (+3.5)",
-     "linha": -3.5,
-     "lados": [
-      "Natus Vincere",
-      "TheMongolz"
-     ],
-     "p1": 0.5,
-     "spread": 0.94,
-     "liquidez": 7.5197
-    },
-    {
-     "tipo": "round_over_under_game_3",
-     "pergunta": "Map 3 Total Rounds: Over/Under 21.5",
-     "grupo": "Map 3 Total Rounds: Over/Under 21.5",
-     "linha": 21.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.28,
-     "spread": 0.48,
-     "liquidez": 10.6798
-    }
-   ]
-  },
-  {
-   "time_a": "100 Thieves",
-   "time_b": "FlyQuest",
-   "p_a": 0.685,
-   "p_b": 0.315,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 1839543.7932,
-   "volume": 174445.39602900003,
-   "bo": 3,
-   "torneio": "PGL Major Singapore Stage 2",
-   "inicio_utc": "2026-12-01 08:30:00+00",
-   "evento": "cs2-100t-fly-2026-12-01",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: 100 Thieves vs FlyQuest - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "100 Thieves",
-      "FlyQuest"
-     ],
-     "p1": 0.605,
-     "spread": 0.01,
-     "liquidez": 87408.7499
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: 100 Thieves vs FlyQuest - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "100 Thieves",
-      "FlyQuest"
-     ],
-     "p1": 0.655,
-     "spread": 0.01,
-     "liquidez": 52069.004
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.445,
-     "spread": 0.01,
-     "liquidez": 56720.5321
-    },
-    {
-     "tipo": "map_handicap",
-     "pergunta": "Map Handicap: 100T (-1.5) vs FlyQuest (+1.5)",
-     "grupo": "Map Handicap: 100T (-1.5) vs FlyQuest (+1.5)",
-     "linha": -1.5,
-     "lados": [
-      "100 Thieves",
-      "FlyQuest"
-     ],
-     "p1": 0.405,
-     "spread": 0.01,
-     "liquidez": 75305.6925
-    },
-    {
-     "tipo": "round_handicap_game_1",
-     "pergunta": "Map 1 Rounds Handicap: 100 Thieves (-3.5) vs FlyQuest (+3.5)",
-     "grupo": "Map 1 Rounds Handicap: 100 Thieves (-3.5) vs FlyQuest (+3.5)",
-     "linha": -3.5,
-     "lados": [
-      "100 Thieves",
-      "FlyQuest"
-     ],
-     "p1": 0.41,
-     "spread": 0.02,
-     "liquidez": 4231.4157
-    },
-    {
-     "tipo": "round_over_under_game_1",
-     "pergunta": "Map 1 Total Rounds: Over/Under 21.5",
-     "grupo": "Map 1 Total Rounds: Over/Under 21.5",
-     "linha": 21.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.5,
-     "spread": 0.02,
-     "liquidez": 5674.0278
-    },
-    {
-     "tipo": "round_over_under_game_2",
-     "pergunta": "Map 2 Total Rounds: Over/Under 21.5",
-     "grupo": "Map 2 Total Rounds: Over/Under 21.5",
-     "linha": 21.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.48,
-     "spread": 0.04,
-     "liquidez": 6316.9378
-    },
-    {
-     "tipo": "round_handicap_game_2",
-     "pergunta": "Map 2 Rounds Handicap: 100 Thieves (-3.5) vs FlyQuest (+3.5)",
-     "grupo": "Map 2 Rounds Handicap: 100 Thieves (-3.5) vs FlyQuest (+3.5)",
-     "linha": -3.5,
-     "lados": [
-      "100 Thieves",
-      "FlyQuest"
-     ],
-     "p1": 0.455,
-     "spread": 0.03,
-     "liquidez": 4174.7985
-    },
-    {
-     "tipo": "round_handicap_game_3",
-     "pergunta": "Map 3 Rounds Handicap: 100 Thieves (-3.5) vs FlyQuest (+3.5)",
-     "grupo": "Map 3 Rounds Handicap: 100 Thieves (-3.5) vs FlyQuest (+3.5)",
-     "linha": -3.5,
-     "lados": [
-      "100 Thieves",
-      "FlyQuest"
-     ],
-     "p1": 0.485,
-     "spread": 0.87,
-     "liquidez": 13.9198
-    },
-    {
-     "tipo": "round_over_under_game_3",
-     "pergunta": "Map 3 Total Rounds: Over/Under 21.5",
-     "grupo": "Map 3 Total Rounds: Over/Under 21.5",
-     "linha": 21.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.275,
-     "spread": 0.49,
-     "liquidez": 10.3194
+     "liquidez": 3203.5676
     }
    ]
   },
   {
    "time_a": "STATE",
    "time_b": "NAVI Junior",
-   "p_a": 0.705,
-   "p_b": 0.295,
+   "p_a": 0.6,
+   "p_b": 0.4,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.13,
-   "liquidez": 1350.905,
-   "volume": null,
+   "spread": 0.04,
+   "liquidez": 5246.0826,
+   "volume": 620.4446829999999,
    "bo": 3,
    "torneio": "United21 Group D",
    "inicio_utc": "2026-12-02 11:30:00+00",
@@ -1541,9 +773,9 @@
       "STATE",
       "NAVI Junior"
      ],
-     "p1": 0.5,
-     "spread": 0.92,
-     "liquidez": 86.2198
+     "p1": 0.6,
+     "spread": 0.2,
+     "liquidez": 776.596
     },
     {
      "tipo": "child_moneyline",
@@ -1554,9 +786,9 @@
       "STATE",
       "NAVI Junior"
      ],
-     "p1": 0.5,
-     "spread": 0.92,
-     "liquidez": 86.2198
+     "p1": 0.6,
+     "spread": 0.2,
+     "liquidez": 631.0364
     },
     {
      "tipo": "totals",
@@ -1567,24 +799,24 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
-     "spread": 0.92,
-     "liquidez": 4.5192
+     "p1": 0.47,
+     "spread": 0.24,
+     "liquidez": 45.6594
     }
    ]
   },
   {
    "time_a": "TTG Esports",
    "time_b": "Falcons Force",
-   "p_a": 0.515,
-   "p_b": 0.485,
+   "p_a": 0.5,
+   "p_b": 0.5,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.63,
-   "liquidez": 123.1486,
-   "volume": null,
+   "spread": 0.06,
+   "liquidez": 3735.6283,
+   "volume": 28.703704000000002,
    "bo": 3,
    "torneio": "ESEA Advanced Europe Playoffs",
-   "inicio_utc": "2026-12-02 19:00:00+00",
+   "inicio_utc": "2026-12-02 15:00:00+00",
    "evento": "cs2-ttgesp-fal-2026-12-02",
    "mercados": [
     {
@@ -1596,9 +828,9 @@
       "TTG Esports",
       "Falcons Force"
      ],
-     "p1": 0.5,
-     "spread": 0.92,
-     "liquidez": 91.7796
+     "p1": 0.44,
+     "spread": 0.24,
+     "liquidez": 258.9047
     },
     {
      "tipo": "child_moneyline",
@@ -1609,9 +841,9 @@
       "TTG Esports",
       "Falcons Force"
      ],
-     "p1": 0.5,
-     "spread": 0.92,
-     "liquidez": 91.7796
+     "p1": 0.44,
+     "spread": 0.24,
+     "liquidez": 226.6604
     },
     {
      "tipo": "totals",
@@ -1622,21 +854,34 @@
       "Over",
       "Under"
      ],
-     "p1": 0.465,
-     "spread": 0.67,
-     "liquidez": 3.57
+     "p1": 0.45,
+     "spread": 0.24,
+     "liquidez": 98.4891
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: FAL.F (-1.5) vs TTG Esports (+1.5)",
+     "grupo": "Map Handicap: FAL.F (-1.5) vs TTG Esports (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Falcons Force",
+      "TTG Esports"
+     ],
+     "p1": 0.485,
+     "spread": 0.49,
+     "liquidez": 188.5407
     }
    ]
   },
   {
    "time_a": "ZOTIX",
    "time_b": "BANGARANGA",
-   "p_a": 0.5,
-   "p_b": 0.5,
+   "p_a": 0.505,
+   "p_b": 0.495,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.9,
-   "liquidez": 118.259,
-   "volume": null,
+   "spread": 0.07,
+   "liquidez": 3925.4336,
+   "volume": 8.240741,
    "bo": 3,
    "torneio": "ESEA Advanced Europe Playoffs",
    "inicio_utc": "2026-12-02 19:00:00+00",
@@ -1652,8 +897,8 @@
       "BANGARANGA"
      ],
      "p1": 0.5,
-     "spread": 0.92,
-     "liquidez": 91.5794
+     "spread": 0.24,
+     "liquidez": 148.6881
     },
     {
      "tipo": "child_moneyline",
@@ -1665,8 +910,8 @@
       "BANGARANGA"
      ],
      "p1": 0.5,
-     "spread": 0.92,
-     "liquidez": 91.5794
+     "spread": 0.22,
+     "liquidez": 207.0153
     },
     {
      "tipo": "totals",
@@ -1677,21 +922,34 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
-     "spread": 0.98,
-     "liquidez": 1.92
+     "p1": 0.47,
+     "spread": 0.66,
+     "liquidez": 45.9607
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: BANGARANGA (-1.5) vs ZOTIX (+1.5)",
+     "grupo": "Map Handicap: BANGARANGA (-1.5) vs ZOTIX (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "BANGARANGA",
+      "ZOTIX"
+     ],
+     "p1": 0.51,
+     "spread": 0.76,
+     "liquidez": 64.519
     }
    ]
   },
   {
    "time_a": "SINQU",
    "time_b": "Al Ahli",
-   "p_a": 0.53,
-   "p_b": 0.47,
+   "p_a": 0.46,
+   "p_b": 0.54,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.58,
-   "liquidez": 123.6594,
-   "volume": null,
+   "spread": 0.04,
+   "liquidez": 3528.7092,
+   "volume": 17.094717,
    "bo": 3,
    "torneio": "ESEA Advanced Europe Playoffs",
    "inicio_utc": "2026-12-02 19:00:00+00",
@@ -1706,9 +964,9 @@
       "SINQU",
       "Al Ahli"
      ],
-     "p1": 0.495,
-     "spread": 0.95,
-     "liquidez": 10.4794
+     "p1": 0.45,
+     "spread": 0.24,
+     "liquidez": 235.7024
     },
     {
      "tipo": "child_moneyline",
@@ -1719,9 +977,9 @@
       "SINQU",
       "Al Ahli"
      ],
-     "p1": 0.5,
-     "spread": 0.96,
-     "liquidez": 7.5796
+     "p1": 0.45,
+     "spread": 0.22,
+     "liquidez": 285.6864
     },
     {
      "tipo": "totals",
@@ -1732,21 +990,34 @@
       "Over",
       "Under"
      ],
-     "p1": 0.475,
-     "spread": 0.85,
-     "liquidez": 2.67
+     "p1": 0.36,
+     "spread": 0.38,
+     "liquidez": 58.8535
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: Al Ahli (-1.5) vs SINQU (+1.5)",
+     "grupo": "Map Handicap: Al Ahli (-1.5) vs SINQU (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Al Ahli",
+      "SINQU"
+     ],
+     "p1": 0.49,
+     "spread": 0.58,
+     "liquidez": 150.1528
     }
    ]
   },
   {
    "time_a": "eSuba",
    "time_b": "B8 Academy",
-   "p_a": 0.445,
-   "p_b": 0.555,
+   "p_a": 0.36,
+   "p_b": 0.64,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.61,
-   "liquidez": 21.4493,
-   "volume": null,
+   "spread": 0.06,
+   "liquidez": 3150.0299,
+   "volume": 92.462687,
    "bo": 3,
    "torneio": "ESEA Advanced Europe Playoffs",
    "inicio_utc": "2026-12-02 19:00:00+00",
@@ -1761,9 +1032,9 @@
       "eSuba",
       "B8 Academy"
      ],
-     "p1": 0.5,
-     "spread": 0.94,
-     "liquidez": 13.3792
+     "p1": 0.4,
+     "spread": 0.22,
+     "liquidez": 385.3745
     },
     {
      "tipo": "child_moneyline",
@@ -1774,9 +1045,9 @@
       "eSuba",
       "B8 Academy"
      ],
-     "p1": 0.5,
-     "spread": 0.96,
-     "liquidez": 7.5796
+     "p1": 0.4,
+     "spread": 0.22,
+     "liquidez": 318.918
     },
     {
      "tipo": "totals",
@@ -1787,21 +1058,34 @@
       "Over",
       "Under"
      ],
-     "p1": 0.48,
-     "spread": 0.86,
-     "liquidez": 2.62
+     "p1": 0.46,
+     "spread": 0.6,
+     "liquidez": 50.5776
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: B8.A (-1.5) vs eSuba (+1.5)",
+     "grupo": "Map Handicap: B8.A (-1.5) vs eSuba (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "B8 Academy",
+      "eSuba"
+     ],
+     "p1": 0.51,
+     "spread": 0.74,
+     "liquidez": 81.5543
     }
    ]
   },
   {
    "time_a": "PARTIZAN",
    "time_b": "Spirit Academy Green",
-   "p_a": 0.495,
-   "p_b": 0.505,
+   "p_a": 0.37,
+   "p_b": 0.63,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.91,
-   "liquidez": 116.9793,
-   "volume": null,
+   "spread": 0.1,
+   "liquidez": 3226.1505,
+   "volume": 24.705880999999998,
    "bo": 3,
    "torneio": "ESEA Advanced Europe Playoffs",
    "inicio_utc": "2026-12-02 19:00:00+00",
@@ -1816,9 +1100,9 @@
       "PARTIZAN",
       "Spirit Academy Green"
      ],
-     "p1": 0.5,
-     "spread": 0.92,
-     "liquidez": 91.5796
+     "p1": 0.54,
+     "spread": 0.64,
+     "liquidez": 143.3252
     },
     {
      "tipo": "child_moneyline",
@@ -1829,9 +1113,9 @@
       "PARTIZAN",
       "Spirit Academy Green"
      ],
-     "p1": 0.5,
-     "spread": 0.92,
-     "liquidez": 91.5796
+     "p1": 0.58,
+     "spread": 0.72,
+     "liquidez": 117.2177
     },
     {
      "tipo": "totals",
@@ -1842,24 +1126,37 @@
       "Over",
       "Under"
      ],
+     "p1": 0.345,
+     "spread": 0.35,
+     "liquidez": 39.3901
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: Spirit Academy Green (-1.5) vs PARTIZAN (+1.5)",
+     "grupo": "Map Handicap: Spirit Academy Green (-1.5) vs PARTIZAN (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Spirit Academy Green",
+      "PARTIZAN"
+     ],
      "p1": 0.5,
-     "spread": 0.98,
-     "liquidez": 1.92
+     "spread": 0.74,
+     "liquidez": 79.954
     }
    ]
   },
   {
    "time_a": "Fortress",
    "time_b": "Vitality Academy",
-   "p_a": 0.46,
-   "p_b": 0.54,
+   "p_a": 0.345,
+   "p_b": 0.655,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.82,
-   "liquidez": 120.3798,
+   "spread": 0.05,
+   "liquidez": 3226.9152,
    "volume": null,
    "bo": 3,
    "torneio": "ESEA Advanced Europe Playoffs",
-   "inicio_utc": "2026-12-02 19:00:00+00",
+   "inicio_utc": "2026-12-02 17:30:00+00",
    "evento": "cs2-for10-vita-2026-12-02",
    "mercados": [
     {
@@ -1871,9 +1168,9 @@
       "Fortress",
       "Vitality Academy"
      ],
-     "p1": 0.5,
-     "spread": 0.92,
-     "liquidez": 91.7796
+     "p1": 0.4,
+     "spread": 0.24,
+     "liquidez": 276.478
     },
     {
      "tipo": "child_moneyline",
@@ -1884,132 +1181,9 @@
       "Fortress",
       "Vitality Academy"
      ],
-     "p1": 0.5,
-     "spread": 0.92,
-     "liquidez": 91.7796
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.455,
-     "spread": 0.89,
-     "liquidez": 2.42
-    }
-   ]
-  },
-  {
-   "time_a": "Hype Tech",
-   "time_b": "BASEMENT BOYS",
-   "p_a": 0.62,
-   "p_b": 0.38,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.06,
-   "liquidez": 3032.1794,
-   "volume": 903.5064969999999,
-   "bo": 3,
-   "torneio": "CCT Europe Group Stage",
-   "inicio_utc": "2026-12-01 09:00:00+00",
-   "evento": "cs2-ht1-bmb-2026-12-01",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Hype Tech vs BASEMENT BOYS - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "Hype Tech",
-      "BASEMENT BOYS"
-     ],
-     "p1": 0.61,
-     "spread": 0.06,
-     "liquidez": 553.6879
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Hype Tech vs BASEMENT BOYS - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "Hype Tech",
-      "BASEMENT BOYS"
-     ],
-     "p1": 0.63,
-     "spread": 0.12,
-     "liquidez": 474.4268
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.5,
+     "p1": 0.4,
      "spread": 0.24,
-     "liquidez": 19.9038
-    },
-    {
-     "tipo": "map_handicap",
-     "pergunta": "Map Handicap: HT (-1.5) vs BASEMENT BOYS (+1.5)",
-     "grupo": "Map Handicap: HT (-1.5) vs BASEMENT BOYS (+1.5)",
-     "linha": -1.5,
-     "lados": [
-      "Hype Tech",
-      "BASEMENT BOYS"
-     ],
-     "p1": 0.505,
-     "spread": 0.71,
-     "liquidez": 87.2984
-    }
-   ]
-  },
-  {
-   "time_a": "ex-ASTRAL",
-   "time_b": "Leo Team",
-   "p_a": 0.515,
-   "p_b": 0.485,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 5194.2587,
-   "volume": 169.20128000000003,
-   "bo": 3,
-   "torneio": "CCT Europe Group Stage",
-   "inicio_utc": "2026-12-01 12:00:00+00",
-   "evento": "cs2-astral1-leo2-2026-12-01",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: ex-ASTRAL vs Leo Team - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "ex-ASTRAL",
-      "Leo Team"
-     ],
-     "p1": 0.46,
-     "spread": 0.44,
-     "liquidez": 905.8078
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: ex-ASTRAL vs Leo Team - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "ex-ASTRAL",
-      "Leo Team"
-     ],
-     "p1": 0.465,
-     "spread": 0.01,
-     "liquidez": 1009.7008
+     "liquidez": 378.1326
     },
     {
      "tipo": "totals",
@@ -2019,239 +1193,35 @@
      "lados": [
       "Over",
       "Under"
-     ],
-     "p1": 0.5,
-     "spread": 0.98,
-     "liquidez": 1.9198
-    },
-    {
-     "tipo": "map_handicap",
-     "pergunta": "Map Handicap: ex-ASTRAL (-1.5) vs Leo Team (+1.5)",
-     "grupo": "Map Handicap: ex-ASTRAL (-1.5) vs Leo Team (+1.5)",
-     "linha": -1.5,
-     "lados": [
-      "ex-ASTRAL",
-      "Leo Team"
      ],
      "p1": 0.36,
      "spread": 0.36,
-     "liquidez": 968.0638
-    }
-   ]
-  },
-  {
-   "time_a": "ex-RUSTEC",
-   "time_b": "Spectre Esports",
-   "p_a": 0.64,
-   "p_b": 0.36,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 4433.4877,
-   "volume": 1455.349508,
-   "bo": 3,
-   "torneio": "CCT Europe Group Stage",
-   "inicio_utc": "2026-12-01 15:00:00+00",
-   "evento": "cs2-rustec-spe1-2026-12-01",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: ex-RUSTEC vs Spectre Esports - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "ex-RUSTEC",
-      "Spectre Esports"
-     ],
-     "p1": 0.615,
-     "spread": 0.29,
-     "liquidez": 222.4509
+     "liquidez": 40.984
     },
     {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: ex-RUSTEC vs Spectre Esports - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: VIT.A (-1.5) vs Fortress (+1.5)",
+     "grupo": "Map Handicap: VIT.A (-1.5) vs Fortress (+1.5)",
+     "linha": -1.5,
      "lados": [
-      "ex-RUSTEC",
-      "Spectre Esports"
-     ],
-     "p1": 0.625,
-     "spread": 0.27,
-     "liquidez": 540.2255
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
+      "Vitality Academy",
+      "Fortress"
      ],
      "p1": 0.5,
-     "spread": 0.82,
-     "liquidez": 27.3212
-    },
-    {
-     "tipo": "map_handicap",
-     "pergunta": "Map Handicap: ex-RUSTEC (-1.5) vs Spectre Esports (+1.5)",
-     "grupo": "Map Handicap: ex-RUSTEC (-1.5) vs Spectre Esports (+1.5)",
-     "linha": -1.5,
-     "lados": [
-      "ex-RUSTEC",
-      "Spectre Esports"
-     ],
-     "p1": 0.3,
-     "spread": 0.34,
-     "liquidez": 50.9045
-    }
-   ]
-  },
-  {
-   "time_a": "BakS eSports",
-   "time_b": "Spectre Esports",
-   "p_a": 0.71,
-   "p_b": 0.29,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 5097.79,
-   "volume": 111.0,
-   "bo": 3,
-   "torneio": "CCT Europe Series #15 Group Stage",
-   "inicio_utc": "2026-12-01 18:00:00+00",
-   "evento": "cs2-baks-spe1-2026-12-01",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: BakS eSports vs Spectre Esports - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "BakS eSports",
-      "Spectre Esports"
-     ],
-     "p1": 0.66,
-     "spread": 0.06,
-     "liquidez": 464.5203
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: BakS eSports vs Spectre Esports - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "BakS eSports",
-      "Spectre Esports"
-     ],
-     "p1": 0.65,
-     "spread": 0.06,
-     "liquidez": 479.3574
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.5,
-     "spread": 0.94,
-     "liquidez": 21.0878
-    },
-    {
-     "tipo": "map_handicap",
-     "pergunta": "Map Handicap: BAKS (-1.5) vs Spectre Esports (+1.5)",
-     "grupo": "Map Handicap: BAKS (-1.5) vs Spectre Esports (+1.5)",
-     "linha": -1.5,
-     "lados": [
-      "BakS eSports",
-      "Spectre Esports"
-     ],
-     "p1": 0.48,
-     "spread": 0.02,
-     "liquidez": 892.2213
-    }
-   ]
-  },
-  {
-   "time_a": "Nice Try",
-   "time_b": "Donstu Esports",
-   "p_a": 0.615,
-   "p_b": 0.385,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 8866.163,
-   "volume": 308.120163,
-   "bo": 3,
-   "torneio": "CCT Europe Group Stage",
-   "inicio_utc": "2026-12-01 18:00:00+00",
-   "evento": "cs2-nicetr-don-2026-12-01",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Nice Try vs Donstu Esports - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "Nice Try",
-      "Donstu Esports"
-     ],
-     "p1": 0.595,
-     "spread": 0.03,
-     "liquidez": 1497.3614
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Nice Try vs Donstu Esports - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "Nice Try",
-      "Donstu Esports"
-     ],
-     "p1": 0.575,
-     "spread": 0.01,
-     "liquidez": 1394.2703
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.455,
-     "spread": 0.03,
-     "liquidez": 419.4065
-    },
-    {
-     "tipo": "map_handicap",
-     "pergunta": "Map Handicap: Nice Try (-1.5) vs Donstu Esports (+1.5)",
-     "grupo": "Map Handicap: Nice Try (-1.5) vs Donstu Esports (+1.5)",
-     "linha": -1.5,
-     "lados": [
-      "Nice Try",
-      "Donstu Esports"
-     ],
-     "p1": 0.345,
-     "spread": 0.03,
-     "liquidez": 1259.6831
+     "spread": 0.6,
+     "liquidez": 127.5389
     }
    ]
   },
   {
    "time_a": "FORZE Reload",
    "time_b": "Lunacy Team",
-   "p_a": 0.635,
-   "p_b": 0.365,
+   "p_a": 0.715,
+   "p_b": 0.285,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.11,
-   "liquidez": 2437.7749,
-   "volume": 62.0,
+   "spread": 0.01,
+   "liquidez": 6596.7391,
+   "volume": 1366.133665,
    "bo": 3,
    "torneio": "CCT Europe Group Stage",
    "inicio_utc": "2026-12-02 09:00:00+00",
@@ -2266,9 +1236,9 @@
       "FORZE Reload",
       "Lunacy Team"
      ],
-     "p1": 0.69,
-     "spread": 0.3,
-     "liquidez": 737.3148
+     "p1": 0.665,
+     "spread": 0.01,
+     "liquidez": 1956.5978
     },
     {
      "tipo": "child_moneyline",
@@ -2279,9 +1249,9 @@
       "FORZE Reload",
       "Lunacy Team"
      ],
-     "p1": 0.475,
-     "spread": 0.55,
-     "liquidez": 271.5913
+     "p1": 0.665,
+     "spread": 0.01,
+     "liquidez": 2230.2121
     },
     {
      "tipo": "totals",
@@ -2292,21 +1262,34 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
-     "spread": 0.88,
-     "liquidez": 9.3688
+     "p1": 0.43,
+     "spread": 0.24,
+     "liquidez": 147.6938
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: FORZE.R (-1.5) vs Lunacy Team (+1.5)",
+     "grupo": "Map Handicap: FORZE.R (-1.5) vs Lunacy Team (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "FORZE Reload",
+      "Lunacy Team"
+     ],
+     "p1": 0.435,
+     "spread": 0.03,
+     "liquidez": 2582.2461
     }
    ]
   },
   {
    "time_a": "Butterfly",
    "time_b": "XMETA",
-   "p_a": 0.63,
-   "p_b": 0.37,
+   "p_a": 0.665,
+   "p_b": 0.335,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.18,
-   "liquidez": 2527.5243,
-   "volume": 13.0,
+   "spread": 0.01,
+   "liquidez": 5150.5093,
+   "volume": 293.281266,
    "bo": 3,
    "torneio": "CCT Europe Series #15 Group Stage",
    "inicio_utc": "2026-12-02 12:00:00+00",
@@ -2321,9 +1304,9 @@
       "Butterfly",
       "XMETA"
      ],
-     "p1": 0.55,
-     "spread": 0.08,
-     "liquidez": 895.0297
+     "p1": 0.565,
+     "spread": 0.05,
+     "liquidez": 1943.394
     },
     {
      "tipo": "child_moneyline",
@@ -2334,9 +1317,9 @@
       "Butterfly",
       "XMETA"
      ],
-     "p1": 0.54,
-     "spread": 0.06,
-     "liquidez": 832.882
+     "p1": 0.525,
+     "spread": 0.11,
+     "liquidez": 1048.295
     },
     {
      "tipo": "totals",
@@ -2347,21 +1330,34 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
-     "spread": 0.98,
-     "liquidez": 1.9198
+     "p1": 0.47,
+     "spread": 0.22,
+     "liquidez": 97.6143
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: BTF (-1.5) vs XMETA (+1.5)",
+     "grupo": "Map Handicap: BTF (-1.5) vs XMETA (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Butterfly",
+      "XMETA"
+     ],
+     "p1": 0.495,
+     "spread": 0.37,
+     "liquidez": 960.8403
     }
    ]
   },
   {
    "time_a": "Johnny Speeds",
    "time_b": "BakS eSports",
-   "p_a": 0.41,
-   "p_b": 0.59,
+   "p_a": 0.405,
+   "p_b": 0.595,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.04,
-   "liquidez": 2697.911,
-   "volume": null,
+   "spread": 0.03,
+   "liquidez": 4962.9721,
+   "volume": 365.73593600000004,
    "bo": 3,
    "torneio": "CCT Europe Group Stage",
    "inicio_utc": "2026-12-02 12:00:00+00",
@@ -2376,9 +1372,9 @@
       "Johnny Speeds",
       "BakS eSports"
      ],
-     "p1": 0.425,
-     "spread": 0.05,
-     "liquidez": 882.9391
+     "p1": 0.42,
+     "spread": 0.06,
+     "liquidez": 1778.9846
     },
     {
      "tipo": "child_moneyline",
@@ -2389,9 +1385,9 @@
       "Johnny Speeds",
       "BakS eSports"
      ],
-     "p1": 0.425,
-     "spread": 0.05,
-     "liquidez": 1087.3969
+     "p1": 0.435,
+     "spread": 0.09,
+     "liquidez": 1670.998
     },
     {
      "tipo": "totals",
@@ -2403,20 +1399,33 @@
       "Under"
      ],
      "p1": 0.5,
-     "spread": 0.98,
-     "liquidez": 1.9198
+     "spread": 0.24,
+     "liquidez": 9.2798
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: BAKS (-1.5) vs Johnny Speeds (+1.5)",
+     "grupo": "Map Handicap: BAKS (-1.5) vs Johnny Speeds (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "BakS eSports",
+      "Johnny Speeds"
+     ],
+     "p1": 0.345,
+     "spread": 0.01,
+     "liquidez": 2020.985
     }
    ]
   },
   {
    "time_a": "maybe",
    "time_b": "Phantom",
-   "p_a": 0.45,
-   "p_b": 0.55,
+   "p_a": 0.185,
+   "p_b": 0.815,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.88,
-   "liquidez": 9.3499,
-   "volume": null,
+   "spread": 0.03,
+   "liquidez": 2315.9438,
+   "volume": 168.321298,
    "bo": 3,
    "torneio": "CCT Europe Group Stage",
    "inicio_utc": "2026-12-02 15:00:00+00",
@@ -2431,9 +1440,9 @@
       "maybe",
       "Phantom"
      ],
-     "p1": 0.5,
-     "spread": 0.94,
-     "liquidez": 13.4995
+     "p1": 0.285,
+     "spread": 0.23,
+     "liquidez": 145.5121
     },
     {
      "tipo": "child_moneyline",
@@ -2444,9 +1453,9 @@
       "maybe",
       "Phantom"
      ],
-     "p1": 0.5,
-     "spread": 0.94,
-     "liquidez": 13.0996
+     "p1": 0.385,
+     "spread": 0.43,
+     "liquidez": 52.9991
     },
     {
      "tipo": "totals",
@@ -2457,21 +1466,34 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
-     "spread": 0.98,
-     "liquidez": 1.9198
+     "p1": 0.395,
+     "spread": 0.55,
+     "liquidez": 38.2886
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: PHA (-1.5) vs maybe (+1.5)",
+     "grupo": "Map Handicap: PHA (-1.5) vs maybe (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Phantom",
+      "maybe"
+     ],
+     "p1": 0.52,
+     "spread": 0.72,
+     "liquidez": 80.3381
     }
    ]
   },
   {
    "time_a": "Leo Team",
    "time_b": "Lunacy Team",
-   "p_a": 0.575,
-   "p_b": 0.425,
+   "p_a": 0.555,
+   "p_b": 0.445,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 1480.0173,
-   "volume": 8.0,
+   "liquidez": 6146.1294,
+   "volume": 43.665455,
    "bo": 3,
    "torneio": "CCT Europe Series #15 Group Stage",
    "inicio_utc": "2026-12-02 18:00:00+00",
@@ -2486,9 +1508,9 @@
       "Leo Team",
       "Lunacy Team"
      ],
-     "p1": 0.58,
-     "spread": 0.04,
-     "liquidez": 925.7954
+     "p1": 0.55,
+     "spread": 0.22,
+     "liquidez": 957.488
     },
     {
      "tipo": "child_moneyline",
@@ -2499,9 +1521,9 @@
       "Leo Team",
       "Lunacy Team"
      ],
-     "p1": 0.455,
-     "spread": 0.29,
-     "liquidez": 889.3187
+     "p1": 0.575,
+     "spread": 0.03,
+     "liquidez": 1715.1803
     },
     {
      "tipo": "totals",
@@ -2512,20 +1534,33 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
-     "spread": 0.98,
-     "liquidez": 1.9198
+     "p1": 0.445,
+     "spread": 0.59,
+     "liquidez": 70.3016
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: Leo (-1.5) vs Lunacy Team (+1.5)",
+     "grupo": "Map Handicap: Leo (-1.5) vs Lunacy Team (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Leo Team",
+      "Lunacy Team"
+     ],
+     "p1": 0.355,
+     "spread": 0.03,
+     "liquidez": 774.2351
     }
    ]
   },
   {
    "time_a": "Butterfly",
    "time_b": "MOUZ NXT",
-   "p_a": 0.65,
-   "p_b": 0.35,
+   "p_a": 0.685,
+   "p_b": 0.315,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.18,
-   "liquidez": 2524.8308,
+   "spread": 0.01,
+   "liquidez": 5875.8422,
    "volume": 66.192074,
    "bo": 3,
    "torneio": "CCT Europe Group Stage",
@@ -2543,7 +1578,7 @@
      ],
      "p1": 0.56,
      "spread": 0.06,
-     "liquidez": 545.7022
+     "liquidez": 2010.5198
     },
     {
      "tipo": "child_moneyline",
@@ -2555,8 +1590,1998 @@
       "MOUZ NXT"
      ],
      "p1": 0.565,
+     "spread": 0.07,
+     "liquidez": 1954.9942
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.365,
+     "spread": 0.45,
+     "liquidez": 28.3755
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: BTF (-1.5) vs MOUZ NXT (+1.5)",
+     "grupo": "Map Handicap: BTF (-1.5) vs MOUZ NXT (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Butterfly",
+      "MOUZ NXT"
+     ],
+     "p1": 0.48,
+     "spread": 0.54,
+     "liquidez": 357.6752
+    }
+   ]
+  },
+  {
+   "time_a": "Lilmix",
+   "time_b": "Minkens finest",
+   "p_a": 0.675,
+   "p_b": 0.325,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.53,
+   "liquidez": 128.3791,
+   "volume": null,
+   "bo": 3,
+   "torneio": "Svenska Elitserien Playoffs",
+   "inicio_utc": "2026-12-04 09:00:00+00",
+   "evento": "cs2-lilmix-minken-2026-12-04",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Lilmix vs Minkens finest - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Lilmix",
+      "Minkens finest"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 98.6997
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Lilmix vs Minkens finest - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Lilmix",
+      "Minkens finest"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 98.6998
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.94,
+     "liquidez": 6.3999
+    }
+   ]
+  },
+  {
+   "time_a": "LEO",
+   "time_b": "Coinstep United",
+   "p_a": 0.495,
+   "p_b": 0.505,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.57,
+   "liquidez": 134.3881,
+   "volume": null,
+   "bo": 3,
+   "torneio": "Svenska Elitserien Playoffs",
+   "inicio_utc": "2026-12-04 09:00:00+00",
+   "evento": "cs2-leo4-coinst-2026-12-04",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: LEO vs Coinstep United - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "LEO",
+      "Coinstep United"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 98.6996
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: LEO vs Coinstep United - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "LEO",
+      "Coinstep United"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 98.6997
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.94,
+     "liquidez": 6.3996
+    }
+   ]
+  },
+  {
+   "time_a": "Vitality",
+   "time_b": "G2",
+   "p_a": 0.765,
+   "p_b": 0.235,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.01,
+   "liquidez": 387997.584,
+   "volume": 73852.23611800002,
+   "bo": 3,
+   "torneio": "PGL Major Singapore Stage 3",
+   "inicio_utc": "2026-12-02 09:00:00+00",
+   "evento": "cs2-vit-g2-2026-12-01",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Vitality vs G2 - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Vitality",
+      "G2"
+     ],
+     "p1": 0.675,
+     "spread": 0.01,
+     "liquidez": 39674.096
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Vitality vs G2 - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Vitality",
+      "G2"
+     ],
+     "p1": 0.72,
+     "spread": 0.02,
+     "liquidez": 37243.1296
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.41,
+     "spread": 0.02,
+     "liquidez": 68952.6286
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: VIT (-1.5) vs G2 (+1.5)",
+     "grupo": "Map Handicap: VIT (-1.5) vs G2 (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Vitality",
+      "G2"
+     ],
+     "p1": 0.495,
+     "spread": 0.01,
+     "liquidez": 136329.4693
+    },
+    {
+     "tipo": "round_handicap_game_1",
+     "pergunta": "Map 1 Rounds Handicap: Vitality (-3.5) vs G2 (+3.5)",
+     "grupo": "Map 1 Rounds Handicap: Vitality (-3.5) vs G2 (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "Vitality",
+      "G2"
+     ],
+     "p1": 0.465,
+     "spread": 0.03,
+     "liquidez": 30406.4321
+    },
+    {
+     "tipo": "round_over_under_game_1",
+     "pergunta": "Map 1 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 1 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.48,
+     "spread": 0.02,
+     "liquidez": 31499.643
+    },
+    {
+     "tipo": "round_handicap_game_2",
+     "pergunta": "Map 2 Rounds Handicap: Vitality (-3.5) vs G2 (+3.5)",
+     "grupo": "Map 2 Rounds Handicap: Vitality (-3.5) vs G2 (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "Vitality",
+      "G2"
+     ],
+     "p1": 0.515,
+     "spread": 0.03,
+     "liquidez": 30617.5822
+    },
+    {
+     "tipo": "round_over_under_game_2",
+     "pergunta": "Map 2 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 2 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.455,
+     "spread": 0.03,
+     "liquidez": 30427.4211
+    },
+    {
+     "tipo": "round_over_under_game_3",
+     "pergunta": "Map 3 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 3 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.49,
+     "spread": 0.02,
+     "liquidez": 17693.664
+    },
+    {
+     "tipo": "round_handicap_game_3",
+     "pergunta": "Map 3 Rounds Handicap: Vitality (-3.5) vs G2 (+3.5)",
+     "grupo": "Map 3 Rounds Handicap: Vitality (-3.5) vs G2 (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "Vitality",
+      "G2"
+     ],
+     "p1": 0.485,
+     "spread": 0.03,
+     "liquidez": 17578.5811
+    }
+   ]
+  },
+  {
+   "time_a": "MOUZ",
+   "time_b": "FUT Esports",
+   "p_a": 0.655,
+   "p_b": 0.345,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.01,
+   "liquidez": 325906.1233,
+   "volume": 34425.297178,
+   "bo": 3,
+   "torneio": "PGL Major Singapore Stage 3",
+   "inicio_utc": "2026-12-02 06:30:00+00",
+   "evento": "cs2-mouz-fut-2026-12-01",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: MOUZ vs FUT Esports - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "MOUZ",
+      "FUT Esports"
+     ],
+     "p1": 0.57,
+     "spread": 0.02,
+     "liquidez": 45117.3801
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: MOUZ vs FUT Esports - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "MOUZ",
+      "FUT Esports"
+     ],
+     "p1": 0.62,
+     "spread": 0.02,
+     "liquidez": 43059.6334
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.465,
+     "spread": 0.01,
+     "liquidez": 45394.5023
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: MOUZ (-1.5) vs FUT Esports (+1.5)",
+     "grupo": "Map Handicap: MOUZ (-1.5) vs FUT Esports (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "MOUZ",
+      "FUT Esports"
+     ],
+     "p1": 0.375,
+     "spread": 0.01,
+     "liquidez": 63574.9857
+    },
+    {
+     "tipo": "round_over_under_game_1",
+     "pergunta": "Map 1 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 1 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.505,
      "spread": 0.05,
-     "liquidez": 681.6766
+     "liquidez": 17772.0806
+    },
+    {
+     "tipo": "round_handicap_game_1",
+     "pergunta": "Map 1 Rounds Handicap: MOUZ (-3.5) vs FUT Esports (+3.5)",
+     "grupo": "Map 1 Rounds Handicap: MOUZ (-3.5) vs FUT Esports (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "MOUZ",
+      "FUT Esports"
+     ],
+     "p1": 0.385,
+     "spread": 0.05,
+     "liquidez": 16277.4331
+    },
+    {
+     "tipo": "round_handicap_game_2",
+     "pergunta": "Map 2 Rounds Handicap: MOUZ (-3.5) vs FUT Esports (+3.5)",
+     "grupo": "Map 2 Rounds Handicap: MOUZ (-3.5) vs FUT Esports (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "MOUZ",
+      "FUT Esports"
+     ],
+     "p1": 0.435,
+     "spread": 0.05,
+     "liquidez": 17697.4072
+    },
+    {
+     "tipo": "round_over_under_game_2",
+     "pergunta": "Map 2 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 2 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.495,
+     "spread": 0.03,
+     "liquidez": 17935.2156
+    },
+    {
+     "tipo": "round_over_under_game_3",
+     "pergunta": "Map 3 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 3 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.705,
+     "spread": 0.47,
+     "liquidez": 57.6396
+    },
+    {
+     "tipo": "round_handicap_game_3",
+     "pergunta": "Map 3 Rounds Handicap: MOUZ (-3.5) vs FUT Esports (+3.5)",
+     "grupo": "Map 3 Rounds Handicap: MOUZ (-3.5) vs FUT Esports (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "MOUZ",
+      "FUT Esports"
+     ],
+     "p1": 0.5,
+     "spread": 0.88,
+     "liquidez": 17.1197
+    }
+   ]
+  },
+  {
+   "time_a": "Spirit",
+   "time_b": "Astralis",
+   "p_a": 0.805,
+   "p_b": 0.195,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.01,
+   "liquidez": 274457.0614,
+   "volume": 51807.637074000006,
+   "bo": 3,
+   "torneio": "PGL Major Singapore Stage 3",
+   "inicio_utc": "2026-12-02 06:30:00+00",
+   "evento": "cs2-ts7-ast10-2026-12-02",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Spirit vs Astralis - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Spirit",
+      "Astralis"
+     ],
+     "p1": 0.725,
+     "spread": 0.01,
+     "liquidez": 49269.1184
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Spirit vs Astralis - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Spirit",
+      "Astralis"
+     ],
+     "p1": 0.765,
+     "spread": 0.01,
+     "liquidez": 48636.9867
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.385,
+     "spread": 0.01,
+     "liquidez": 76004.4335
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: TS (-1.5) vs Astralis (+1.5)",
+     "grupo": "Map Handicap: TS (-1.5) vs Astralis (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Spirit",
+      "Astralis"
+     ],
+     "p1": 0.535,
+     "spread": 0.01,
+     "liquidez": 137317.112
+    },
+    {
+     "tipo": "round_over_under_game_1",
+     "pergunta": "Map 1 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 1 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.465,
+     "spread": 0.03,
+     "liquidez": 30902.6627
+    },
+    {
+     "tipo": "round_handicap_game_1",
+     "pergunta": "Map 1 Rounds Handicap: Spirit (-3.5) vs Astralis (+3.5)",
+     "grupo": "Map 1 Rounds Handicap: Spirit (-3.5) vs Astralis (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "Spirit",
+      "Astralis"
+     ],
+     "p1": 0.525,
+     "spread": 0.03,
+     "liquidez": 31322.4102
+    },
+    {
+     "tipo": "round_handicap_game_2",
+     "pergunta": "Map 2 Rounds Handicap: Spirit (-3.5) vs Astralis (+3.5)",
+     "grupo": "Map 2 Rounds Handicap: Spirit (-3.5) vs Astralis (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "Spirit",
+      "Astralis"
+     ],
+     "p1": 0.57,
+     "spread": 0.06,
+     "liquidez": 30005.074
+    },
+    {
+     "tipo": "round_over_under_game_2",
+     "pergunta": "Map 2 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 2 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.435,
+     "spread": 0.05,
+     "liquidez": 30595.4314
+    },
+    {
+     "tipo": "round_handicap_game_3",
+     "pergunta": "Map 3 Rounds Handicap: Spirit (-3.5) vs Astralis (+3.5)",
+     "grupo": "Map 3 Rounds Handicap: Spirit (-3.5) vs Astralis (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "Spirit",
+      "Astralis"
+     ],
+     "p1": 0.52,
+     "spread": 0.04,
+     "liquidez": 17257.3807
+    },
+    {
+     "tipo": "round_over_under_game_3",
+     "pergunta": "Map 3 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 3 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.48,
+     "spread": 0.02,
+     "liquidez": 17531.112
+    }
+   ]
+  },
+  {
+   "time_a": "Team Falcons",
+   "time_b": "100 Thieves",
+   "p_a": 0.705,
+   "p_b": 0.295,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.01,
+   "liquidez": 297545.374,
+   "volume": 42022.241746,
+   "bo": 3,
+   "torneio": "PGL Major Singapore Stage 3",
+   "inicio_utc": "2026-12-02 04:00:00+00",
+   "evento": "cs2-fal2-100t-2026-12-02",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Team Falcons vs 100 Thieves - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Team Falcons",
+      "100 Thieves"
+     ],
+     "p1": 0.605,
+     "spread": 0.01,
+     "liquidez": 45176.9109
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Team Falcons vs 100 Thieves - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Team Falcons",
+      "100 Thieves"
+     ],
+     "p1": 0.655,
+     "spread": 0.01,
+     "liquidez": 39336.0406
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.435,
+     "spread": 0.01,
+     "liquidez": 71697.8419
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: FAL (-1.5) vs 100 Thieves (+1.5)",
+     "grupo": "Map Handicap: FAL (-1.5) vs 100 Thieves (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Team Falcons",
+      "100 Thieves"
+     ],
+     "p1": 0.41,
+     "spread": 0.02,
+     "liquidez": 114022.173
+    },
+    {
+     "tipo": "round_over_under_game_1",
+     "pergunta": "Map 1 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 1 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.485,
+     "spread": 0.03,
+     "liquidez": 31043.3988
+    },
+    {
+     "tipo": "round_handicap_game_1",
+     "pergunta": "Map 1 Rounds Handicap: Team Falcons (-3.5) vs 100 Thieves (+3.5)",
+     "grupo": "Map 1 Rounds Handicap: Team Falcons (-3.5) vs 100 Thieves (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "Team Falcons",
+      "100 Thieves"
+     ],
+     "p1": 0.42,
+     "spread": 0.02,
+     "liquidez": 33368.4448
+    },
+    {
+     "tipo": "round_handicap_game_2",
+     "pergunta": "Map 2 Rounds Handicap: Team Falcons (-3.5) vs 100 Thieves (+3.5)",
+     "grupo": "Map 2 Rounds Handicap: Team Falcons (-3.5) vs 100 Thieves (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "Team Falcons",
+      "100 Thieves"
+     ],
+     "p1": 0.45,
+     "spread": 0.02,
+     "liquidez": 30429.4651
+    },
+    {
+     "tipo": "round_over_under_game_2",
+     "pergunta": "Map 2 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 2 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.475,
+     "spread": 0.03,
+     "liquidez": 23488.586
+    },
+    {
+     "tipo": "round_over_under_game_3",
+     "pergunta": "Map 3 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 3 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.495,
+     "spread": 0.03,
+     "liquidez": 17212.5834
+    },
+    {
+     "tipo": "round_handicap_game_3",
+     "pergunta": "Map 3 Rounds Handicap: Team Falcons (-3.5) vs 100 Thieves (+3.5)",
+     "grupo": "Map 3 Rounds Handicap: Team Falcons (-3.5) vs 100 Thieves (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "Team Falcons",
+      "100 Thieves"
+     ],
+     "p1": 0.465,
+     "spread": 0.03,
+     "liquidez": 16920.49
+    }
+   ]
+  },
+  {
+   "time_a": "Kappa Bar",
+   "time_b": "Crown City Esport",
+   "p_a": 0.605,
+   "p_b": 0.395,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.71,
+   "liquidez": 121.5997,
+   "volume": null,
+   "bo": 3,
+   "torneio": "Svenska Elitserien Playoffs",
+   "inicio_utc": "2026-12-04 12:00:00+00",
+   "evento": "cs2-kappa1-cce1-2026-12-04",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Kappa Bar vs Crown City Esport - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Kappa Bar",
+      "Crown City Esport"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 98.6996
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Kappa Bar vs Crown City Esport - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Kappa Bar",
+      "Crown City Esport"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 98.6996
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.94,
+     "liquidez": 6.3997
+    }
+   ]
+  },
+  {
+   "time_a": "BetBoom Team",
+   "time_b": "Nemiga",
+   "p_a": 0.565,
+   "p_b": 0.435,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.01,
+   "liquidez": 273349.9935,
+   "volume": 64579.883054,
+   "bo": 3,
+   "torneio": "PGL Major Singapore Stage 3",
+   "inicio_utc": "2026-12-02 04:00:00+00",
+   "evento": "cs2-bb3-nemi1-2026-12-02",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: BetBoom Team vs Nemiga - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "BetBoom Team",
+      "Nemiga"
+     ],
+     "p1": 0.505,
+     "spread": 0.01,
+     "liquidez": 57483.8619
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: BetBoom Team vs Nemiga - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "BetBoom Team",
+      "Nemiga"
+     ],
+     "p1": 0.585,
+     "spread": 0.01,
+     "liquidez": 47290.0569
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.465,
+     "spread": 0.01,
+     "liquidez": 73772.931
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: BB (-1.5) vs Nemiga (+1.5)",
+     "grupo": "Map Handicap: BB (-1.5) vs Nemiga (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "BetBoom Team",
+      "Nemiga"
+     ],
+     "p1": 0.315,
+     "spread": 0.01,
+     "liquidez": 66325.4835
+    },
+    {
+     "tipo": "round_over_under_game_1",
+     "pergunta": "Map 1 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 1 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.505,
+     "spread": 0.03,
+     "liquidez": 30106.6897
+    },
+    {
+     "tipo": "round_handicap_game_1",
+     "pergunta": "Map 1 Rounds Handicap: BetBoom Team (-3.5) vs Nemiga (+3.5)",
+     "grupo": "Map 1 Rounds Handicap: BetBoom Team (-3.5) vs Nemiga (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "BetBoom Team",
+      "Nemiga"
+     ],
+     "p1": 0.345,
+     "spread": 0.01,
+     "liquidez": 26221.468
+    },
+    {
+     "tipo": "round_handicap_game_2",
+     "pergunta": "Map 2 Rounds Handicap: BetBoom Team (-3.5) vs Nemiga (+3.5)",
+     "grupo": "Map 2 Rounds Handicap: BetBoom Team (-3.5) vs Nemiga (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "BetBoom Team",
+      "Nemiga"
+     ],
+     "p1": 0.385,
+     "spread": 0.03,
+     "liquidez": 28554.2589
+    },
+    {
+     "tipo": "round_over_under_game_2",
+     "pergunta": "Map 2 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 2 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.495,
+     "spread": 0.05,
+     "liquidez": 30066.8764
+    },
+    {
+     "tipo": "round_over_under_game_3",
+     "pergunta": "Map 3 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 3 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.715,
+     "spread": 0.49,
+     "liquidez": 51.3485
+    },
+    {
+     "tipo": "round_handicap_game_3",
+     "pergunta": "Map 3 Rounds Handicap: BetBoom Team (-3.5) vs Nemiga (+3.5)",
+     "grupo": "Map 3 Rounds Handicap: BetBoom Team (-3.5) vs Nemiga (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "BetBoom Team",
+      "Nemiga"
+     ],
+     "p1": 0.49,
+     "spread": 0.94,
+     "liquidez": 8.3998
+    }
+   ]
+  },
+  {
+   "time_a": "Legacy",
+   "time_b": "Natus Vincere",
+   "p_a": 0.295,
+   "p_b": 0.705,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.01,
+   "liquidez": 178131.2267,
+   "volume": 22308.87745,
+   "bo": 3,
+   "torneio": "PGL Major Singapore Stage 3",
+   "inicio_utc": "2026-12-02 09:00:00+00",
+   "evento": "cs2-lgc-navi-2026-12-02",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Legacy vs Natus Vincere - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Legacy",
+      "Natus Vincere"
+     ],
+     "p1": 0.32,
+     "spread": 0.02,
+     "liquidez": 37991.332
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Legacy vs Natus Vincere - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Legacy",
+      "Natus Vincere"
+     ],
+     "p1": 0.375,
+     "spread": 0.01,
+     "liquidez": 37010.0222
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.435,
+     "spread": 0.01,
+     "liquidez": 66187.1083
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: NAVI (-1.5) vs Legacy (+1.5)",
+     "grupo": "Map Handicap: NAVI (-1.5) vs Legacy (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Natus Vincere",
+      "Legacy"
+     ],
+     "p1": 0.425,
+     "spread": 0.01,
+     "liquidez": 83437.7775
+    },
+    {
+     "tipo": "round_handicap_game_1",
+     "pergunta": "Map 1 Rounds Handicap: Natus Vincere (-3.5) vs Legacy (+3.5)",
+     "grupo": "Map 1 Rounds Handicap: Natus Vincere (-3.5) vs Legacy (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "Natus Vincere",
+      "Legacy"
+     ],
+     "p1": 0.48,
+     "spread": 0.02,
+     "liquidez": 30876.6006
+    },
+    {
+     "tipo": "round_over_under_game_1",
+     "pergunta": "Map 1 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 1 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.465,
+     "spread": 0.03,
+     "liquidez": 30889.4227
+    },
+    {
+     "tipo": "round_handicap_game_2",
+     "pergunta": "Map 2 Rounds Handicap: Natus Vincere (-3.5) vs Legacy (+3.5)",
+     "grupo": "Map 2 Rounds Handicap: Natus Vincere (-3.5) vs Legacy (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "Natus Vincere",
+      "Legacy"
+     ],
+     "p1": 0.435,
+     "spread": 0.03,
+     "liquidez": 30415.9743
+    },
+    {
+     "tipo": "round_over_under_game_2",
+     "pergunta": "Map 2 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 2 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.485,
+     "spread": 0.03,
+     "liquidez": 30858.7834
+    },
+    {
+     "tipo": "round_handicap_game_3",
+     "pergunta": "Map 3 Rounds Handicap: Natus Vincere (-3.5) vs Legacy (+3.5)",
+     "grupo": "Map 3 Rounds Handicap: Natus Vincere (-3.5) vs Legacy (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "Natus Vincere",
+      "Legacy"
+     ],
+     "p1": 0.5,
+     "spread": 0.76,
+     "liquidez": 189.0355
+    },
+    {
+     "tipo": "round_over_under_game_3",
+     "pergunta": "Map 3 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 3 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.295,
+     "spread": 0.47,
+     "liquidez": 234.6232
+    }
+   ]
+  },
+  {
+   "time_a": "FURIA",
+   "time_b": "NIP",
+   "p_a": 0.755,
+   "p_b": 0.245,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.01,
+   "liquidez": 108345.6095,
+   "volume": 33954.13908699999,
+   "bo": 3,
+   "torneio": "PGL Major Singapore Stage 3",
+   "inicio_utc": "2026-12-02 11:30:00+00",
+   "evento": "cs2-furia-nip-2026-12-02",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: FURIA vs NIP - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "FURIA",
+      "NIP"
+     ],
+     "p1": 0.665,
+     "spread": 0.01,
+     "liquidez": 4090.6755
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: FURIA vs NIP - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "FURIA",
+      "NIP"
+     ],
+     "p1": 0.715,
+     "spread": 0.03,
+     "liquidez": 2184.3305
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.415,
+     "spread": 0.01,
+     "liquidez": 30087.4095
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: FURIA (-1.5) vs NIP (+1.5)",
+     "grupo": "Map Handicap: FURIA (-1.5) vs NIP (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "FURIA",
+      "NIP"
+     ],
+     "p1": 0.475,
+     "spread": 0.01,
+     "liquidez": 42848.0929
+    },
+    {
+     "tipo": "round_over_under_game_1",
+     "pergunta": "Map 1 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 1 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.48,
+     "spread": 0.06,
+     "liquidez": 11629.3728
+    },
+    {
+     "tipo": "round_handicap_game_1",
+     "pergunta": "Map 1 Rounds Handicap: FURIA (-3.5) vs NIP (+3.5)",
+     "grupo": "Map 1 Rounds Handicap: FURIA (-3.5) vs NIP (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "FURIA",
+      "NIP"
+     ],
+     "p1": 0.45,
+     "spread": 0.04,
+     "liquidez": 11008.8668
+    },
+    {
+     "tipo": "round_over_under_game_2",
+     "pergunta": "Map 2 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 2 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.455,
+     "spread": 0.07,
+     "liquidez": 11632.6337
+    },
+    {
+     "tipo": "round_handicap_game_2",
+     "pergunta": "Map 2 Rounds Handicap: FURIA (-3.5) vs NIP (+3.5)",
+     "grupo": "Map 2 Rounds Handicap: FURIA (-3.5) vs NIP (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "FURIA",
+      "NIP"
+     ],
+     "p1": 0.51,
+     "spread": 0.14,
+     "liquidez": 11939.4634
+    },
+    {
+     "tipo": "round_over_under_game_3",
+     "pergunta": "Map 3 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 3 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.265,
+     "spread": 0.51,
+     "liquidez": 4.8
+    },
+    {
+     "tipo": "round_handicap_game_3",
+     "pergunta": "Map 3 Rounds Handicap: FURIA (-3.5) vs NIP (+3.5)",
+     "grupo": "Map 3 Rounds Handicap: FURIA (-3.5) vs NIP (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "FURIA",
+      "NIP"
+     ],
+     "p1": 0.5,
+     "spread": 0.98,
+     "liquidez": 2.4
+    }
+   ]
+  },
+  {
+   "time_a": "Aurora Gaming",
+   "time_b": "1WIN",
+   "p_a": 0.645,
+   "p_b": 0.355,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.01,
+   "liquidez": 109481.6838,
+   "volume": 47678.600082000004,
+   "bo": 3,
+   "torneio": "PGL Major Singapore Stage 3",
+   "inicio_utc": "2026-12-02 11:30:00+00",
+   "evento": "cs2-aur1-1win-2026-12-02",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Aurora Gaming vs 1WIN - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Aurora Gaming",
+      "1WIN"
+     ],
+     "p1": 0.575,
+     "spread": 0.01,
+     "liquidez": 2522.6336
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Aurora Gaming vs 1WIN - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Aurora Gaming",
+      "1WIN"
+     ],
+     "p1": 0.635,
+     "spread": 0.01,
+     "liquidez": 2310.7405
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.455,
+     "spread": 0.01,
+     "liquidez": 29268.7225
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: AUR (-1.5) vs 1WIN (+1.5)",
+     "grupo": "Map Handicap: AUR (-1.5) vs 1WIN (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Aurora Gaming",
+      "1WIN"
+     ],
+     "p1": 0.355,
+     "spread": 0.01,
+     "liquidez": 24167.9938
+    },
+    {
+     "tipo": "round_over_under_game_1",
+     "pergunta": "Map 1 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 1 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.505,
+     "spread": 0.05,
+     "liquidez": 12650.3503
+    },
+    {
+     "tipo": "round_handicap_game_1",
+     "pergunta": "Map 1 Rounds Handicap: Aurora Gaming (-3.5) vs 1WIN (+3.5)",
+     "grupo": "Map 1 Rounds Handicap: Aurora Gaming (-3.5) vs 1WIN (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "Aurora Gaming",
+      "1WIN"
+     ],
+     "p1": 0.385,
+     "spread": 0.07,
+     "liquidez": 11239.3669
+    },
+    {
+     "tipo": "round_over_under_game_2",
+     "pergunta": "Map 2 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 2 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.485,
+     "spread": 0.07,
+     "liquidez": 12437.4154
+    },
+    {
+     "tipo": "round_handicap_game_2",
+     "pergunta": "Map 2 Rounds Handicap: Aurora Gaming (-3.5) vs 1WIN (+3.5)",
+     "grupo": "Map 2 Rounds Handicap: Aurora Gaming (-3.5) vs 1WIN (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "Aurora Gaming",
+      "1WIN"
+     ],
+     "p1": 0.415,
+     "spread": 0.13,
+     "liquidez": 11599.6891
+    },
+    {
+     "tipo": "round_over_under_game_3",
+     "pergunta": "Map 3 Total Rounds: Over/Under 21.5",
+     "grupo": "Map 3 Total Rounds: Over/Under 21.5",
+     "linha": 21.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.475,
+     "spread": 0.53,
+     "liquidez": 750.6882
+    },
+    {
+     "tipo": "round_handicap_game_3",
+     "pergunta": "Map 3 Rounds Handicap: Aurora Gaming (-3.5) vs 1WIN (+3.5)",
+     "grupo": "Map 3 Rounds Handicap: Aurora Gaming (-3.5) vs 1WIN (+3.5)",
+     "linha": -3.5,
+     "lados": [
+      "Aurora Gaming",
+      "1WIN"
+     ],
+     "p1": 0.475,
+     "spread": 0.53,
+     "liquidez": 774.2687
+    }
+   ]
+  },
+  {
+   "time_a": "Zylic Gaming",
+   "time_b": "Animus Victoria",
+   "p_a": 0.5,
+   "p_b": 0.5,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.9,
+   "liquidez": 159.2595,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League Oceania Cup#4 Playoffs",
+   "inicio_utc": "2026-12-03 10:00:00+00",
+   "evento": "cs2-zyl-anv-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Zylic Gaming vs Animus Victoria - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Zylic Gaming",
+      "Animus Victoria"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 100.0998
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Zylic Gaming vs Animus Victoria - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Zylic Gaming",
+      "Animus Victoria"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 100.0997
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.98,
+     "liquidez": 2.4
+    }
+   ]
+  },
+  {
+   "time_a": "MARKandLARRY",
+   "time_b": "5dads",
+   "p_a": 0.39,
+   "p_b": 0.61,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.2,
+   "liquidez": 787.5891,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League Oceania Cup#4 Playoffs",
+   "inicio_utc": "2026-12-04 10:00:00+00",
+   "evento": "cs2-mandl-5dad-2026-12-04",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: MARKandLARRY vs 5dads - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "MARKandLARRY",
+      "5dads"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 104.0997
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: MARKandLARRY vs 5dads - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "MARKandLARRY",
+      "5dads"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 104.0998
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.94,
+     "liquidez": 6.4
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: 5DAD (-1.5) vs MARKandLARRY (+1.5)",
+     "grupo": "Map Handicap: 5DAD (-1.5) vs MARKandLARRY (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "5dads",
+      "MARKandLARRY"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 20.1198
+    }
+   ]
+  },
+  {
+   "time_a": "Rooster",
+   "time_b": "Staqued",
+   "p_a": 0.755,
+   "p_b": 0.245,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.41,
+   "liquidez": 350.8766,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League Oceania Cup#4 Playoffs",
+   "inicio_utc": "2026-12-04 10:00:00+00",
+   "evento": "cs2-rstr-staque-2026-12-04",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Rooster vs Staqued - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Rooster",
+      "Staqued"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 104.0996
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Rooster vs Staqued - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Rooster",
+      "Staqued"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 104.0999
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.94,
+     "liquidez": 6.3997
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: RSTR (-1.5) vs Staqued (+1.5)",
+     "grupo": "Map Handicap: RSTR (-1.5) vs Staqued (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Rooster",
+      "Staqued"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 20.1197
+    }
+   ]
+  },
+  {
+   "time_a": "KZG",
+   "time_b": "Ground Zero",
+   "p_a": 0.5,
+   "p_b": 0.5,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.9,
+   "liquidez": 119.9996,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League Oceania Cup#4 Playoffs",
+   "inicio_utc": "2026-12-04 10:00:00+00",
+   "evento": "cs2-kzg-gz1-2026-12-04",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: KZG vs Ground Zero - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "KZG",
+      "Ground Zero"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 104.0998
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: KZG vs Ground Zero - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "KZG",
+      "Ground Zero"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 104.0998
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.94,
+     "liquidez": 6.3998
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: GZ (-1.5) vs KZG (+1.5)",
+     "grupo": "Map Handicap: GZ (-1.5) vs KZG (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Ground Zero",
+      "KZG"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 20.0396
+    }
+   ]
+  },
+  {
+   "time_a": "DENDELE CS",
+   "time_b": "BTH",
+   "p_a": 0.77,
+   "p_b": 0.23,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.36,
+   "liquidez": 330.269,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League South America Cup #4 Playoffs",
+   "inicio_utc": "2026-12-03 22:00:00+00",
+   "evento": "cs2-dendel-bth-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: DENDELE CS vs BTH - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "DENDELE CS",
+      "BTH"
+     ],
+     "p1": 0.735,
+     "spread": 0.45,
+     "liquidez": 216.2189
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: DENDELE CS vs BTH - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "DENDELE CS",
+      "BTH"
+     ],
+     "p1": 0.635,
+     "spread": 0.65,
+     "liquidez": 180.1596
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 9.5999
+    }
+   ]
+  },
+  {
+   "time_a": "Axorfy Gaming",
+   "time_b": "Procyon Gaming",
+   "p_a": 0.575,
+   "p_b": 0.425,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.15,
+   "liquidez": 1006.901,
+   "volume": 113.823286,
+   "bo": 3,
+   "torneio": "ESL Challenger League South America Cup #4 Playoffs",
+   "inicio_utc": "2026-12-03 22:00:00+00",
+   "evento": "cs2-axorfy-pcy-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Axorfy Gaming vs Procyon Gaming - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Axorfy Gaming",
+      "Procyon Gaming"
+     ],
+     "p1": 0.545,
+     "spread": 0.21,
+     "liquidez": 162.6809
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Axorfy Gaming vs Procyon Gaming - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Axorfy Gaming",
+      "Procyon Gaming"
+     ],
+     "p1": 0.605,
+     "spread": 0.15,
+     "liquidez": 172.3704
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.98,
+     "liquidez": 2.4
+    }
+   ]
+  },
+  {
+   "time_a": "ShindeN",
+   "time_b": "BORRACHEIROS",
+   "p_a": 0.905,
+   "p_b": 0.095,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.05,
+   "liquidez": 965.4147,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League South America Cup #4 Playoffs",
+   "inicio_utc": "2026-12-03 22:00:00+00",
+   "evento": "cs2-shin-chama-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: ShindeN vs BORRACHEIROS - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "ShindeN",
+      "BORRACHEIROS"
+     ],
+     "p1": 0.795,
+     "spread": 0.05,
+     "liquidez": 355.6194
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: ShindeN vs BORRACHEIROS - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "ShindeN",
+      "BORRACHEIROS"
+     ],
+     "p1": 0.84,
+     "spread": 0.04,
+     "liquidez": 262.7849
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.8,
+     "liquidez": 53.1179
+    }
+   ]
+  },
+  {
+   "time_a": "ALKA",
+   "time_b": "BARCA",
+   "p_a": 0.195,
+   "p_b": 0.805,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.09,
+   "liquidez": 557.229,
+   "volume": 97.25999999999999,
+   "bo": 3,
+   "torneio": "ESL Challenger League South America Cup #4 Playoffs",
+   "inicio_utc": "2026-12-03 22:00:00+00",
+   "evento": "cs2-alkaa-bar2-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: ALKA vs BARCA - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "ALKA",
+      "BARCA"
+     ],
+     "p1": 0.26,
+     "spread": 0.04,
+     "liquidez": 243.4137
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: ALKA vs BARCA - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "ALKA",
+      "BARCA"
+     ],
+     "p1": 0.175,
+     "spread": 0.11,
+     "liquidez": 213.9828
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.98,
+     "liquidez": 2.4
+    }
+   ]
+  },
+  {
+   "time_a": "paiN",
+   "time_b": "RED Canids Academy",
+   "p_a": 0.71,
+   "p_b": 0.29,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.28,
+   "liquidez": 717.1992,
+   "volume": 5.666667,
+   "bo": 3,
+   "torneio": "ESL Challenger League South America Cup #4 Playoffs",
+   "inicio_utc": "2026-12-03 22:00:00+00",
+   "evento": "cs2-pain-reda-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: paiN vs RED Canids Academy - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "paiN",
+      "RED Canids Academy"
+     ],
+     "p1": 0.585,
+     "spread": 0.41,
+     "liquidez": 288.0334
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: paiN vs RED Canids Academy - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "paiN",
+      "RED Canids Academy"
+     ],
+     "p1": 0.635,
+     "spread": 0.33,
+     "liquidez": 283.3445
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 11.7702
+    }
+   ]
+  },
+  {
+   "time_a": "Isurus",
+   "time_b": "Galorys",
+   "p_a": 0.2,
+   "p_b": 0.8,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.14,
+   "liquidez": 1203.6891,
+   "volume": 540.5,
+   "bo": 3,
+   "torneio": "ESL Challenger League South America Cup #4 Playoffs",
+   "inicio_utc": "2026-12-03 22:00:00+00",
+   "evento": "cs2-isg-gls1-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Isurus vs Galorys - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Isurus",
+      "Galorys"
+     ],
+     "p1": 0.345,
+     "spread": 0.05,
+     "liquidez": 330.6711
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Isurus vs Galorys - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Isurus",
+      "Galorys"
+     ],
+     "p1": 0.26,
+     "spread": 0.12,
+     "liquidez": 250.3465
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.88,
+     "liquidez": 15.4791
+    }
+   ]
+  },
+  {
+   "time_a": "Turma do Pagode",
+   "time_b": "Low Cortisol",
+   "p_a": 0.555,
+   "p_b": 0.445,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.07,
+   "liquidez": 904.2163,
+   "volume": 186.065661,
+   "bo": 3,
+   "torneio": "ESL Challenger League South America Cup #4 Playoffs",
+   "inicio_utc": "2026-12-03 22:00:00+00",
+   "evento": "cs2-tdp-lowcor1-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Turma do Pagode vs Low Cortisol - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Turma do Pagode",
+      "Low Cortisol"
+     ],
+     "p1": 0.55,
+     "spread": 0.24,
+     "liquidez": 244.3766
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Turma do Pagode vs Low Cortisol - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Turma do Pagode",
+      "Low Cortisol"
+     ],
+     "p1": 0.54,
+     "spread": 0.06,
+     "liquidez": 344.7129
     },
     {
      "tipo": "totals",
@@ -2568,10 +3593,1250 @@
       "Under"
      ],
      "p1": 0.505,
-     "spread": 0.89,
-     "liquidez": 9.7495
+     "spread": 0.81,
+     "liquidez": 48.6193
     }
    ]
+  },
+  {
+   "time_a": "MEIA NOITE",
+   "time_b": "BESTIA",
+   "p_a": 0.175,
+   "p_b": 0.825,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.17,
+   "liquidez": 1455.9247,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League South America Cup #4 Playoffs",
+   "inicio_utc": "2026-12-03 22:00:00+00",
+   "evento": "cs2-meiano-bst-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: MEIA NOITE vs BESTIA - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "MEIA NOITE",
+      "BESTIA"
+     ],
+     "p1": 0.49,
+     "spread": 0.62,
+     "liquidez": 319.1757
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: MEIA NOITE vs BESTIA - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "MEIA NOITE",
+      "BESTIA"
+     ],
+     "p1": 0.48,
+     "spread": 0.72,
+     "liquidez": 348.5399
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.98,
+     "liquidez": 2.4
+    }
+   ]
+  },
+  {
+   "time_a": "Not A Squad Esports",
+   "time_b": "THE GRIT",
+   "p_a": 0.5,
+   "p_b": 0.5,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.9,
+   "liquidez": 156.1998,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League Asia Cup #4 Playoffs",
+   "inicio_utc": "2026-12-03 14:00:00+00",
+   "evento": "cs2-nas-thegri-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Not A Squad Esports vs THE GRIT - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Not A Squad Esports",
+      "THE GRIT"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 100.0998
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Not A Squad Esports vs THE GRIT - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Not A Squad Esports",
+      "THE GRIT"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 100.0993
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.98,
+     "liquidez": 2.4
+    }
+   ]
+  },
+  {
+   "time_a": "Kaleido Gaming",
+   "time_b": "Xi'anTaiChangGui",
+   "p_a": 0.505,
+   "p_b": 0.495,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.91,
+   "liquidez": 119.6585,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League Asia Cup #4 Playoffs",
+   "inicio_utc": "2026-12-03 14:00:00+00",
+   "evento": "cs2-kg-tcg-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Kaleido Gaming vs Xi'anTaiChangGui - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Kaleido Gaming",
+      "Xi'anTaiChangGui"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 100.0987
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Kaleido Gaming vs Xi'anTaiChangGui - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Kaleido Gaming",
+      "Xi'anTaiChangGui"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 100.0994
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.98,
+     "liquidez": 2.3999
+    }
+   ]
+  },
+  {
+   "time_a": "YOTA",
+   "time_b": "The Huns Esports",
+   "p_a": 0.505,
+   "p_b": 0.495,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.89,
+   "liquidez": 154.5896,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League Asia Cup #4 Playoffs",
+   "inicio_utc": "2026-12-03 14:00:00+00",
+   "evento": "cs2-yota-the9-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: YOTA vs The Huns Esports - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "YOTA",
+      "The Huns Esports"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 100.0997
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: YOTA vs The Huns Esports - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "YOTA",
+      "The Huns Esports"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 100.0998
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.98,
+     "liquidez": 2.3999
+    }
+   ]
+  },
+  {
+   "time_a": "Alter Ego",
+   "time_b": "Wept Xyloid Melancholy",
+   "p_a": 0.51,
+   "p_b": 0.49,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.88,
+   "liquidez": 153.8991,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League Asia Cup #4 Playoffs",
+   "inicio_utc": "2026-12-03 14:00:00+00",
+   "evento": "cs2-ae2-wxm-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Alter Ego vs Wept Xyloid Melancholy - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Alter Ego",
+      "Wept Xyloid Melancholy"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 100.0997
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Alter Ego vs Wept Xyloid Melancholy - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Alter Ego",
+      "Wept Xyloid Melancholy"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 100.0995
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.98,
+     "liquidez": 2.3999
+    }
+   ]
+  },
+  {
+   "time_a": "Legion",
+   "time_b": "Avengers",
+   "p_a": 0.495,
+   "p_b": 0.505,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.89,
+   "liquidez": 153.9495,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League Asia Cup #4 Playoffs",
+   "inicio_utc": "2026-12-03 14:00:00+00",
+   "evento": "cs2-legion-avg1-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Legion vs Avengers - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Legion",
+      "Avengers"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 100.0999
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Legion vs Avengers - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Legion",
+      "Avengers"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 100.0996
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.98,
+     "liquidez": 2.3999
+    }
+   ]
+  },
+  {
+   "time_a": "Morningstar",
+   "time_b": "Revenge",
+   "p_a": 0.585,
+   "p_b": 0.415,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.63,
+   "liquidez": 156.6894,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League Asia Cup #4 Playoffs",
+   "inicio_utc": "2026-12-03 14:00:00+00",
+   "evento": "cs2-mornin-rev-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Morningstar vs Revenge - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Morningstar",
+      "Revenge"
+     ],
+     "p1": 0.495,
+     "spread": 0.91,
+     "liquidez": 93.5991
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Morningstar vs Revenge - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Morningstar",
+      "Revenge"
+     ],
+     "p1": 0.495,
+     "spread": 0.91,
+     "liquidez": 93.5997
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.98,
+     "liquidez": 2.3999
+    }
+   ]
+  },
+  {
+   "time_a": "bLight NV",
+   "time_b": "NEXVOID",
+   "p_a": 0.495,
+   "p_b": 0.505,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.89,
+   "liquidez": 154.3998,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League Asia Cup #4 Playoffs",
+   "inicio_utc": "2026-12-03 14:00:00+00",
+   "evento": "cs2-blight1-nexvoi-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: bLight NV vs NEXVOID - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "bLight NV",
+      "NEXVOID"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 100.0992
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: bLight NV vs NEXVOID - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "bLight NV",
+      "NEXVOID"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 100.0994
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.98,
+     "liquidez": 2.3999
+    }
+   ]
+  },
+  {
+   "time_a": "Voca",
+   "time_b": "Wanted Goons",
+   "p_a": 0.52,
+   "p_b": 0.48,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.88,
+   "liquidez": 150.4993,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League North America Cup #4 Playoffs",
+   "inicio_utc": "2026-12-04 02:00:00+00",
+   "evento": "cs2-voc-wg-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Voca vs Wanted Goons - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Voca",
+      "Wanted Goons"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 104.0996
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Voca vs Wanted Goons - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Voca",
+      "Wanted Goons"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 104.014
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.94,
+     "liquidez": 6.3998
+    }
+   ]
+  },
+  {
+   "time_a": "Overtake",
+   "time_b": "Villainous",
+   "p_a": 0.605,
+   "p_b": 0.395,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.19,
+   "liquidez": 685.5688,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League North America Cup #4 Playoffs",
+   "inicio_utc": "2026-12-04 02:00:00+00",
+   "evento": "cs2-ot2-vil1-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Overtake vs Villainous - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Overtake",
+      "Villainous"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 104.0996
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Overtake vs Villainous - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Overtake",
+      "Villainous"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 104.0996
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.94,
+     "liquidez": 6.3998
+    }
+   ]
+  },
+  {
+   "time_a": "FarmVille",
+   "time_b": "Marsborne",
+   "p_a": 0.5,
+   "p_b": 0.5,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.92,
+   "liquidez": 126.9996,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League North America Cup #4 Playoffs",
+   "inicio_utc": "2026-12-04 02:00:00+00",
+   "evento": "cs2-farmvi-mars-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: FarmVille vs Marsborne - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "FarmVille",
+      "Marsborne"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 104.0996
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: FarmVille vs Marsborne - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "FarmVille",
+      "Marsborne"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 104.0996
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.94,
+     "liquidez": 6.3998
+    }
+   ]
+  },
+  {
+   "time_a": "LAG Gaming",
+   "time_b": "NuTorious",
+   "p_a": 0.76,
+   "p_b": 0.24,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.3,
+   "liquidez": 806.2569,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League North America Cup #4 Playoffs",
+   "inicio_utc": "2026-12-04 02:00:00+00",
+   "evento": "cs2-lag-nt-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: LAG Gaming vs NuTorious - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "LAG Gaming",
+      "NuTorious"
+     ],
+     "p1": 0.49,
+     "spread": 0.88,
+     "liquidez": 111.196
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: LAG Gaming vs NuTorious - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "LAG Gaming",
+      "NuTorious"
+     ],
+     "p1": 0.52,
+     "spread": 0.82,
+     "liquidez": 125.1993
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.94,
+     "liquidez": 6.3998
+    }
+   ]
+  },
+  {
+   "time_a": "Kodex Esports",
+   "time_b": "regain",
+   "p_a": 0.315,
+   "p_b": 0.685,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.33,
+   "liquidez": 384.3782,
+   "volume": 10.0,
+   "bo": 3,
+   "torneio": "ESL Challenger League North America Cup #4 Playoffs",
+   "inicio_utc": "2026-12-04 02:00:00+00",
+   "evento": "cs2-kodexe-regain-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Kodex Esports vs regain - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Kodex Esports",
+      "regain"
+     ],
+     "p1": 0.52,
+     "spread": 0.82,
+     "liquidez": 115.919
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Kodex Esports vs regain - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Kodex Esports",
+      "regain"
+     ],
+     "p1": 0.5,
+     "spread": 0.78,
+     "liquidez": 136.0984
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.94,
+     "liquidez": 6.3998
+    }
+   ]
+  },
+  {
+   "time_a": "Desi Boyz",
+   "time_b": "EMPIRE",
+   "p_a": 0.4,
+   "p_b": 0.6,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.14,
+   "liquidez": 695.8453,
+   "volume": 208.063524,
+   "bo": 3,
+   "torneio": "ESL Challenger League North America Cup #4 Playoffs",
+   "inicio_utc": "2026-12-04 02:00:00+00",
+   "evento": "cs2-db-emp2-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Desi Boyz vs EMPIRE - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Desi Boyz",
+      "EMPIRE"
+     ],
+     "p1": 0.47,
+     "spread": 0.84,
+     "liquidez": 120.1997
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Desi Boyz vs EMPIRE - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Desi Boyz",
+      "EMPIRE"
+     ],
+     "p1": 0.505,
+     "spread": 0.77,
+     "liquidez": 136.3293
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.94,
+     "liquidez": 6.3994
+    }
+   ]
+  },
+  {
+   "time_a": "Club 333",
+   "time_b": "Without a Roof",
+   "p_a": 0.5,
+   "p_b": 0.5,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.92,
+   "liquidez": 126.9996,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League North America Cup #4 Playoffs",
+   "inicio_utc": "2026-12-04 02:00:00+00",
+   "evento": "cs2-club33-withou-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Club 333 vs Without a Roof - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Club 333",
+      "Without a Roof"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 104.0996
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Club 333 vs Without a Roof - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Club 333",
+      "Without a Roof"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 104.0996
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.94,
+     "liquidez": 6.3998
+    }
+   ]
+  },
+  {
+   "time_a": "magic",
+   "time_b": "SAW Youngsters",
+   "p_a": 0.75,
+   "p_b": 0.25,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.36,
+   "liquidez": 427.5198,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League Europe Cup #13 Group A",
+   "inicio_utc": "2026-12-03 14:00:00+00",
+   "evento": "cs2-mgc-sawy-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: magic vs SAW Youngsters - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "magic",
+      "SAW Youngsters"
+     ],
+     "p1": 0.545,
+     "spread": 0.77,
+     "liquidez": 148.4587
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: magic vs SAW Youngsters - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "magic",
+      "SAW Youngsters"
+     ],
+     "p1": 0.54,
+     "spread": 0.8,
+     "liquidez": 138.2092
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.53,
+     "spread": 0.9,
+     "liquidez": 13.5694
+    }
+   ]
+  },
+  {
+   "time_a": "Johnny Speeds",
+   "time_b": "WRAITH PCIFIC",
+   "p_a": 0.405,
+   "p_b": 0.595,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.21,
+   "liquidez": 714.4721,
+   "volume": 61.326531,
+   "bo": 3,
+   "torneio": "ESL Challenger League Europe Cup #13 Group A",
+   "inicio_utc": "2026-12-03 14:00:00+00",
+   "evento": "cs2-js1-wraith-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Johnny Speeds",
+      "WRAITH PCIFIC"
+     ],
+     "p1": 0.58,
+     "spread": 0.62,
+     "liquidez": 91.7896
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Johnny Speeds vs WRAITH PCIFIC - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Johnny Speeds",
+      "WRAITH PCIFIC"
+     ],
+     "p1": 0.44,
+     "spread": 0.24,
+     "liquidez": 91.8997
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.48,
+     "spread": 0.24,
+     "liquidez": 10.5499
+    }
+   ]
+  },
+  {
+   "time_a": "PRIVATE",
+   "time_b": "MOUZ NXT",
+   "p_a": 0.67,
+   "p_b": 0.33,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.22,
+   "liquidez": 595.7796,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League Europe Cup #13 Group B",
+   "inicio_utc": "2026-12-03 14:00:00+00",
+   "evento": "cs2-priv-mouzn-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: PRIVATE vs MOUZ NXT - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "PRIVATE",
+      "MOUZ NXT"
+     ],
+     "p1": 0.53,
+     "spread": 0.32,
+     "liquidez": 220.1687
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: PRIVATE vs MOUZ NXT - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "PRIVATE",
+      "MOUZ NXT"
+     ],
+     "p1": 0.585,
+     "spread": 0.37,
+     "liquidez": 239.5494
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.45,
+     "spread": 0.22,
+     "liquidez": 134.4288
+    }
+   ]
+  },
+  {
+   "time_a": "Inner Circle Academy",
+   "time_b": "Lavked",
+   "p_a": 0.54,
+   "p_b": 0.46,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.14,
+   "liquidez": 344.1492,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League Europe Cup #13 Group B",
+   "inicio_utc": "2026-12-03 14:00:00+00",
+   "evento": "cs2-innerc-lavked-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Inner Circle Academy vs Lavked - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Inner Circle Academy",
+      "Lavked"
+     ],
+     "p1": 0.49,
+     "spread": 0.24,
+     "liquidez": 95.8998
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Inner Circle Academy vs Lavked - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Inner Circle Academy",
+      "Lavked"
+     ],
+     "p1": 0.56,
+     "spread": 0.24,
+     "liquidez": 102.8898
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.24,
+     "liquidez": 6.2
+    }
+   ]
+  },
+  {
+   "time_a": "Infinite",
+   "time_b": "VELQOR",
+   "p_a": 0.5,
+   "p_b": 0.5,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.9,
+   "liquidez": 158.0198,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League Europe Cup #13 Group C",
+   "inicio_utc": "2026-12-03 14:00:00+00",
+   "evento": "cs2-inf6-vlq-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Infinite vs VELQOR - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Infinite",
+      "VELQOR"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 100.0998
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Infinite vs VELQOR - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Infinite",
+      "VELQOR"
+     ],
+     "p1": 0.5,
+     "spread": 0.92,
+     "liquidez": 100.0998
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.5,
+     "spread": 0.98,
+     "liquidez": 2.4
+    }
+   ]
+  },
+  {
+   "time_a": "33",
+   "time_b": "G2 Ares",
+   "p_a": 0.695,
+   "p_b": 0.305,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.31,
+   "liquidez": 694.0303,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League Europe Cup #13 Group C",
+   "inicio_utc": "2026-12-03 14:00:00+00",
+   "evento": "cs2-331-g2a-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: 33 vs G2 Ares - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "33",
+      "G2 Ares"
+     ],
+     "p1": 0.65,
+     "spread": 0.3,
+     "liquidez": 238.8892
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: 33 vs G2 Ares - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "33",
+      "G2 Ares"
+     ],
+     "p1": 0.495,
+     "spread": 0.73,
+     "liquidez": 156.3088
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.625,
+     "spread": 0.63,
+     "liquidez": 63.6699
+    }
+   ]
+  },
+  {
+   "time_a": "Acend",
+   "time_b": "Balkan Outlaws",
+   "p_a": 0.78,
+   "p_b": 0.22,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.2,
+   "liquidez": 374.2905,
+   "volume": null,
+   "bo": 3,
+   "torneio": "ESL Challenger League Europe Cup #13 Group D",
+   "inicio_utc": "2026-12-03 14:00:00+00",
+   "evento": "cs2-ace1-bal2-2026-12-03",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Acend vs Balkan Outlaws - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Acend",
+      "Balkan Outlaws"
+     ],
+     "p1": 0.58,
+     "spread": 0.4,
+     "liquidez": 158.3071
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Acend vs Balkan Outlaws - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Acend",
+      "Balkan Outlaws"
+     ],
+     "p1": 0.64,
+     "spread": 0.44,
+     "liquidez": 141.306
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.52,
+     "spread": 0.94,
+     "liquidez": 2.65
+    }
+   ]
+  },
+  {
+   "time_a": "Grêmio Esports",
+   "time_b": "MIBR fe",
+   "p_a": 0.5,
+   "p_b": 0.5,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.88,
+   "liquidez": 163.8869,
+   "volume": null,
+   "bo": 1,
+   "torneio": "Gamers Club Liga Série A Group B",
+   "inicio_utc": "2026-12-02 19:00:00+00",
+   "evento": "cs2-grmioe-mibrf-2026-12-02",
+   "mercados": []
+  },
+  {
+   "time_a": "NOORG",
+   "time_b": "QUINTESSÊNCIA",
+   "p_a": 0.495,
+   "p_b": 0.505,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.91,
+   "liquidez": 149.2155,
+   "volume": null,
+   "bo": 1,
+   "torneio": "Gamers Club Liga Série A Group C",
+   "inicio_utc": "2026-12-03 19:00:00+00",
+   "evento": "cs2-noo-quin-2026-12-03",
+   "mercados": []
   }
  ]
 }
