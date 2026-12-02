@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-01T06:07:10+00:00",
+ "atualizado_em": "2026-12-02T03:28:49+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -720,6 +720,41 @@
    "time_a": "Alliance",
    "time_b": "Betclic Apogee Esports",
    "inicio_utc": "2026-11-30T18:00:00+00:00",
+   "placar": "",
+   "torneio": "Journey Winter 2026"
+  },
+  {
+   "time_a": "Nemiga Gaming",
+   "time_b": "MIBR",
+   "inicio_utc": "2026-12-01T06:00:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "100 Thieves",
+   "time_b": "FlyQuest",
+   "inicio_utc": "2026-12-01T08:20:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "B8",
+   "time_b": "PURE",
+   "inicio_utc": "2026-12-01T11:00:00+00:00",
+   "placar": "",
+   "torneio": "Journey Winter 2026"
+  },
+  {
+   "time_a": "The MongolZ",
+   "time_b": "Natus Vincere",
+   "inicio_utc": "2026-12-01T11:20:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "B8",
+   "time_b": "Iberian Soul",
+   "inicio_utc": "2026-12-01T14:15:00+00:00",
    "placar": "",
    "torneio": "Journey Winter 2026"
   }

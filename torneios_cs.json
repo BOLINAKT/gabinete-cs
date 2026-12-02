@@ -17232,6 +17232,11 @@
 "sem_ano": true,
 "tier": "C"
 },
+"E-spordi Meistriliiga/Season 5": {
+"fim": "2026-12-13",
+"inicio": "2026-10-11",
+"tier": "C"
+},
 "E-sport-bet Celebration Show Match": {
 "fim": "2015-06-23",
 "fora": true,
@@ -33835,6 +33840,11 @@
 "inicio": "2026-03-22",
 "pendente": false,
 "sem_ano": true,
+"tier": "C"
+},
+"Esporto A Lyga/Season 4": {
+"fim": "2026-12-12",
+"inicio": "2026-10-11",
 "tier": "C"
 },
 "Esports 13/Copa Cheetos": {
@@ -51507,6 +51517,12 @@
 "inicio": "2022-04-20",
 "pendente": false,
 "sem_ano": true,
+"tier": "C"
+},
+"Intel Master Challenger/Season 10": {
+"fim": "2026-11-06",
+"inicio": "2026-11-06",
+"pendente": true,
 "tier": "C"
 },
 "Intel/Grand Slam/1": {
