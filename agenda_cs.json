@@ -1,318 +1,21 @@
 {
- "lido_em": "2026-12-02T03:28:48Z",
+ "lido_em": "2026-12-03T03:04:44Z",
  "jogos": [
   {
-   "pagina": "ESEA/Season 59/Advanced/North America",
-   "tier": "C",
-   "inicio_utc": "2026-12-02T01:30:00Z",
-   "time1": "nutorious",
-   "time2": "the holy squid empire",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
    "pagina": "CROSSFIRE/Season 7",
    "tier": "C",
-   "inicio_utc": "2026-12-02T02:00:00Z",
-   "time1": "iowa stormboar",
-   "time2": "detonate",
-   "bo": 3,
-   "mapas_jogados": 1
-  },
-  {
-   "pagina": "ESEA/Season 59/Advanced/North America",
-   "tier": "C",
-   "inicio_utc": "2026-12-02T02:00:00Z",
-   "time1": "elusive (american team)",
-   "time2": "team skyline",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CROSSFIRE/Season 7",
-   "tier": "C",
-   "inicio_utc": "2026-12-02T03:00:00Z",
+   "inicio_utc": "2026-12-03T01:00:00Z",
    "time1": "overtake sector",
-   "time2": "milk esports",
+   "time2": "elusive (american team)",
    "bo": 3,
    "mapas_jogados": 0
   },
   {
-   "pagina": "PGL/2026/Singapore/Stage 3",
-   "tier": "S",
-   "inicio_utc": "2026-12-02T04:00:00Z",
-   "time1": "bb team",
-   "time2": "nemiga",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "PGL/2026/Singapore/Stage 3",
-   "tier": "S",
-   "inicio_utc": "2026-12-02T04:00:00Z",
-   "time1": "falcons",
-   "time2": "100t",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "PGL/2026/Singapore/Stage 3",
-   "tier": "S",
-   "inicio_utc": "2026-12-02T06:30:00Z",
-   "time1": "mouz",
-   "time2": "fut",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "PGL/2026/Singapore/Stage 3",
-   "tier": "S",
-   "inicio_utc": "2026-12-02T06:30:00Z",
-   "time1": "spirit",
-   "time2": "astralis",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Intermediate/Oceania",
+   "pagina": "CROSSFIRE/Season 7",
    "tier": "C",
-   "inicio_utc": "2026-12-02T08:30:00Z",
-   "time1": "madlikewizards",
-   "time2": "kzg",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 16",
-   "tier": "B",
-   "inicio_utc": "2026-12-02T09:00:00Z",
-   "time1": "forze reload",
-   "time2": "lunacy team",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "PGL/2026/Singapore/Stage 3",
-   "tier": "S",
-   "inicio_utc": "2026-12-02T09:00:00Z",
-   "time1": "vit",
-   "time2": "g2",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "PGL/2026/Singapore/Stage 3",
-   "tier": "S",
-   "inicio_utc": "2026-12-02T09:00:00Z",
-   "time1": "legacy",
-   "time2": "navi",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "European Pro League/Series 11/Play-In",
-   "tier": "C",
-   "inicio_utc": "2026-12-02T09:00:00Z",
-   "time1": "spirit green",
-   "time2": "revise",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Journey/2026/Winter",
-   "tier": "B",
-   "inicio_utc": "2026-12-02T11:00:00Z",
-   "time1": "ic",
-   "time2": "nexus",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Journey/2026/Winter",
-   "tier": "B",
-   "inicio_utc": "2026-12-02T11:00:00Z",
-   "time1": "nv",
-   "time2": "metizport",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "PGL/2026/Singapore/Stage 3",
-   "tier": "S",
-   "inicio_utc": "2026-12-02T11:30:00Z",
-   "time1": "furia",
-   "time2": "nip",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "PGL/2026/Singapore/Stage 3",
-   "tier": "S",
-   "inicio_utc": "2026-12-02T11:30:00Z",
-   "time1": "aurora",
-   "time2": "1w",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "European Pro League/Series 11/Play-In",
-   "tier": "C",
-   "inicio_utc": "2026-12-02T11:30:00Z",
-   "time1": "masonic",
-   "time2": "fortress",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "United21/Season 59",
-   "tier": "C",
-   "inicio_utc": "2026-12-02T11:30:00Z",
-   "time1": "wopa",
-   "time2": "navi jr",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 16",
-   "tier": "B",
-   "inicio_utc": "2026-12-02T12:00:00Z",
-   "time1": "johnny speeds",
-   "time2": "baks",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 15",
-   "tier": "B",
-   "inicio_utc": "2026-12-02T12:00:00Z",
-   "time1": "ex-butterfly",
-   "time2": "xmeta",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 16",
-   "tier": "B",
-   "inicio_utc": "2026-12-02T15:00:00Z",
-   "time1": "phantom",
-   "time2": "maybe.ua",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 15",
-   "tier": "B",
-   "inicio_utc": "2026-12-02T15:00:00Z",
-   "time1": "forze reload",
-   "time2": "noir verse",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 16",
-   "tier": "B",
-   "inicio_utc": "2026-12-02T18:00:00Z",
-   "time1": "ex-butterfly",
-   "time2": "mnxt",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 15",
-   "tier": "B",
-   "inicio_utc": "2026-12-02T18:00:00Z",
-   "time1": "leo team",
-   "time2": "lunacy team",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Advanced/Europe",
-   "tier": "C",
-   "inicio_utc": "2026-12-02T19:00:00Z",
-   "time1": "ttg",
-   "time2": "falcons force",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Advanced/Europe",
-   "tier": "C",
-   "inicio_utc": "2026-12-02T19:00:00Z",
-   "time1": "bangaranga",
-   "time2": "zotix",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Advanced/Europe",
-   "tier": "C",
-   "inicio_utc": "2026-12-02T19:00:00Z",
-   "time1": "sinqu",
-   "time2": "al ahli",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Advanced/Europe",
-   "tier": "C",
-   "inicio_utc": "2026-12-02T19:00:00Z",
-   "time1": "b8 academy",
-   "time2": "esuba",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Advanced/Europe",
-   "tier": "C",
-   "inicio_utc": "2026-12-02T19:00:00Z",
-   "time1": "fortress",
-   "time2": "vitality academy",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Advanced/Europe",
-   "tier": "C",
-   "inicio_utc": "2026-12-02T19:00:00Z",
-   "time1": "spirit green",
-   "time2": "partizan",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Main/Europe",
-   "tier": "C",
-   "inicio_utc": "2026-12-02T19:00:00Z",
-   "time1": "vp.future",
-   "time2": "nemesis academy",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Main/Europe",
-   "tier": "C",
-   "inicio_utc": "2026-12-02T19:00:00Z",
-   "time1": "trafficpills",
-   "time2": "brest esport",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Main/Europe",
-   "tier": "C",
-   "inicio_utc": "2026-12-02T19:00:00Z",
-   "time1": "m33",
-   "time2": "borealis",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Main/Europe",
-   "tier": "C",
-   "inicio_utc": "2026-12-02T19:00:00Z",
-   "time1": "fish123",
-   "time2": "way in future",
+   "inicio_utc": "2026-12-03T02:00:00Z",
+   "time1": "detonate",
+   "time2": "lag",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -355,9 +58,90 @@
   {
    "pagina": "ESEA/Season 59/Advanced/North America",
    "tier": "C",
+   "inicio_utc": "2026-12-03T02:00:00Z",
+   "time1": "nutorious",
+   "time2": "team skyline",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Advanced/North America",
+   "tier": "C",
    "inicio_utc": "2026-12-03T02:30:00Z",
    "time1": "desi boyz",
    "time2": "exodia (south american team)",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Stage 3",
+   "tier": "S",
+   "inicio_utc": "2026-12-03T04:00:00Z",
+   "time1": "spirit",
+   "time2": "nemiga",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Stage 3",
+   "tier": "S",
+   "inicio_utc": "2026-12-03T04:00:00Z",
+   "time1": "mouz",
+   "time2": "100t",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Stage 3",
+   "tier": "S",
+   "inicio_utc": "2026-12-03T06:30:00Z",
+   "time1": "fut",
+   "time2": "g2",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Stage 3",
+   "tier": "S",
+   "inicio_utc": "2026-12-03T06:30:00Z",
+   "time1": "bb team",
+   "time2": "legacy",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "European Pro League/Series 11/Play-In",
+   "tier": "C",
+   "inicio_utc": "2026-12-03T09:00:00Z",
+   "time1": "bebop",
+   "time2": "tulpar.kz",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CCT/2026/Europe/Series 16",
+   "tier": "B",
+   "inicio_utc": "2026-12-03T09:00:00Z",
+   "time1": "forze reload",
+   "time2": "mnxt",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Stage 3",
+   "tier": "S",
+   "inicio_utc": "2026-12-03T09:00:00Z",
+   "time1": "falcons",
+   "time2": "1w",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Stage 3",
+   "tier": "S",
+   "inicio_utc": "2026-12-03T09:00:00Z",
+   "time1": "vit",
+   "time2": "astralis",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -385,6 +169,42 @@
    "inicio_utc": "2026-12-03T11:00:00Z",
    "time1": "gl",
    "time2": "saw",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "European Pro League/Series 11/Play-In",
+   "tier": "C",
+   "inicio_utc": "2026-12-03T11:30:00Z",
+   "time1": "donstu",
+   "time2": "ryvex",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Stage 3",
+   "tier": "S",
+   "inicio_utc": "2026-12-03T11:30:00Z",
+   "time1": "furia",
+   "time2": "navi",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Stage 3",
+   "tier": "S",
+   "inicio_utc": "2026-12-03T11:30:00Z",
+   "time1": "aurora",
+   "time2": "nip",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CCT/2026/Europe/Series 16",
+   "tier": "B",
+   "inicio_utc": "2026-12-03T12:00:00Z",
+   "time1": "baks",
+   "time2": "basement boys",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -520,6 +340,24 @@
    "inicio_utc": "2026-12-03T14:00:00Z",
    "time1": "nice try",
    "time2": "mellren",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CCT/2026/Europe/Series 16",
+   "tier": "B",
+   "inicio_utc": "2026-12-03T15:00:00Z",
+   "time1": "ex-rustec",
+   "time2": "leo team",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CCT/2026/Europe/Series 16",
+   "tier": "B",
+   "inicio_utc": "2026-12-03T18:00:00Z",
+   "time1": "ex-astral",
+   "time2": "spectre esports",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -668,6 +506,15 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "European Pro League/Series 11/Play-In",
+   "tier": "C",
+   "inicio_utc": "2026-12-04T09:00:00Z",
+   "time1": "glitch agency",
+   "time2": "masonic",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "Svenska Elitserien/2026/Fall",
    "tier": "B",
    "inicio_utc": "2026-12-04T09:00:00Z",
@@ -682,6 +529,15 @@
    "inicio_utc": "2026-12-04T09:00:00Z",
    "time1": "leo",
    "time2": "coinstep",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CCT/2026/Europe/Series 16",
+   "tier": "B",
+   "inicio_utc": "2026-12-04T09:00:00Z",
+   "time1": "phantom",
+   "time2": "donstu",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -713,6 +569,15 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "European Pro League/Series 11/Play-In",
+   "tier": "C",
+   "inicio_utc": "2026-12-04T11:30:00Z",
+   "time1": "abt",
+   "time2": "spirit green",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "Svenska Elitserien/2026/Fall",
    "tier": "B",
    "inicio_utc": "2026-12-04T12:00:00Z",
@@ -727,6 +592,87 @@
    "inicio_utc": "2026-12-04T12:00:00Z",
    "time1": "xept",
    "time2": "sokerorg",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CCT/2026/Europe/Series 16",
+   "tier": "B",
+   "inicio_utc": "2026-12-04T15:00:00Z",
+   "time1": "ex-butterfly",
+   "time2": "lunacy team",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CCT/2026/Europe/Series 16",
+   "tier": "B",
+   "inicio_utc": "2026-12-04T18:00:00Z",
+   "time1": "hype tech",
+   "time2": "johnny speeds",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Intermediate/Europe",
+   "tier": "C",
+   "inicio_utc": "2026-12-04T18:30:00Z",
+   "time1": "nerwisn",
+   "time2": "noscope esports",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Intermediate/Europe",
+   "tier": "C",
+   "inicio_utc": "2026-12-04T18:30:00Z",
+   "time1": "bad beavers",
+   "time2": "ryba67",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CROSSFIRE/Season 7",
+   "tier": "C",
+   "inicio_utc": "2026-12-06T02:00:00Z",
+   "time1": "marsborne",
+   "time2": "regain",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Advanced/Europe",
+   "tier": "C",
+   "inicio_utc": "2026-12-06T19:00:00Z",
+   "time1": "oldboys (french team)",
+   "time2": "b8 academy",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Advanced/Europe",
+   "tier": "C",
+   "inicio_utc": "2026-12-06T19:00:00Z",
+   "time1": "jumbo team",
+   "time2": "vitality academy",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Advanced/Europe",
+   "tier": "C",
+   "inicio_utc": "2026-12-06T19:00:00Z",
+   "time1": "fire flux",
+   "time2": "spirit green",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Advanced/Europe",
+   "tier": "C",
+   "inicio_utc": "2026-12-09T17:00:00Z",
+   "time1": "oldboys",
+   "time2": "al ahli",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -746,6 +692,15 @@
    "time1": "underworld",
    "time2": "hacha esports",
    "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "UKIC/League/Season 12/Masters Division",
+   "tier": "C",
+   "inicio_utc": "2026-12-12T14:00:00Z",
+   "time1": "legendary100",
+   "time2": "ryvex",
+   "bo": 5,
    "mapas_jogados": 0
   }
  ]

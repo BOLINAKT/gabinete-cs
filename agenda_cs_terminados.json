@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T03:28:49+00:00",
+ "atualizado_em": "2026-12-03T03:04:45+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -755,6 +755,83 @@
    "time_a": "B8",
    "time_b": "Iberian Soul",
    "inicio_utc": "2026-12-01T14:15:00+00:00",
+   "placar": "",
+   "torneio": "Journey Winter 2026"
+  },
+  {
+   "time_a": "BB Team",
+   "time_b": "Nemiga Gaming",
+   "inicio_utc": "2026-12-02T04:00:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "Team Falcons",
+   "time_b": "100 Thieves",
+   "inicio_utc": "2026-12-02T04:00:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "MOUZ",
+   "time_b": "FUT Esports",
+   "inicio_utc": "2026-12-02T07:15:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "Team Spirit",
+   "time_b": "Astralis",
+   "inicio_utc": "2026-12-02T07:20:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "Legacy",
+   "time_b": "Natus Vincere",
+   "inicio_utc": "2026-12-02T09:25:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "Team Vitality",
+   "time_b": "G2 Esports",
+   "inicio_utc": "2026-12-02T09:30:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "IC Esports",
+   "time_b": "Nexus Gaming",
+   "inicio_utc": "2026-12-02T11:00:00+00:00",
+   "placar": "",
+   "torneio": "Journey Winter 2026"
+  },
+  {
+   "time_a": "WOPA Esport",
+   "time_b": "Natus Vincere Junior",
+   "inicio_utc": "2026-12-02T11:30:00+00:00",
+   "placar": "",
+   "torneio": "United21 Season 59"
+  },
+  {
+   "time_a": "Aurora Gaming",
+   "time_b": "The One",
+   "inicio_utc": "2026-12-02T11:40:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "FURIA",
+   "time_b": "Ninjas in Pyjamas",
+   "inicio_utc": "2026-12-02T13:00:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "IC Esports",
+   "time_b": "Metizport",
+   "inicio_utc": "2026-12-02T14:15:00+00:00",
    "placar": "",
    "torneio": "Journey Winter 2026"
   }
