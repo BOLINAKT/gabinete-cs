@@ -2039,6 +2039,11 @@
 "pendente": false,
 "tier": "C"
 },
+"AOC Masters/2026": {
+"fim": "2026-12-20",
+"inicio": "2026-12-12",
+"tier": "C"
+},
 "AOES/EPiCS Series/Volume 1": {
 "fim": "2019-02-24",
 "fora": true,
@@ -14620,6 +14625,11 @@
 "pendente": false,
 "sem_ano": true,
 "tier": "C"
+},
+"De Airport Masters/2027": {
+"fim": "2027-02-27",
+"inicio": "2027-02-25",
+"tier": "B"
 },
 "Deep Sea Invitational/Season 1": {
 "fim": "2018-10-30",
@@ -43869,6 +43879,11 @@
 "fim": "2026-04-25",
 "inicio": "2026-04-25",
 "pendente": false,
+"tier": "C"
+},
+"Gamebox/2027/Masters": {
+"fim": "2027-04-25",
+"inicio": "2027-04-23",
 "tier": "C"
 },
 "Gamedock/Cup/1": {
@@ -76908,6 +76923,11 @@
 "inicio": "2026-07-14",
 "pendente": false,
 "sem_ano": true,
+"tier": "C"
+},
+"UKIC/League/Season 12/Challengers Division": {
+"fim": "2026-12-08",
+"inicio": "2026-10-21",
 "tier": "C"
 },
 "UKIC/League/Season 12/Masters Division": {
