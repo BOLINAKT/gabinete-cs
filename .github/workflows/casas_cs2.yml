@@ -44,7 +44,11 @@ jobs:
         run: |
           git config user.name "Robo GabineteCS"
           git config user.email "robo@gabinete.local"
-          git add odds_casas_cs2.json odds_casas_cs2_historico.jsonl odds_casas_cs2_linhas_historico.jsonl catalogo_casas_cs2.json
+          # 04/12/2026: 'git add' de arquivo que a corrida nao gerou (catalogo barrado, sem linhas) derrubava o passo
+          # e a leitura do dia se perdia (02 e 03/12, logo depois da cota voltar). So entra o que existe.
+          for f in odds_casas_cs2.json odds_casas_cs2_historico.jsonl odds_casas_cs2_linhas_historico.jsonl catalogo_casas_cs2.json; do
+            [ -f "$f" ] && git add "$f"
+          done
           git diff --cached --quiet && exit 0
           git commit -m "Robô: odds de outras casas (CS2)"
           for i in 1 2 3; do
