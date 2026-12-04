@@ -48,10 +48,13 @@ class TestVeto(unittest.TestCase):
     def test_tela_do_veto(self):
         j = {"casa": "Liquid", "fora": "Legacy"}
         l = [{"n": 1, "mapa": "Mirage", "terminado": True, "vencedor_a": 1, "p_base": 0.4, "p_mapa": 0.42,
-              "odd_a": 2.7, "odd_b": 1.5, "vant_mapa_a": 13.4, "vant_mapa_b": -13.0}]
+              "odd_a": 2.7, "odd_b": 1.5, "vant_mapa_a": 13.4, "vant_mapa_b": -13.0,
+              "odd_poly_a": 2.6, "odd_poly_b": 1.55, "vant_poly_a": 9.2, "vant_poly_b": -10.0}]
         h = tl.html_veto(j, l, "PGL/2026/Masters")
         self.assertIn("Mirage", h)
-        self.assertIn("+13,4%", h)
+        self.assertIn("Polymarket (vantagem c/ mapa)", h)   # 04/12/2026: Polymarket no lugar da Pinnacle
+        self.assertIn("+9,2%", h)
+        self.assertNotIn("+13,4%", h)
         self.assertIn("<b>Liquid</b>", h)
         self.assertIn("ainda não estão", tl.html_veto(j, [], None))
 
@@ -86,3 +89,25 @@ class TestMapasClicados(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestPolymarketMapa(unittest.TestCase):
+    """04/12/2026: a tabela do veto mostra a Polymarket (vencedor do mapa) no lugar da Pinnacle."""
+
+    def _j(self, invertido=False, spread=0.02):
+        return {"poly": {"time_a": "NIP", "time_b": "Liquid", "invertido": invertido,
+                         "mercados": [{"tipo": "child_moneyline", "grupo": "Map 1 Winner", "lados": ["NIP", "Liquid"],
+                                       "p1": 0.40, "spread": spread}]}}
+
+    def test_odd_de_compra_na_orientacao_do_jogo(self):
+        import veto_cs as v
+        a, b = v.odd_polymarket_mapa(self._j(), 1)
+        self.assertAlmostEqual(a, 1 / 0.41)
+        self.assertAlmostEqual(b, 1 / 0.61)
+        a2, b2 = v.odd_polymarket_mapa(self._j(invertido=True), 1)   # casa = Liquid
+        self.assertAlmostEqual(a2, 1 / 0.61)
+
+    def test_livro_vazio_e_mapa_sem_mercado(self):
+        import veto_cs as v
+        self.assertEqual(v.odd_polymarket_mapa(self._j(spread=0.3), 1), (None, None))
+        self.assertEqual(v.odd_polymarket_mapa(self._j(), 2), (None, None))

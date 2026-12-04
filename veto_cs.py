@@ -134,6 +134,7 @@ def linhas_do_veto(est, jogo: dict, veto: dict) -> list:
     por_periodo = {m["periodo"]: m for m in jogo["mercados"]}
     fora = []
     for mp in veto["mapas"]:
+        oa_poly, ob_poly = odd_polymarket_mapa(jogo, mp["n"])
         pm = p_com_mapa(est, ta, tb, mp["mapa"], p_base)
         merc = por_periodo.get(mp["n"])
         odd_a = merc["lados"][0]["odd_pinnacle"] if merc else None
@@ -142,8 +143,32 @@ def linhas_do_veto(est, jogo: dict, veto: dict) -> list:
                      "vant_base_a": (p_base * odd_a - 1) * 100 if odd_a else None,
                      "vant_mapa_a": (pm * odd_a - 1) * 100 if odd_a else None,
                      "vant_base_b": ((1 - p_base) * odd_b - 1) * 100 if odd_b else None,
-                     "vant_mapa_b": ((1 - pm) * odd_b - 1) * 100 if odd_b else None})
+                     "vant_mapa_b": ((1 - pm) * odd_b - 1) * 100 if odd_b else None,
+                     "odd_poly_a": oa_poly, "odd_poly_b": ob_poly,
+                     "vant_poly_a": (pm * oa_poly - 1) * 100 if oa_poly else None,
+                     "vant_poly_b": ((1 - pm) * ob_poly - 1) * 100 if ob_poly else None})
     return fora
+
+
+SPREAD_MAXIMO_POLY = 0.12   # o mesmo do resto do app: livro vazio nao e preco
+
+
+def odd_polymarket_mapa(jogo: dict, n: int):
+    """Pura (04/12/2026; ele: "ao inves da Pinnacle, seria legal se colocasse a Polymarket"). A odd de COMPRA (meio do
+    livro + metade do spread) do vencedor do MAPA n na Polymarket, na orientacao casa/fora do jogo. (None, None) sem
+    mercado ou com livro vazio."""
+    pm = jogo.get("poly") or {}
+    m = next((x for x in pm.get("mercados") or [] if x.get("tipo") == "child_moneyline"
+              and str(x.get("grupo", "")).lower() == f"map {int(n)} winner"), None)
+    if not m or m.get("p1") is None or not m.get("lados"):
+        return None, None
+    sp = float(m.get("spread") or 0)
+    if sp > SPREAD_MAXIMO_POLY:
+        return None, None
+    p_ta = float(m["p1"]) if str(m["lados"][0]) == str(pm.get("time_a")) else 1 - float(m["p1"])
+    p_casa = 1 - p_ta if pm.get("invertido") else p_ta
+    ca, cf = p_casa + sp / 2, (1 - p_casa) + sp / 2
+    return (1 / ca if 0.02 < ca < 0.98 else None), (1 / cf if 0.02 < cf < 0.98 else None)
 
 
 def registrar(jogo: dict, linhas: list, pagina: str) -> int:

@@ -378,11 +378,12 @@ def html_mapas(j) -> str:
 
 
 def html_veto(j, linhas, pagina) -> str:
-    """Os mapas do veto: base | sabendo o mapa | Pinnacle, por time, e o resultado."""
+    """Os mapas do veto: base | sabendo o mapa | Polymarket, por time, e o resultado. (04/12/2026, ele: "ao inves da
+    Pinnacle, seria legal se colocasse a Polymarket" -- a Pinnacle segue gravada no registro, so sai da tela.)"""
     if not linhas:
         return '<div class="nada">Os mapas ainda não estão na Liquipedia (o veto sai minutos antes do jogo).</div>'
     cab = ('<tr><th>#</th><th>Mapa</th><th colspan="2">Modelo base</th><th colspan="2">Sabendo o mapa</th>'
-           '<th colspan="2">Pinnacle (vantagem c/ mapa)</th><th>Resultado</th></tr>'
+           '<th colspan="2">Polymarket (vantagem c/ mapa)</th><th>Resultado</th></tr>'
            '<tr><th></th><th></th>' + ('<th>{}</th><th>{}</th>'.format(escape(j["casa"]), escape(j["fora"])) * 3)
            + '<th></th></tr>')
 
@@ -400,13 +401,14 @@ def html_veto(j, linhas, pagina) -> str:
             '<tr><td>{}</td><td class="mapa">{}</td>'.format(l["n"], escape(l["mapa"]))
             + "".join('<td><span class="p o-mod">{:.2f}</span><span class="q">{:.0f}%</span></td>'.format(1 / p, 100 * p)
                       for p in (pb, 1 - pb, pm, 1 - pm))
-            + pin(l["odd_a"], l["vant_mapa_a"]) + pin(l["odd_b"], l["vant_mapa_b"])
+            + pin(l.get("odd_poly_a"), l.get("vant_poly_a")) + pin(l.get("odd_poly_b"), l.get("vant_poly_b"))
             + '<td>{}</td></tr>'.format(f"<b>{res}</b>" if res else '<span class="q">a jogar</span>'))
     return (CSS_MAPAS + '<div class="mapas"><table class="mt">' + cab + "".join(corpo) + '</table></div>'
             '<div class="nota">Fonte: Liquipedia ({}). <b>Sabendo o mapa</b>: a chance base somada à nota de cada '
             'jogador NAQUELE mapa, ajustada por contra quem ele jogou (desde 26/11/2026; medido: +0,0025 de logloss '
             'no preço final 2024+, contra +0,0007 do ajuste antigo pela taxa de vitória). Cada previsão é gravada '
-            'antes do mapa e vai para o <b>Placar dos mapas</b>.</div>'.format(escape(pagina or "")))
+            'antes do mapa. <b>Polymarket</b>: a odd de compra (meio do livro + metade do spread) do vencedor de cada mapa; '
+            'livro vazio (spread acima de 12 pontos) aparece como "sem linha".</div>'.format(escape(pagina or "")))
 
 
 def html_placar(pl) -> str:
