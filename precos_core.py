@@ -274,6 +274,42 @@ HORAS_DE_JOGO = 3    # depois disso o jogo conta como encerrado (BO3 longo ~2h30
 HORAS_POR_BO = {1: 2, 2: 4, 3: 5, 5: 7}
 
 
+def terminou(est, ta, tb, inicio_utc, terminados=None, bo=3) -> bool:
+    """04/12/2026 (ele: "esta falando que o jogo da BetBoom ainda esta ao vivo, mas ja acabou"): a serie ja tem
+    RESULTADO -- na lista de terminadas da Liquipedia (agenda_cs_terminados.json, com placar) ou ja na base de mapas.
+    Janela larga (+-14 h): a base guarda a hora local do torneio, nao UTC."""
+    if not (ta and tb and inicio_utc):
+        return False
+    ini = pd.Timestamp(str(inicio_utc).replace(" ", "T"))
+    ini = ini.tz_convert(None) if ini.tzinfo is not None else ini
+    par = {ta, tb}
+    for x in terminados or []:
+        if not x.get("placar"):
+            continue
+        try:
+            t = pd.Timestamp(str(x["inicio_utc"]).replace(" ", "T"))
+            t = t.tz_convert(None) if t.tzinfo is not None else t
+        except (KeyError, ValueError):
+            continue
+        if abs((t - ini).total_seconds()) <= 6 * 3600 and {est.casar(x.get("time_a"))[0], est.casar(x.get("time_b"))[0]} == par:
+            return True
+    d = est.d
+    s = d[(d.dt >= ini - pd.Timedelta(hours=14)) & (d.dt <= ini + pd.Timedelta(hours=14))]
+    s = s[((s.time1 == ta) & (s.time2 == tb)) | ((s.time1 == tb) & (s.time2 == ta))]
+    if s.empty:
+        return False
+    ganhos_a = int((((s.vencedor == 1) & (s.time1 == ta)) | ((s.vencedor == 2) & (s.time2 == ta))).sum())
+    precisa = {1: 1, 3: 2, 5: 3}.get(int(bo or 3), 2)
+    return max(ganhos_a, len(s) - ganhos_a) >= precisa
+
+
+def _terminados_liquipedia() -> list:
+    try:
+        return json.loads((RAIZ / "agenda_cs_terminados.json").read_text(encoding="utf-8")).get("series") or []
+    except (OSError, ValueError):
+        return []
+
+
 def situacao(inicio_utc, agora=None, bo=None) -> str:
     """'a jogar' | 'ao vivo' | 'encerrado', pelo relogio de AGORA (nao o da leitura)."""
     if not inicio_utc:
@@ -408,6 +444,7 @@ def calcular(est: Estado, odds: dict, hoje=None, agora=None) -> list:
     """Pura sobre o Estado: um dict por jogo, com mercados e fichas dos dois times."""
     hoje = hoje if hoje is not None else pd.Timestamp.now().normalize()
     lido = pd.Timestamp(odds["lido_em"]).tz_localize(None)
+    _terminados = _terminados_liquipedia()
     fora = []
     for j in sorted(odds["jogos"], key=lambda j: j.get("inicio_utc") or ""):
         if j.get("estrito"):          # jogo so da Polymarket: sem casar por "parecido"
@@ -435,7 +472,9 @@ def calcular(est: Estado, odds: dict, hoje=None, agora=None) -> list:
         jogo = {"id": j["id"], "liga": (j.get("liga") or "").replace("CS2 - ", ""), "casa": j["casa"],
                 "fora": j["fora"], "bo": j.get("bo") or 3, "inicio_utc": j.get("inicio_utc"),
                 "ja_comecou": bool(ini is not None and ini < lido), "casou": [(tc, mc), (tf, mf)],
-                "situacao": situacao(j.get("inicio_utc"), agora, j.get("bo") or 3),
+                "situacao": ("encerrado" if situacao(j.get("inicio_utc"), agora, j.get("bo") or 3) == "ao vivo"
+                             and terminou(est, tc, tf, j.get("inicio_utc"), _terminados, j.get("bo") or 3) else
+                             situacao(j.get("inicio_utc"), agora, j.get("bo") or 3)),
                 "fonte": j.get("fonte", "pinnacle"), "poly": j.get("poly"),
                 "fichas": [fc, ff], "precificado": not avisos, "avisos": avisos, "pouco_dado": pouco,
                 "mercados": [],

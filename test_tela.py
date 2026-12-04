@@ -228,3 +228,27 @@ class TestMelhorOddDasCasas(unittest.TestCase):
              for c, a, b in (("Pinnacle", 1.60, 2.70), ("Stake", 1.55, 2.50), ("Polymarket", 1.52, 2.62))]
         h = tl.html_outras_casas({"casa": "A", "fora": "B"}, L)
         self.assertEqual(h.count('class="top"'), 2)      # Stake 1,55 e Polymarket 2,62; Pinnacle nao conta
+
+
+class TestTerminou(unittest.TestCase):
+    """04/12/2026: serie com resultado vira 'encerrado' sem esperar o relogio de 5 h."""
+
+    def _est(self, linhas):
+        import pandas as pd
+        from types import SimpleNamespace
+        d = pd.DataFrame(linhas, columns=["dt", "time1", "time2", "mapa_n", "vencedor"])
+        d["dt"] = pd.to_datetime(d["dt"])
+        return SimpleNamespace(d=d, casar=lambda n: ({"Astralis": "Astralis", "BB": "BetBoom Team"}.get(n), "exato"))
+
+    def test_md3_decidida_na_base(self):
+        e = self._est([("2026-12-04 18:00", "Astralis", "BetBoom Team", 1, 1), ("2026-12-04 19:00", "Astralis", "BetBoom Team", 2, 1)])
+        self.assertTrue(pc.terminou(e, "Astralis", "BetBoom Team", "2026-12-04T10:00:00Z", [], 3))
+
+    def test_md3_no_meio_nao_termina(self):
+        e = self._est([("2026-12-04 18:00", "Astralis", "BetBoom Team", 1, 1)])
+        self.assertFalse(pc.terminou(e, "Astralis", "BetBoom Team", "2026-12-04T10:00:00Z", [], 3))
+
+    def test_placar_da_liquipedia(self):
+        e = self._est([])
+        t = [{"time_a": "Astralis", "time_b": "BB", "inicio_utc": "2026-12-04T09:00:00+00:00", "placar": "2-1"}]
+        self.assertTrue(pc.terminou(e, "Astralis", "BetBoom Team", "2026-12-04T10:00:00Z", t, 3))
