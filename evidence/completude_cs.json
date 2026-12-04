@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-04T13:46:50+00:00",
+ "quando": "2026-12-04T22:46:23+00:00",
  "fonte": "Liquipedia:Matches",
  "janela_dias": 21,
  "prazo_horas": 8,
- "series_conferidas": 143,
+ "series_conferidas": 150,
  "faltando": [
   {
    "inicio": "2026-11-30T11:00:00+00:00",
@@ -11,7 +11,15 @@
    "b": "BRUTE",
    "liga": "Journey Winter 2026",
    "placar": "",
-   "motivo": "não está na base (torneio fora da coleta ou nome do time diferente)"
+   "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"
+  },
+  {
+   "inicio": "2026-12-04T14:00:00+00:00",
+   "a": "TYLOO",
+   "b": "Not A Squad Esports",
+   "liga": "ECL Season 52: AS Cup #4",
+   "placar": "",
+   "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"
   }
  ]
 }

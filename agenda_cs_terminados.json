@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T04:49:30+00:00",
+ "atualizado_em": "2026-12-04T22:46:23+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -953,6 +953,104 @@
    "inicio_utc": "2026-12-03T22:00:00+00:00",
    "placar": "",
    "torneio": "ECL Season 52: SA Cup #4"
+  },
+  {
+   "time_a": "G2 Esports",
+   "time_b": "Legacy",
+   "inicio_utc": "2026-12-04T04:00:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "MOUZ",
+   "time_b": "Nemiga Gaming",
+   "inicio_utc": "2026-12-04T04:00:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "Natus Vincere",
+   "time_b": "Team Vitality",
+   "inicio_utc": "2026-12-04T06:30:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "Team Falcons",
+   "time_b": "Ninjas in Pyjamas",
+   "inicio_utc": "2026-12-04T06:30:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "Fnatic",
+   "time_b": "Sangal Esports",
+   "inicio_utc": "2026-12-04T09:00:00+00:00",
+   "placar": "",
+   "torneio": "Journey Winter 2026"
+  },
+  {
+   "time_a": "Astralis",
+   "time_b": "BB Team",
+   "inicio_utc": "2026-12-04T10:00:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "FUT Esports",
+   "time_b": "Team Spirit",
+   "inicio_utc": "2026-12-04T11:00:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "BIG",
+   "time_b": "Nexus Gaming",
+   "inicio_utc": "2026-12-04T12:00:00+00:00",
+   "placar": "",
+   "torneio": "Journey Winter 2026"
+  },
+  {
+   "time_a": "Aurora Gaming",
+   "time_b": "100 Thieves",
+   "inicio_utc": "2026-12-04T13:00:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "TYLOO",
+   "time_b": "Not A Squad Esports",
+   "inicio_utc": "2026-12-04T14:00:00+00:00",
+   "placar": "",
+   "torneio": "ECL Season 52: AS Cup #4"
+  },
+  {
+   "time_a": "FURIA",
+   "time_b": "The One",
+   "inicio_utc": "2026-12-04T14:20:00+00:00",
+   "placar": "",
+   "torneio": "PGL Major Singapore 2026"
+  },
+  {
+   "time_a": "ENVY",
+   "time_b": "SAW",
+   "inicio_utc": "2026-12-04T15:00:00+00:00",
+   "placar": "",
+   "torneio": "Journey Winter 2026"
+  },
+  {
+   "time_a": "B8",
+   "time_b": "Betclic Apogee Esports",
+   "inicio_utc": "2026-12-04T18:00:00+00:00",
+   "placar": "",
+   "torneio": "Journey Winter 2026"
+  },
+  {
+   "time_a": "Magic",
+   "time_b": "INFINITE",
+   "inicio_utc": "2026-12-04T18:00:00+00:00",
+   "placar": "",
+   "torneio": "ECL Season 52: EU Cup #13"
   }
  ]
 }
