@@ -31,7 +31,10 @@ RAIZ = Path(__file__).resolve().parent
 APELIDOS = {"bb team": "BetBoom Team", "sinners": "SINNERS Esports",
             # 16/11/2026: com Imperial Female/Academy coletados, "Imperial" ficou ambiguo e parou de
             # casar; na Polymarket (PGL Major Singapore, x Heroic) e o time principal.
-            "imperial": "Imperial Esports"}
+            "imperial": "Imperial Esports",
+            # 04/12/2026: o 1win virou "The One" (Polymarket "THE ONE", Liquipedia "The One"); a base guarda o
+            # historico como "1w Team". Existe um "THE ONE" antigo (parado desde 05/2025) -- e outro time.
+            "the one": "1w Team"}
 
 # FONTE SEM OS MAPAS (16/11/2026; regra dele: jogo que nao esta na base tem de ter o motivo dito).
 # Competicoes cujos jogos a Liquipedia NAO publica -- entao nao entram na base, e a tela diz isso.
@@ -108,8 +111,16 @@ class Estado:
         # 15/11/2026: "Heroic" (americano, parado em 2023) e "HEROIC" (o de hoje) viram a mesma chave;
         # ganhava o ultimo da lista e a Pinnacle "HEROIC" casava com o time morto. Agora, em nomes que
         # so diferem por caixa/acento, ganha quem jogou por ultimo.
-        for t in sorted(self.ult, key=lambda t: self.ult[t]):
-            self.idx[_n(t)] = t
+        # 04/12/2026: "Aurora" (Pinnacle) caia no AURORA de tier C (4 mapas no ano) e nao na Aurora Gaming do Major
+        # (204 mapas) -- o "quem jogou por ultimo" passava por cima ate do nome curto da Liquipedia. Agora, na colisao,
+        # ganha quem tem MAIS mapas no ano (empate: quem jogou por ultimo); o Heroic morto (0 no ano) segue perdendo.
+        def _peso(t):
+            return (self.n_ano.get(t, 0), self.ult.get(t, pd.Timestamp.min))
+        for t in sorted(self.ult, key=_peso):
+            k = _n(t)
+            atual = self.idx.get(k)
+            if atual is None or atual == t or atual not in self.ult or _peso(t) >= _peso(atual):
+                self.idx[k] = t
         self.elencos = pd.read_csv(RAIZ / "elencos.csv", dtype=str).fillna("")
         # mapas: o POOL sai dos dados (>= 5% dos mapas dos ultimos 120 dias), nao
         # de lista fixa -- acompanha a proxima troca de mapa da Valve sozinho.

@@ -84,7 +84,10 @@ def conferir(series: list, mapas: pd.DataFrame, canon, agora: datetime) -> list:
         if not any(p == par and ini - pd.Timedelta(days=1) <= dt <= ini + pd.Timedelta(days=2) for dt, p in pares):
             faltam.append({"inicio": s["inicio_utc"], "a": s["time_a"], "b": s["time_b"], "liga": s.get("torneio"),
                            "placar": s.get("placar", ""),
-                           "motivo": "não está na base (torneio fora da coleta ou nome do time diferente)"})
+                           # 04/12/2026 (igual ao Dota): terminada SEM placar na Liquipedia = nao houve jogo
+                           "motivo": "não está na base (torneio fora da coleta ou nome do time diferente)"
+                           if s.get("placar") else
+                           "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"})
     return faltam
 
 
@@ -109,7 +112,15 @@ def main() -> int:
     import base_elo as be
     mapa = json.loads((RAIZ / "times_canonicos.json").read_text(encoding="utf-8"))
     mapas = pd.read_csv(RAIZ / "mapas_cs.csv", usecols=["data", "time1", "time2"], low_memory=False)
-    faltam = conferir(series, mapas, lambda n: be.canonico(str(n), mapa), agora)
+    # 04/12/2026: apelidos (o 1win virou "The One") e unioes (historico nunca partido) tambem valem aqui --
+    # 6 series do Major apareciam como "faltando" estando na base como "1w Team".
+    import precos_core as pc
+    unioes = (json.loads((RAIZ / "uniao_times_cs.json").read_text(encoding="utf-8")).get("unioes") or {})
+
+    def _resolver(n):
+        c_ = be.canonico(pc.APELIDOS.get(str(n).lower(), str(n)), mapa)
+        return unioes.get(c_, c_)
+    faltam = conferir(series, mapas, _resolver, agora)
     doc = {"quando": agora.isoformat(timespec="seconds"), "fonte": "Liquipedia:Matches", "janela_dias": 21,
            "prazo_horas": PRAZO_H, "series_conferidas": len(series), "faltando": faltam}
     SAIDA.parent.mkdir(exist_ok=True)

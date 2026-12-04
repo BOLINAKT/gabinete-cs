@@ -39,3 +39,14 @@ class TestCompletudeCS(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestSemPlacar(unittest.TestCase):
+    def test_serie_sem_placar_e_wo_ou_adiada(self):
+        import completude_cs as cc
+        import pandas as pd
+        s = [{"inicio_utc": "2026-11-30T11:00:00+00:00", "time_a": "Fnatic", "time_b": "BRUTE", "placar": "",
+              "torneio": "Journey Winter 2026"}]
+        vazio = pd.DataFrame(columns=["data", "time1", "time2"])
+        f = cc.conferir(s, vazio, lambda n: n, pd.Timestamp("2026-12-04", tz="UTC"))
+        self.assertIn("W.O. ou adiada", f[0]["motivo"])
