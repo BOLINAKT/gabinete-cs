@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T22:46:23+00:00",
+ "atualizado_em": "2026-12-05T08:24:00+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -1051,6 +1051,20 @@
    "inicio_utc": "2026-12-04T18:00:00+00:00",
    "placar": "",
    "torneio": "ECL Season 52: EU Cup #13"
+  },
+  {
+   "time_a": "DENDELE CS",
+   "time_b": "Procyon Team",
+   "inicio_utc": "2026-12-04T22:00:00+00:00",
+   "placar": "",
+   "torneio": "ECL Season 52: SA Cup #4"
+  },
+  {
+   "time_a": "PaiN Gaming",
+   "time_b": "Galorys",
+   "inicio_utc": "2026-12-04T22:00:00+00:00",
+   "placar": "",
+   "torneio": "ECL Season 52: SA Cup #4"
   }
  ]
 }

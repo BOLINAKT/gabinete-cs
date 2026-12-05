@@ -1,168 +1,6 @@
 {
- "lido_em": "2026-12-04T22:46:22Z",
+ "lido_em": "2026-12-05T08:23:59Z",
  "jogos": [
-  {
-   "pagina": "Svenska Elitserien/2026/Fall",
-   "tier": "B",
-   "inicio_utc": "2026-12-04T19:30:00Z",
-   "time1": "coinstep",
-   "time2": "sokerorg",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Entry/Europe",
-   "tier": "C",
-   "inicio_utc": "2026-12-04T19:30:00Z",
-   "time1": "aaa",
-   "time2": "iron veterans",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Entry/Europe",
-   "tier": "C",
-   "inicio_utc": "2026-12-04T19:30:00Z",
-   "time1": "fever squad",
-   "time2": "great",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/South America/Cup 4",
-   "tier": "B",
-   "inicio_utc": "2026-12-04T22:00:00Z",
-   "time1": "dendele",
-   "time2": "procyon",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/South America/Cup 4",
-   "tier": "B",
-   "inicio_utc": "2026-12-04T22:00:00Z",
-   "time1": "shinden",
-   "time2": "barca",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/South America/Cup 4",
-   "tier": "B",
-   "inicio_utc": "2026-12-04T22:00:00Z",
-   "time1": "pain",
-   "time2": "galorys",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/South America/Cup 4",
-   "tier": "B",
-   "inicio_utc": "2026-12-04T22:00:00Z",
-   "time1": "turma do pagode",
-   "time2": "bestia",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/South America/Cup 4",
-   "tier": "B",
-   "inicio_utc": "2026-12-04T22:00:00Z",
-   "time1": "bth",
-   "time2": "axorfy",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/South America/Cup 4",
-   "tier": "B",
-   "inicio_utc": "2026-12-04T22:00:00Z",
-   "time1": "borracheiros",
-   "time2": "alka gaming",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/South America/Cup 4",
-   "tier": "B",
-   "inicio_utc": "2026-12-04T22:00:00Z",
-   "time1": "red canids academy",
-   "time2": "isurus",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/North America/Cup 4",
-   "tier": "B",
-   "inicio_utc": "2026-12-05T02:00:00Z",
-   "time1": "voca",
-   "time2": "detonate",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/North America/Cup 4",
-   "tier": "B",
-   "inicio_utc": "2026-12-05T02:00:00Z",
-   "time1": "overtake",
-   "time2": "marsborne",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/North America/Cup 4",
-   "tier": "B",
-   "inicio_utc": "2026-12-05T02:00:00Z",
-   "time1": "lag",
-   "time2": "regain",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/North America/Cup 4",
-   "tier": "B",
-   "inicio_utc": "2026-12-05T02:00:00Z",
-   "time1": "desi boyz",
-   "time2": "without a roof",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/North America/Cup 4",
-   "tier": "B",
-   "inicio_utc": "2026-12-05T02:00:00Z",
-   "time1": "wanted goons",
-   "time2": "iowa stormboar",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/North America/Cup 4",
-   "tier": "B",
-   "inicio_utc": "2026-12-05T02:00:00Z",
-   "time1": "villainous",
-   "time2": "farmville",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/North America/Cup 4",
-   "tier": "B",
-   "inicio_utc": "2026-12-05T02:00:00Z",
-   "time1": "nutorious",
-   "time2": "kodex esports",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/North America/Cup 4",
-   "tier": "B",
-   "inicio_utc": "2026-12-05T02:00:00Z",
-   "time1": "empire (american team)",
-   "time2": "club 333",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
   {
    "pagina": "PGL/2026/Singapore/Stage 3",
    "tier": "S",
@@ -170,7 +8,7 @@
    "time1": "nip",
    "time2": "vit",
    "bo": 3,
-   "mapas_jogados": 0
+   "mapas_jogados": 1
   },
   {
    "pagina": "PGL/2026/Singapore/Stage 3",
@@ -179,7 +17,7 @@
    "time1": "nemiga",
    "time2": "legacy",
    "bo": 3,
-   "mapas_jogados": 0
+   "mapas_jogados": 1
   },
   {
    "pagina": "PGL/2026/Singapore/Stage 3",
@@ -200,11 +38,20 @@
    "mapas_jogados": 0
   },
   {
-   "pagina": "European Pro League/Series 11",
-   "tier": "C",
+   "pagina": "Svenska Elitserien/2026/Fall",
+   "tier": "B",
    "inicio_utc": "2026-12-05T09:00:00Z",
-   "time1": "spectre esports",
-   "time2": "cddx",
+   "time1": "coinstep",
+   "time2": "lilmix",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Svenska Elitserien/2026/Fall",
+   "tier": "B",
+   "inicio_utc": "2026-12-05T09:00:00Z",
+   "time1": "minkens finest",
+   "time2": "xept",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -263,20 +110,20 @@
    "mapas_jogados": 0
   },
   {
-   "pagina": "European Pro League/Series 11",
-   "tier": "C",
-   "inicio_utc": "2026-12-05T11:30:00Z",
-   "time1": "lunacy team",
-   "time2": "tulpar.kz",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
    "pagina": "United21/Season 59",
    "tier": "C",
    "inicio_utc": "2026-12-05T11:30:00Z",
    "time1": "passion academy",
    "time2": "ex-cw",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Svenska Elitserien/2026/Fall",
+   "tier": "B",
+   "inicio_utc": "2026-12-05T12:00:00Z",
+   "time1": "kappa bar",
+   "time2": "sokerorg",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -293,7 +140,7 @@
    "pagina": "ESL/Challenger League/Season 52/Asia/Cup 4",
    "tier": "C",
    "inicio_utc": "2026-12-05T14:00:00Z",
-   "time1": "nas esports",
+   "time1": "nexvoid",
    "time2": "the grit",
    "bo": 3,
    "mapas_jogados": 0
@@ -302,8 +149,8 @@
    "pagina": "ESL/Challenger League/Season 52/Asia/Cup 4",
    "tier": "C",
    "inicio_utc": "2026-12-05T14:00:00Z",
-   "time1": "huns",
-   "time2": "xiantaichanggui",
+   "time1": "ex-alter ego",
+   "time2": "tai chang gui",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -311,7 +158,7 @@
    "pagina": "ESL/Challenger League/Season 52/Asia/Cup 4",
    "tier": "C",
    "inicio_utc": "2026-12-05T14:00:00Z",
-   "time1": "ex-alter ego",
+   "time1": "huns",
    "time2": "wxm",
    "bo": 3,
    "mapas_jogados": 0
@@ -320,7 +167,7 @@
    "pagina": "ESL/Challenger League/Season 52/Asia/Cup 4",
    "tier": "C",
    "inicio_utc": "2026-12-05T14:00:00Z",
-   "time1": "nexvoid",
+   "time1": "nas esports",
    "time2": "blight nv",
    "bo": 3,
    "mapas_jogados": 0
@@ -371,6 +218,42 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "ESL/Challenger League/Season 52/South America/Cup 4",
+   "tier": "B",
+   "inicio_utc": "2026-12-05T22:00:00Z",
+   "time1": "bestia",
+   "time2": "axorfy",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/South America/Cup 4",
+   "tier": "B",
+   "inicio_utc": "2026-12-05T22:00:00Z",
+   "time1": "galorys",
+   "time2": "alka gaming",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/South America/Cup 4",
+   "tier": "B",
+   "inicio_utc": "2026-12-05T22:00:00Z",
+   "time1": "barca",
+   "time2": "isurus",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/South America/Cup 4",
+   "tier": "B",
+   "inicio_utc": "2026-12-05T22:00:00Z",
+   "time1": "procyon",
+   "time2": "low cortisol",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "CROSSFIRE/Season 7",
    "tier": "C",
    "inicio_utc": "2026-12-06T01:00:00Z",
@@ -394,15 +277,6 @@
    "inicio_utc": "2026-12-06T01:00:00Z",
    "time1": "without a roof",
    "time2": "detonate",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "European Pro League/Series 11",
-   "tier": "C",
-   "inicio_utc": "2026-12-06T09:00:00Z",
-   "time1": "leo team",
-   "time2": "drama.rs",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -439,15 +313,6 @@
    "inicio_utc": "2026-12-06T10:00:00Z",
    "time1": "5dads",
    "time2": "zylic gaming",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "European Pro League/Series 11",
-   "tier": "C",
-   "inicio_utc": "2026-12-06T11:30:00Z",
-   "time1": "vexar",
-   "time2": "donstu",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -524,38 +389,29 @@
    "mapas_jogados": 0
   },
   {
-   "pagina": "European Pro League/Series 11",
-   "tier": "C",
-   "inicio_utc": "2026-12-07T09:00:00Z",
-   "time1": "walczaki",
-   "time2": "noir verse",
+   "pagina": "ESL/Challenger League/Season 52/South America/Cup 4",
+   "tier": "B",
+   "inicio_utc": "2026-12-06T22:00:00Z",
+   "time1": "dendele",
+   "time2": "shinden",
    "bo": 3,
    "mapas_jogados": 0
   },
   {
-   "pagina": "European Pro League/Series 11",
-   "tier": "C",
-   "inicio_utc": "2026-12-07T11:30:00Z",
-   "time1": "fire flux",
-   "time2": "glitch agency",
+   "pagina": "ESL/Challenger League/Season 52/South America/Cup 4",
+   "tier": "B",
+   "inicio_utc": "2026-12-06T22:00:00Z",
+   "time1": "pain",
+   "time2": "turma do pagode",
    "bo": 3,
    "mapas_jogados": 0
   },
   {
-   "pagina": "European Pro League/Series 11",
-   "tier": "C",
-   "inicio_utc": "2026-12-08T09:00:00Z",
-   "time1": "g2 ares",
-   "time2": "spirit green",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "European Pro League/Series 11",
-   "tier": "C",
-   "inicio_utc": "2026-12-08T11:30:00Z",
-   "time1": "navi jr",
-   "time2": "prestige.dk",
+   "pagina": "ESL/Challenger League/Season 52/North America/Cup 4",
+   "tier": "B",
+   "inicio_utc": "2026-12-07T02:00:00Z",
+   "time1": "lag",
+   "time2": "without a roof",
    "bo": 3,
    "mapas_jogados": 0
   },
