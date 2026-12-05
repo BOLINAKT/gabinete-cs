@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T08:24:00+00:00",
+ "atualizado_em": "2026-12-05T18:26:30+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -783,288 +783,401 @@
    "time_a": "Team Spirit",
    "time_b": "Astralis",
    "inicio_utc": "2026-12-02T07:20:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "2-0",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "Legacy",
    "time_b": "Natus Vincere",
    "inicio_utc": "2026-12-02T09:25:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "0-2",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "Team Vitality",
    "time_b": "G2 Esports",
    "inicio_utc": "2026-12-02T09:30:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "1-2",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "IC Esports",
    "time_b": "Nexus Gaming",
    "inicio_utc": "2026-12-02T11:00:00+00:00",
-   "placar": "",
-   "torneio": "Journey Winter 2026"
+   "placar": "1-2",
+   "torneio": "Journey Winter 2026",
+   "leitor": 2
   },
   {
    "time_a": "WOPA Esport",
    "time_b": "Natus Vincere Junior",
    "inicio_utc": "2026-12-02T11:30:00+00:00",
-   "placar": "",
-   "torneio": "United21 Season 59"
+   "placar": "2-0",
+   "torneio": "United21 Season 59",
+   "leitor": 2
   },
   {
    "time_a": "Aurora Gaming",
    "time_b": "The One",
    "inicio_utc": "2026-12-02T11:40:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "0-2",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "FURIA",
    "time_b": "Ninjas in Pyjamas",
    "inicio_utc": "2026-12-02T13:00:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "2-0",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "IC Esports",
    "time_b": "Metizport",
    "inicio_utc": "2026-12-02T14:15:00+00:00",
-   "placar": "",
-   "torneio": "Journey Winter 2026"
+   "placar": "0-2",
+   "torneio": "Journey Winter 2026",
+   "leitor": 2
   },
   {
    "time_a": "MOUZ",
    "time_b": "100 Thieves",
    "inicio_utc": "2026-12-03T04:00:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "2-1",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "Team Spirit",
    "time_b": "Nemiga Gaming",
    "inicio_utc": "2026-12-03T04:00:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "2-0",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "FUT Esports",
    "time_b": "G2 Esports",
    "inicio_utc": "2026-12-03T06:30:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "2-0",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "BB Team",
    "time_b": "Legacy",
    "inicio_utc": "2026-12-03T07:10:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "1-2",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "Team Falcons",
    "time_b": "The One",
    "inicio_utc": "2026-12-03T08:35:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "0-2",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "Team Vitality",
    "time_b": "Astralis",
    "inicio_utc": "2026-12-03T10:45:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "2-0",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "BIG",
    "time_b": "EYEBALLERS",
    "inicio_utc": "2026-12-03T11:00:00+00:00",
-   "placar": "",
-   "torneio": "Journey Winter 2026"
+   "placar": "2-0",
+   "torneio": "Journey Winter 2026",
+   "leitor": 2
   },
   {
    "time_a": "GamerLegion",
    "time_b": "SAW",
    "inicio_utc": "2026-12-03T11:00:00+00:00",
-   "placar": "",
-   "torneio": "Journey Winter 2026"
+   "placar": "2-0",
+   "torneio": "Journey Winter 2026",
+   "leitor": 2
   },
   {
    "time_a": "FURIA",
    "time_b": "Natus Vincere",
    "inicio_utc": "2026-12-03T11:25:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "2-1",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "Aurora Gaming",
    "time_b": "Ninjas in Pyjamas",
    "inicio_utc": "2026-12-03T13:35:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "1-2",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "BIG",
    "time_b": "GamerLegion",
    "inicio_utc": "2026-12-03T14:00:00+00:00",
-   "placar": "",
-   "torneio": "Journey Winter 2026"
+   "placar": "2-1",
+   "torneio": "Journey Winter 2026",
+   "leitor": 2
   },
   {
    "time_a": "EYEBALLERS",
    "time_b": "SAW",
    "inicio_utc": "2026-12-03T14:00:00+00:00",
-   "placar": "",
-   "torneio": "Journey Winter 2026"
+   "placar": "1-2",
+   "torneio": "Journey Winter 2026",
+   "leitor": 2
   },
   {
    "time_a": "Magic",
    "time_b": "SAW Youngsters",
    "inicio_utc": "2026-12-03T14:00:00+00:00",
-   "placar": "",
-   "torneio": "ECL Season 52: EU Cup #13"
+   "placar": "2-0",
+   "torneio": "ECL Season 52: EU Cup #13",
+   "leitor": 2
   },
   {
    "time_a": "GamerLegion",
    "time_b": "SAW",
    "inicio_utc": "2026-12-03T17:20:00+00:00",
-   "placar": "",
-   "torneio": "Journey Winter 2026"
+   "placar": "0-2",
+   "torneio": "Journey Winter 2026",
+   "leitor": 2
   },
   {
    "time_a": "Magic",
    "time_b": "Johnny Speeds",
    "inicio_utc": "2026-12-03T18:00:00+00:00",
-   "placar": "",
-   "torneio": "ECL Season 52: EU Cup #13"
+   "placar": "2-1",
+   "torneio": "ECL Season 52: EU Cup #13",
+   "leitor": 2
   },
   {
    "time_a": "DENDELE CS",
    "time_b": "BTH E-Sports",
    "inicio_utc": "2026-12-03T22:00:00+00:00",
-   "placar": "",
-   "torneio": "ECL Season 52: SA Cup #4"
+   "placar": "2-0",
+   "torneio": "ECL Season 52: SA Cup #4",
+   "leitor": 2
   },
   {
    "time_a": "PaiN Gaming",
    "time_b": "RED Canids Academy",
    "inicio_utc": "2026-12-03T22:00:00+00:00",
-   "placar": "",
-   "torneio": "ECL Season 52: SA Cup #4"
+   "placar": "2-1",
+   "torneio": "ECL Season 52: SA Cup #4",
+   "leitor": 2
   },
   {
    "time_a": "G2 Esports",
    "time_b": "Legacy",
    "inicio_utc": "2026-12-04T04:00:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "2-1",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "MOUZ",
    "time_b": "Nemiga Gaming",
    "inicio_utc": "2026-12-04T04:00:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "2-1",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "Natus Vincere",
    "time_b": "Team Vitality",
    "inicio_utc": "2026-12-04T06:30:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "1-2",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "Team Falcons",
    "time_b": "Ninjas in Pyjamas",
    "inicio_utc": "2026-12-04T06:30:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "0-2",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "Fnatic",
    "time_b": "Sangal Esports",
    "inicio_utc": "2026-12-04T09:00:00+00:00",
-   "placar": "",
-   "torneio": "Journey Winter 2026"
+   "placar": "2-1",
+   "torneio": "Journey Winter 2026",
+   "leitor": 2
   },
   {
    "time_a": "Astralis",
    "time_b": "BB Team",
    "inicio_utc": "2026-12-04T10:00:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "1-2",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "FUT Esports",
    "time_b": "Team Spirit",
    "inicio_utc": "2026-12-04T11:00:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "2-1",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "BIG",
    "time_b": "Nexus Gaming",
    "inicio_utc": "2026-12-04T12:00:00+00:00",
-   "placar": "",
-   "torneio": "Journey Winter 2026"
+   "placar": "2-0",
+   "torneio": "Journey Winter 2026",
+   "leitor": 2
   },
   {
    "time_a": "Aurora Gaming",
    "time_b": "100 Thieves",
    "inicio_utc": "2026-12-04T13:00:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "2-0",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "TYLOO",
    "time_b": "Not A Squad Esports",
    "inicio_utc": "2026-12-04T14:00:00+00:00",
    "placar": "",
-   "torneio": "ECL Season 52: AS Cup #4"
+   "torneio": "ECL Season 52: AS Cup #4",
+   "leitor": 2
   },
   {
    "time_a": "FURIA",
    "time_b": "The One",
    "inicio_utc": "2026-12-04T14:20:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
+   "placar": "2-0",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
   },
   {
    "time_a": "ENVY",
    "time_b": "SAW",
    "inicio_utc": "2026-12-04T15:00:00+00:00",
-   "placar": "",
-   "torneio": "Journey Winter 2026"
+   "placar": "1-2",
+   "torneio": "Journey Winter 2026",
+   "leitor": 2
   },
   {
    "time_a": "B8",
    "time_b": "Betclic Apogee Esports",
    "inicio_utc": "2026-12-04T18:00:00+00:00",
-   "placar": "",
-   "torneio": "Journey Winter 2026"
+   "placar": "2-0",
+   "torneio": "Journey Winter 2026",
+   "leitor": 2
   },
   {
    "time_a": "Magic",
    "time_b": "INFINITE",
    "inicio_utc": "2026-12-04T18:00:00+00:00",
-   "placar": "",
-   "torneio": "ECL Season 52: EU Cup #13"
+   "placar": "2-1",
+   "torneio": "ECL Season 52: EU Cup #13",
+   "leitor": 2
   },
   {
    "time_a": "DENDELE CS",
    "time_b": "Procyon Team",
    "inicio_utc": "2026-12-04T22:00:00+00:00",
-   "placar": "",
-   "torneio": "ECL Season 52: SA Cup #4"
+   "placar": "2-0",
+   "torneio": "ECL Season 52: SA Cup #4",
+   "leitor": 2
   },
   {
    "time_a": "PaiN Gaming",
    "time_b": "Galorys",
    "inicio_utc": "2026-12-04T22:00:00+00:00",
-   "placar": "",
-   "torneio": "ECL Season 52: SA Cup #4"
+   "placar": "2-1",
+   "torneio": "ECL Season 52: SA Cup #4",
+   "leitor": 2
+  },
+  {
+   "time_a": "Nemiga Gaming",
+   "time_b": "Legacy",
+   "inicio_utc": "2026-12-05T06:00:00+00:00",
+   "placar": "0-2",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Ninjas in Pyjamas",
+   "time_b": "Team Vitality",
+   "inicio_utc": "2026-12-05T06:00:00+00:00",
+   "placar": "0-2",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "The One",
+   "time_b": "MOUZ",
+   "inicio_utc": "2026-12-05T08:00:00+00:00",
+   "placar": "2-1",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Natus Vincere",
+   "time_b": "BB Team",
+   "inicio_utc": "2026-12-05T08:25:00+00:00",
+   "placar": "2-0",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Aurora Gaming",
+   "time_b": "Team Falcons",
+   "inicio_utc": "2026-12-05T10:50:00+00:00",
+   "placar": "2-1",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Fnatic",
+   "time_b": "BIG",
+   "inicio_utc": "2026-12-05T11:00:00+00:00",
+   "placar": "0-2",
+   "torneio": "Journey Winter 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "G2 Esports",
+   "time_b": "Team Spirit",
+   "inicio_utc": "2026-12-05T11:25:00+00:00",
+   "placar": "2-0",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "SAW",
+   "time_b": "B8",
+   "inicio_utc": "2026-12-05T14:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "Journey Winter 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Magic",
+   "time_b": "PRIVATE",
+   "inicio_utc": "2026-12-05T14:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "ECL Season 52: EU Cup #13",
+   "leitor": 2
   }
  ]
 }
