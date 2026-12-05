@@ -59,7 +59,9 @@ def ler_terminadas(html_txt: str) -> list:
         a, c = _nome(ops[0]), _nome(ops[1])
         if not a or not c or "TBD" in (a.upper(), c.upper()):
             continue
-        pl = [re.findall(r"<div>(\d+)</div>", o) for o in ops[:2]]
+        # 05/12/2026: a Liquipedia passou a escrever o placar em <div class="...opponent-score">2</div> (~30/11);
+        # so com o formato antigo, 88 de 136 series terminadas ficavam sem placar
+        pl = [re.findall(r'opponent-score">(\d+)</div>', o) or re.findall(r"<div>(\d+)</div>", o) for o in ops[:2]]
         tn = _TORNEIO.search(b)
         out.append({"time_a": a, "time_b": c,
                     "inicio_utc": datetime.fromtimestamp(int(ts.group(1)), tz=timezone.utc).isoformat(),
@@ -86,7 +88,7 @@ def conferir(series: list, mapas: pd.DataFrame, canon, agora: datetime) -> list:
                            "placar": s.get("placar", ""),
                            # 04/12/2026 (igual ao Dota): terminada SEM placar na Liquipedia = nao houve jogo
                            "motivo": "não está na base (torneio fora da coleta ou nome do time diferente)"
-                           if s.get("placar") else
+                           if (s.get("placar") or s.get("leitor") != 2) else
                            "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"})
     return faltam
 
@@ -103,7 +105,14 @@ def main() -> int:
         velhas = json.loads(TERM.read_text(encoding="utf-8")).get("series") or []
     except (OSError, ValueError):
         velhas = []
-    juntas = {(s["time_a"], s["time_b"], s["inicio_utc"]): s for s in velhas + ler_terminadas(txt)}
+    # 05/12/2026: "leitor": 2 = lido pelo leitor que entende o placar novo; um placar ja lido nunca vira vazio
+    juntas = {(s["time_a"], s["time_b"], s["inicio_utc"]): s for s in velhas}
+    for s in ler_terminadas(txt):
+        s = {**s, "leitor": 2}
+        antiga = juntas.get((s["time_a"], s["time_b"], s["inicio_utc"]))
+        if antiga and antiga.get("placar") and not s.get("placar"):
+            s["placar"] = antiga["placar"]
+        juntas[(s["time_a"], s["time_b"], s["inicio_utc"])] = s
     limite = (agora - timedelta(days=21)).isoformat()
     series = sorted([s for s in juntas.values() if s["inicio_utc"] >= limite], key=lambda s: s["inicio_utc"])
     TERM.write_text(json.dumps({"atualizado_em": agora.isoformat(timespec="seconds"),
