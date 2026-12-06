@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T18:26:30+00:00",
+ "atualizado_em": "2026-12-06T08:08:13+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -1175,6 +1175,22 @@
    "time_a": "Magic",
    "time_b": "PRIVATE",
    "inicio_utc": "2026-12-05T14:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "ECL Season 52: EU Cup #13",
+   "leitor": 2
+  },
+  {
+   "time_a": "BIG",
+   "time_b": "SAW",
+   "inicio_utc": "2026-12-05T18:00:00+00:00",
+   "placar": "2-1",
+   "torneio": "Journey Winter 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Magic",
+   "time_b": "IC Academy",
+   "inicio_utc": "2026-12-05T18:00:00+00:00",
    "placar": "2-0",
    "torneio": "ECL Season 52: EU Cup #13",
    "leitor": 2
