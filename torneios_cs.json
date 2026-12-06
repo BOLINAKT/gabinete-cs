@@ -14761,6 +14761,11 @@
 "pendente": false,
 "tier": "C"
 },
+"Digital Warriors/2026/Fall": {
+"fim": "2026-12-05",
+"inicio": "2026-12-05",
+"tier": "C"
+},
 "Digital Warriors/2026/Spring": {
 "fim": "2026-05-23",
 "inicio": "2026-05-23",
@@ -47142,7 +47147,7 @@
 "tier": "C"
 },
 "Hikari4ever Arrival Open/Season 1": {
-"fim": "2026-12-06",
+"fim": "2026-12-05",
 "inicio": "2026-11-20",
 "tier": "C"
 },
@@ -66861,6 +66866,11 @@
 },
 "Punto Gamers Cup/2026/Season 2": {
 "fim": "2026-12-20",
+"inicio": "2026-12-12",
+"tier": "C"
+},
+"Punto Gamers Cup/2026/Season 2/Qualifier": {
+"fim": "2026-12-13",
 "inicio": "2026-12-12",
 "tier": "C"
 },

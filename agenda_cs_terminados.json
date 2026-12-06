@@ -1,14 +1,7 @@
 {
- "atualizado_em": "2026-12-06T08:08:13+00:00",
+ "atualizado_em": "2026-12-06T18:13:53+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "Virtus.pro",
-   "time_b": "Hype Tech",
-   "inicio_utc": "2026-11-15T09:00:00+00:00",
-   "placar": "2-0",
-   "torneio": "CCT EU 2026 Series #13"
-  },
   {
    "time_a": "Virtus.pro",
    "time_b": "Team ACES",
@@ -1193,6 +1186,38 @@
    "inicio_utc": "2026-12-05T18:00:00+00:00",
    "placar": "2-0",
    "torneio": "ECL Season 52: EU Cup #13",
+   "leitor": 2
+  },
+  {
+   "time_a": "Ninjas in Pyjamas",
+   "time_b": "Legacy",
+   "inicio_utc": "2026-12-06T06:00:00+00:00",
+   "placar": "2-1",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Natus Vincere",
+   "time_b": "Aurora Gaming",
+   "inicio_utc": "2026-12-06T10:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "MOUZ",
+   "time_b": "Team Spirit",
+   "inicio_utc": "2026-12-06T12:20:00+00:00",
+   "placar": "1-2",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "TYLOO",
+   "time_b": "Kaleido Gaming",
+   "inicio_utc": "2026-12-06T14:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "ECL Season 52: AS Cup #4",
    "leitor": 2
   }
  ]

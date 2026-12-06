@@ -1,181 +1,37 @@
 {
- "lido_em": "2026-12-06T08:08:11Z",
+ "lido_em": "2026-12-06T18:13:52Z",
  "jogos": [
   {
-   "pagina": "PGL/2026/Singapore/Stage 3",
-   "tier": "S",
-   "inicio_utc": "2026-12-06T06:00:00Z",
-   "time1": "nip",
-   "time2": "legacy",
-   "bo": 3,
-   "mapas_jogados": 2
-  },
-  {
-   "pagina": "PGL/2026/Singapore/Stage 3",
-   "tier": "S",
-   "inicio_utc": "2026-12-06T08:30:00Z",
-   "time1": "navi",
-   "time2": "aurora",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "European Pro League/Series 11",
+   "pagina": "Esporto A Lyga/Season 4",
    "tier": "C",
-   "inicio_utc": "2026-12-06T09:00:00Z",
-   "time1": "leo team",
-   "time2": "drama.rs",
+   "inicio_utc": "2026-12-06T16:00:00Z",
+   "time1": "99firepower 1utility",
+   "time2": "smalsiai",
    "bo": 3,
    "mapas_jogados": 0
   },
   {
-   "pagina": "CCT/2026/Europe/Series 16",
-   "tier": "B",
-   "inicio_utc": "2026-12-06T09:00:00Z",
-   "time1": "nice try",
-   "time2": "lunacy team",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "United21/Season 59",
+   "pagina": "ESEA/Season 59/Advanced/Europe",
    "tier": "C",
-   "inicio_utc": "2026-12-06T09:00:00Z",
-   "time1": "wopa",
-   "time2": "eac",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/Oceania/Cup 4",
-   "tier": "C",
-   "inicio_utc": "2026-12-06T10:00:00Z",
-   "time1": "abyssal",
-   "time2": "marknlarry",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/Oceania/Cup 4",
-   "tier": "C",
-   "inicio_utc": "2026-12-06T10:00:00Z",
-   "time1": "rooster",
-   "time2": "gz",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/Oceania/Cup 4",
-   "tier": "C",
-   "inicio_utc": "2026-12-06T10:00:00Z",
-   "time1": "staqued",
-   "time2": "kzg",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/Oceania/Cup 4",
-   "tier": "C",
-   "inicio_utc": "2026-12-06T10:00:00Z",
-   "time1": "5dads",
-   "time2": "zylic gaming",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "PGL/2026/Singapore/Stage 3",
-   "tier": "S",
-   "inicio_utc": "2026-12-06T11:00:00Z",
-   "time1": "mouz",
-   "time2": "spirit",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "European Pro League/Series 11",
-   "tier": "C",
-   "inicio_utc": "2026-12-06T11:30:00Z",
-   "time1": "vexar",
-   "time2": "donstu",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "United21/Season 59",
-   "tier": "C",
-   "inicio_utc": "2026-12-06T11:30:00Z",
+   "inicio_utc": "2026-12-06T16:30:00Z",
    "time1": "fire flux",
-   "time2": "wraith pcific",
+   "time2": "spirit green",
    "bo": 3,
    "mapas_jogados": 0
   },
   {
-   "pagina": "CCT/2026/Europe/Series 16",
+   "pagina": "CCT/2026/Europe/Series 15",
    "tier": "B",
-   "inicio_utc": "2026-12-06T12:00:00Z",
-   "time1": "johnny speeds",
-   "time2": "leo team",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/Asia/Cup 4",
-   "tier": "C",
-   "inicio_utc": "2026-12-06T14:00:00Z",
-   "time1": "tyloo",
-   "time2": "kaleido",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/Asia/Cup 4",
-   "tier": "C",
-   "inicio_utc": "2026-12-06T14:00:00Z",
-   "time1": "avengers (chinese team)",
-   "time2": "morningstar",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/Asia/Cup 4",
-   "tier": "C",
-   "inicio_utc": "2026-12-06T14:00:00Z",
-   "time1": "nexvoid",
-   "time2": "ex-alter ego",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/Asia/Cup 4",
-   "tier": "C",
-   "inicio_utc": "2026-12-06T14:00:00Z",
-   "time1": "wxm",
-   "time2": "blight nv",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 16",
-   "tier": "B",
-   "inicio_utc": "2026-12-06T15:00:00Z",
-   "time1": "phantom",
-   "time2": "hype tech",
+   "inicio_utc": "2026-12-06T16:35:00Z",
+   "time1": "nuclear tigeres",
+   "time2": "33",
    "bo": 3,
    "mapas_jogados": 0
   },
   {
    "pagina": "E-spordi Meistriliiga/Season 5",
    "tier": "C",
-   "inicio_utc": "2026-12-06T15:00:00Z",
-   "time1": "m1z",
-   "time2": "genesis.ee",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "E-spordi Meistriliiga/Season 5",
-   "tier": "C",
-   "inicio_utc": "2026-12-06T17:00:00Z",
+   "inicio_utc": "2026-12-06T17:30:00Z",
    "time1": "esprots",
    "time2": "balticpeek",
    "bo": 3,
@@ -191,29 +47,20 @@
    "mapas_jogados": 0
   },
   {
-   "pagina": "ESEA/Season 59/Advanced/Europe",
-   "tier": "C",
+   "pagina": "CCT/2026/Europe/Series 15",
+   "tier": "B",
    "inicio_utc": "2026-12-06T19:00:00Z",
-   "time1": "oldboys (french team)",
-   "time2": "b8 academy",
+   "time1": "infinite",
+   "time2": "unity.sk",
    "bo": 3,
    "mapas_jogados": 0
   },
   {
-   "pagina": "ESEA/Season 59/Advanced/Europe",
+   "pagina": "Esporto A Lyga/Season 4",
    "tier": "C",
    "inicio_utc": "2026-12-06T19:00:00Z",
-   "time1": "jumbo team",
-   "time2": "vitality academy",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Advanced/Europe",
-   "tier": "C",
-   "inicio_utc": "2026-12-06T19:00:00Z",
-   "time1": "fire flux",
-   "time2": "spirit green",
+   "time1": "asterix division",
+   "time2": "galaxy gaming",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -299,6 +146,42 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "BRO CYBER LEAGUE/Season 3/WINTER CUP",
+   "tier": "C",
+   "inicio_utc": "2026-12-07T06:00:00Z",
+   "time1": "omega",
+   "time2": "cybera",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "BRO CYBER LEAGUE/Season 3/WINTER CUP",
+   "tier": "C",
+   "inicio_utc": "2026-12-07T06:00:00Z",
+   "time1": "team orda",
+   "time2": "arcred",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "BRO CYBER LEAGUE/Season 3/WINTER CUP",
+   "tier": "C",
+   "inicio_utc": "2026-12-07T06:00:00Z",
+   "time1": "tulpar (kazakh team)",
+   "time2": "vp.future",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "BRO CYBER LEAGUE/Season 3/WINTER CUP",
+   "tier": "C",
+   "inicio_utc": "2026-12-07T06:00:00Z",
+   "time1": "penguinss",
+   "time2": "revenge (kyrgyz team)",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "European Pro League/Series 11",
    "tier": "C",
    "inicio_utc": "2026-12-07T09:00:00Z",
@@ -308,11 +191,74 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "United21/Season 59",
+   "tier": "C",
+   "inicio_utc": "2026-12-07T09:00:00Z",
+   "time1": "fire flux",
+   "time2": "teletubisie",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/Oceania/Cup 4",
+   "tier": "C",
+   "inicio_utc": "2026-12-07T10:00:00Z",
+   "time1": "rooster",
+   "time2": "kzg",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/Oceania/Cup 4",
+   "tier": "C",
+   "inicio_utc": "2026-12-07T10:00:00Z",
+   "time1": "marknlarry",
+   "time2": "zylic gaming",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "European Pro League/Series 11",
    "tier": "C",
    "inicio_utc": "2026-12-07T11:30:00Z",
    "time1": "fire flux",
    "time2": "glitch agency",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "United21/Season 59",
+   "tier": "C",
+   "inicio_utc": "2026-12-07T11:30:00Z",
+   "time1": "eac",
+   "time2": "passion academy",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/Asia/Cup 4",
+   "tier": "C",
+   "inicio_utc": "2026-12-07T14:00:00Z",
+   "time1": "kaleido",
+   "time2": "nexvoid",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/Asia/Cup 4",
+   "tier": "C",
+   "inicio_utc": "2026-12-07T14:00:00Z",
+   "time1": "morningstar",
+   "time2": "wxm",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Advanced/Europe",
+   "tier": "C",
+   "inicio_utc": "2026-12-07T16:00:00Z",
+   "time1": "jumbo team",
+   "time2": "vitality academy",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -335,11 +281,47 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "United21/Season 59",
+   "tier": "C",
+   "inicio_utc": "2026-12-08T09:00:00Z",
+   "time1": "wopa",
+   "time2": "wraith pcific",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/Oceania/Cup 4",
+   "tier": "C",
+   "inicio_utc": "2026-12-08T10:00:00Z",
+   "time1": "abyssal",
+   "time2": "gz",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "European Pro League/Series 11",
    "tier": "C",
    "inicio_utc": "2026-12-08T11:30:00Z",
    "time1": "navi jr",
    "time2": "prestige.dk",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/Asia/Cup 4",
+   "tier": "C",
+   "inicio_utc": "2026-12-08T14:00:00Z",
+   "time1": "tyloo",
+   "time2": "avengers (chinese team)",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Advanced/Europe",
+   "tier": "C",
+   "inicio_utc": "2026-12-08T19:00:00Z",
+   "time1": "oldboys (french team)",
+   "time2": "b8 academy",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -389,11 +371,65 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "European Pro League/Series 11",
+   "tier": "C",
+   "inicio_utc": "2026-12-10T09:00:00Z",
+   "time1": "leo team",
+   "time2": "donstu",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Playoffs",
+   "tier": "S",
+   "inicio_utc": "2026-12-10T09:00:00Z",
+   "time1": "g2",
+   "time2": "nip",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "European Pro League/Series 11",
+   "tier": "C",
+   "inicio_utc": "2026-12-10T11:30:00Z",
+   "time1": "drama.rs",
+   "time2": "vexar",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Playoffs",
+   "tier": "S",
+   "inicio_utc": "2026-12-10T12:00:00Z",
+   "time1": "navi",
+   "time2": "fut",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Playoffs",
+   "tier": "S",
+   "inicio_utc": "2026-12-11T09:00:00Z",
+   "time1": "1w",
+   "time2": "vit",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "ESEA/Season 59/Intermediate/Asia",
    "tier": "C",
    "inicio_utc": "2026-12-11T11:30:00Z",
    "time1": "vkusno",
    "time2": "bibimbap",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "PGL/2026/Singapore/Playoffs",
+   "tier": "S",
+   "inicio_utc": "2026-12-11T12:00:00Z",
+   "time1": "furia",
+   "time2": "spirit",
    "bo": 3,
    "mapas_jogados": 0
   },
