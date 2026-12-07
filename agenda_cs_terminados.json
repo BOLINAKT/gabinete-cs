@@ -1,21 +1,7 @@
 {
- "atualizado_em": "2026-12-07T00:39:08+00:00",
+ "atualizado_em": "2026-12-07T14:10:35+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "Virtus.pro",
-   "time_b": "Team ACES",
-   "inicio_utc": "2026-11-16T11:00:00+00:00",
-   "placar": "2-1",
-   "torneio": "CCT EU 2026 Series #13"
-  },
-  {
-   "time_a": "EYEBALLERS",
-   "time_b": "Teletubisie",
-   "inicio_utc": "2026-11-16T11:30:00+00:00",
-   "placar": "2-0",
-   "torneio": "United21 Season 58"
-  },
   {
    "time_a": "PRIVATE",
    "time_b": "Virtus.pro",
@@ -1218,6 +1204,22 @@
    "inicio_utc": "2026-12-06T14:00:00+00:00",
    "placar": "2-0",
    "torneio": "ECL Season 52: AS Cup #4",
+   "leitor": 2
+  },
+  {
+   "time_a": "DENDELE CS",
+   "time_b": "ShindeN",
+   "inicio_utc": "2026-12-06T22:00:00+00:00",
+   "placar": "1-2",
+   "torneio": "ECL Season 52: SA Cup #4",
+   "leitor": 2
+  },
+  {
+   "time_a": "PaiN Gaming",
+   "time_b": "Turma do Pagode",
+   "inicio_utc": "2026-12-06T22:00:00+00:00",
+   "placar": "2-1",
+   "torneio": "ECL Season 52: SA Cup #4",
    "leitor": 2
   }
  ]
