@@ -64093,6 +64093,16 @@
 "inicio": "2027-05-24",
 "tier": "B"
 },
+"PGL/2027/Singapore": {
+"fim": "2027-10-17",
+"inicio": "2027-10-09",
+"tier": "S"
+},
+"PGL/2027/Singapore/Qualifier": {
+"fim": "2027-07-23",
+"inicio": "2027-07-20",
+"tier": "B"
+},
 "PGL/2027/Ulaanbaatar": {
 "fim": "2027-04-25",
 "inicio": "2027-04-16",
