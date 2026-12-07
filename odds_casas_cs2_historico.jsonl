@@ -4360,3 +4360,7 @@
 {"lido_em": "2026-12-06T17:28:07+00:00", "fixtureId": "od174000983501200", "time1": "Procyon", "time2": "BARCA", "inicio_utc": "2026-12-06T22:00:00.000Z", "casa": "stake", "mercado": "Mapa 1", "odds": [2.7, 1.42]}
 {"lido_em": "2026-12-06T17:28:07+00:00", "fixtureId": "od174000983501200", "time1": "Procyon", "time2": "BARCA", "inicio_utc": "2026-12-06T22:00:00.000Z", "casa": "stake", "mercado": "Mapa 2", "odds": [3.1, 1.32]}
 {"lido_em": "2026-12-06T17:28:07+00:00", "fixtureId": "od174000983501200", "time1": "Procyon", "time2": "BARCA", "inicio_utc": "2026-12-06T22:00:00.000Z", "casa": "stake", "mercado": "Mapa 3", "odds": [2.8, 1.38]}
+{"lido_em": "2026-12-07T22:09:25+00:00", "fixtureId": "od174000983501209", "time1": "ShindeN", "time2": "paiN Gaming", "inicio_utc": "2026-12-08T22:00:00.000Z", "casa": "stake", "mercado": "Série", "odds": [1.85, 1.85]}
+{"lido_em": "2026-12-07T22:09:25+00:00", "fixtureId": "od174000983501209", "time1": "ShindeN", "time2": "paiN Gaming", "inicio_utc": "2026-12-08T22:00:00.000Z", "casa": "stake", "mercado": "Mapa 1", "odds": [1.72, 2.0]}
+{"lido_em": "2026-12-07T22:09:25+00:00", "fixtureId": "od174000983501209", "time1": "ShindeN", "time2": "paiN Gaming", "inicio_utc": "2026-12-08T22:00:00.000Z", "casa": "stake", "mercado": "Mapa 2", "odds": [2.0, 1.72]}
+{"lido_em": "2026-12-07T22:09:25+00:00", "fixtureId": "od174000983501209", "time1": "ShindeN", "time2": "paiN Gaming", "inicio_utc": "2026-12-08T22:00:00.000Z", "casa": "stake", "mercado": "Mapa 3", "odds": [1.85, 1.85]}
