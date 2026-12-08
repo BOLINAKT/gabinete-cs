@@ -1,56 +1,7 @@
 {
- "atualizado_em": "2026-12-08T04:39:35+00:00",
+ "atualizado_em": "2026-12-08T19:02:32+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "Teletubisie",
-   "time_b": "Natus Vincere Junior",
-   "inicio_utc": "2026-11-17T09:00:00+00:00",
-   "placar": "2-1",
-   "torneio": "United21 Season 58"
-  },
-  {
-   "time_a": "SINNERS Esports",
-   "time_b": "Nexus Gaming",
-   "inicio_utc": "2026-11-17T10:20:00+00:00",
-   "placar": "2-0",
-   "torneio": "RUSH:Brno 2026"
-  },
-  {
-   "time_a": "Betclic Apogee Esports",
-   "time_b": "IC Esports",
-   "inicio_utc": "2026-11-17T11:00:00+00:00",
-   "placar": "0-2",
-   "torneio": "Stake Ranked Episode 6"
-  },
-  {
-   "time_a": "BIG",
-   "time_b": "Sangal Esports",
-   "inicio_utc": "2026-11-17T13:00:00+00:00",
-   "placar": "0-2",
-   "torneio": "Stake Ranked Episode 6"
-  },
-  {
-   "time_a": "Alliance",
-   "time_b": "Iberian Soul",
-   "inicio_utc": "2026-11-17T13:50:00+00:00",
-   "placar": "2-0",
-   "torneio": "RUSH:Brno 2026"
-  },
-  {
-   "time_a": "Ninjas in Pyjamas",
-   "time_b": "UNiTY esports",
-   "inicio_utc": "2026-11-17T15:20:00+00:00",
-   "placar": "2-0",
-   "torneio": "Stake Ranked Episode 6"
-  },
-  {
-   "time_a": "Luminosity Gaming",
-   "time_b": "GamerLegion",
-   "inicio_utc": "2026-11-17T17:30:00+00:00",
-   "placar": "2-1",
-   "torneio": "Stake Ranked Episode 6"
-  },
   {
    "time_a": "Gothboiclique",
    "time_b": "EYEBALLERS",
