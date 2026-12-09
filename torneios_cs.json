@@ -10174,6 +10174,11 @@
 "sem_ano": true,
 "tier": "C"
 },
+"CROSSFIRE/Europe/Christmas Kickoff Cup/2026": {
+"fim": "2026-12-06",
+"inicio": "2026-12-05",
+"tier": "C"
+},
 "CROSSFIRE/Season 1": {
 "fim": "2025-06-27",
 "inicio": "2025-05-05",
@@ -45365,6 +45370,11 @@
 "inicio": "2022-01-28",
 "pendente": false,
 "sem_ano": true,
+"tier": "C"
+},
+"Generation NSTLGA/Black Pearl Cup/2026": {
+"fim": "2026-12-18",
+"inicio": "2026-12-08",
 "tier": "C"
 },
 "Generation NSTLGA/Emerald Cup/2026": {
