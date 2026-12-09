@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T19:02:32+00:00",
+ "atualizado_em": "2026-12-09T06:08:05+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -1228,6 +1228,78 @@
    "inicio_utc": "2026-12-07T18:00:00+00:00",
    "placar": "2-1",
    "torneio": "ECL Season 52: EU Cup #14",
+   "leitor": 2
+  },
+  {
+   "time_a": "DENDELE CS",
+   "time_b": "Alka Esports",
+   "inicio_utc": "2026-12-07T22:00:00+00:00",
+   "placar": "2-1",
+   "torneio": "ECL Season 52: SA Cup #4",
+   "leitor": 2
+  },
+  {
+   "time_a": "Natus Vincere Junior",
+   "time_b": "Prestige Esport",
+   "inicio_utc": "2026-12-08T12:15:00+00:00",
+   "placar": "1-2",
+   "torneio": "EU Pro League Series 11",
+   "leitor": 2
+  },
+  {
+   "time_a": "IC Academy",
+   "time_b": "Team Nemesis",
+   "inicio_utc": "2026-12-08T14:00:00+00:00",
+   "placar": "1-2",
+   "torneio": "ECL Season 52: EU Cup #14",
+   "leitor": 2
+  },
+  {
+   "time_a": "TYLOO",
+   "time_b": "Avengers (Chinese team)",
+   "inicio_utc": "2026-12-08T14:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "ECL Season 52: AS Cup #4",
+   "leitor": 2
+  },
+  {
+   "time_a": "Virtus.pro",
+   "time_b": "WhiteBIT Academy",
+   "inicio_utc": "2026-12-08T18:00:00+00:00",
+   "placar": "0-2",
+   "torneio": "ECL Season 52: EU Cup #14",
+   "leitor": 2
+  },
+  {
+   "time_a": "Team Nemesis",
+   "time_b": "Betclic Apogee Esports",
+   "inicio_utc": "2026-12-08T18:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "ECL Season 52: EU Cup #14",
+   "leitor": 2
+  },
+  {
+   "time_a": "Magic",
+   "time_b": "INFINITE",
+   "inicio_utc": "2026-12-08T18:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "ECL Season 52: EU Cup #14",
+   "leitor": 2
+  },
+  {
+   "time_a": "DENDELE CS",
+   "time_b": "BARCA esports",
+   "inicio_utc": "2026-12-08T22:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "ECL Season 52: SA Cup #4",
+   "leitor": 2
+  },
+  {
+   "time_a": "ShindeN",
+   "time_b": "PaiN Gaming",
+   "inicio_utc": "2026-12-08T22:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "ECL Season 52: SA Cup #4",
    "leitor": 2
   }
  ]
