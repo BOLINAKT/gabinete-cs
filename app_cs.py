@@ -497,9 +497,12 @@ def main() -> None:
     # 26/11/2026: st.tabs voltava para a 1a aba a cada clique (ele: "me jogou para a tela inicial") -- a tela
     # escolhida agora fica guardada na sessao
     with st.container(key="gaveta_tela"):
-        aba = st.radio("Tela", ["Pesquisar", "Jogos"], horizontal=True, label_visibility="collapsed", key="cs_tela")
+        aba = st.radio("Tela", ["Pesquisar", "Jogos", "Kills"], horizontal=True, label_visibility="collapsed", key="cs_tela")
     if aba == "Pesquisar":
         _aba_pesquisar(est)
+    if aba == "Kills":   # 10/12/2026: kills por jogador e duelos (dados da Cito; tela_kills.py)
+        import tela_kills as tk
+        tk.render(st, chave="kills_aba")
     if aba == "Jogos":
         encerrados = [j for j in jogos if j["situacao"] == "encerrado"]
         if encerrados and not st.toggle(f"Mostrar {len(encerrados)} jogo(s) já encerrado(s)", value=False):
@@ -578,6 +581,9 @@ def main() -> None:
                 _bloco_polymarket(j)
                 _bloco_outras_casas(est, j)
                 _bloco_veto(est, j)
+                with st.expander("Kills e duelos de jogadores"):
+                    import tela_kills as tk
+                    tk.render(st, casa=j["casa"], fora=j["fora"], chave=f"kills_{j['id']}")
                 st.markdown("##### Mapas")
                 components.html(tl.pagina(tl.html_mapas(j)), height=tl.altura_mapas(j), scrolling=False)
                 n_j = max([len(f["jogadores"]) for f in j["fichas"] if f] or [1])
