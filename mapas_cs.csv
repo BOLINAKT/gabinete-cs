@@ -171436,6 +171436,8 @@ ESL/Challenger League/Season 52/North America/Cup 4,B,2026-12-07 21:00,without a
 ESL/Challenger League/Season 52/North America/Cup 4,B,2026-12-08 21:00,overtake,marsborne,1,Mirage,13,8,t,1,0,2401011
 ESL/Challenger League/Season 52/North America/Cup 4,B,2026-12-08 21:00,overtake,marsborne,2,Ancient,9,13,ct,2,0,2401011
 ESL/Challenger League/Season 52/North America/Cup 4,B,2026-12-08 21:00,overtake,marsborne,3,Dust II,8,13,t,2,0,2401011
+ESL/Challenger League/Season 52/North America/Cup 4,B,2026-12-09 21:00,voca,marsborne,1,Dust II,13,4,ct,1,0,2401012
+ESL/Challenger League/Season 52/North America/Cup 4,B,2026-12-09 21:00,voca,marsborne,2,Ancient,16,14,t,1,1,2401012
 ESL/Challenger League/Season 52/Oceania/Cup 4,C,2026-12-03 21:00,zylic gaming,animus victoria,1,Inferno,13,4,ct,1,0,2400938
 ESL/Challenger League/Season 52/Oceania/Cup 4,C,2026-12-03 21:00,zylic gaming,animus victoria,2,Mirage,13,10,t,1,0,2400938
 ESL/Challenger League/Season 52/Oceania/Cup 4,C,2026-12-04 21:00,abyssal,zylic gaming,1,Inferno,13,2,ct,1,0,2400939
@@ -171539,6 +171541,7 @@ ESL/Challenger League/Season 52/South America/Cup 4,B,2026-12-08 19:00,dendele,b
 ESL/Challenger League/Season 52/South America/Cup 4,B,2026-12-08 19:00,dendele,barca,2,Nuke,13,9,t,1,0,2400981
 ESL/Challenger League/Season 52/South America/Cup 4,B,2026-12-09 19:00,pain,dendele,1,Nuke,13,2,t,1,0,2400982
 ESL/Challenger League/Season 52/South America/Cup 4,B,2026-12-09 19:00,pain,dendele,2,Ancient,16,19,ct,2,2,2400982
+ESL/Challenger League/Season 52/South America/Cup 4,B,2026-12-09 19:00,pain,dendele,3,Mirage,7,13,t,2,0,2400982
 CCT/2026/Europe/Series 16,B,2026-12-01 10:00,hype tech,basement boys,1,Cache,13,4,t,1,0,2400822
 CCT/2026/Europe/Series 16,B,2026-12-01 10:00,hype tech,basement boys,2,Mirage,13,11,ct,1,0,2400822
 CCT/2026/Europe/Series 16,B,2026-12-01 13:00,ex-astral,leo team,1,Mirage,13,6,t,1,0,2400823
@@ -172834,9 +172837,14 @@ ESEA/Season 59/Main/Europe,C,2026-12-09 20:00,goldrashers,zombie esports,2,Infer
 ESEA/Season 59/Main/Europe,C,2026-12-09 20:00,goldrashers,zombie esports,3,Cache,13,10,t,1,0,
 ESEA/Season 59/Main/Europe,C,2026-12-09 20:00,yelets esports,hussars,1,Mirage,13,8,t,1,0,
 ESEA/Season 59/Main/Europe,C,2026-12-09 20:00,yelets esports,hussars,2,Cache,13,7,ct,1,0,
+ESEA/Season 59/Main/North America,C,2026-12-09 21:00,flow state,kairo,1,Ancient,11,13,ct,2,0,
+ESEA/Season 59/Main/North America,C,2026-12-09 21:00,flow state,kairo,2,Cache,8,13,t,2,0,
 ESEA/Season 59/Main/North America,C,2026-12-07 21:00,feet67,vicious kitties,1,Inferno,13,9,ct,1,0,
 ESEA/Season 59/Main/North America,C,2026-12-07 21:00,feet67,vicious kitties,2,Nuke,13,8,t,1,0,
 ESEA/Season 59/Open/Asia,C,2026-12-02 19:30,wxm,pm.cn,1,Ancient,13,8,ct,1,0,
 ESEA/Season 59/Open/Asia,C,2026-12-02 19:30,wxm,pm.cn,2,Anubis,16,13,t,1,1,
 ESEA/Season 59/Open/Oceania,C,2026-12-01 19:00,blazing beavers,jade gaming,1,Inferno,5,13,t,2,0,
 ESEA/Season 59/Open/Oceania,C,2026-12-01 19:00,blazing beavers,jade gaming,2,Cache,3,13,ct,2,0,
+ESEA/Season 59/Open/South America,C,2026-12-09 19:30,0trader,streetdogs,1,Mirage,9,13,ct,2,0,
+ESEA/Season 59/Open/South America,C,2026-12-09 19:30,0trader,streetdogs,2,Nuke,13,6,t,1,0,
+ESEA/Season 59/Open/South America,C,2026-12-09 19:30,0trader,streetdogs,3,Ancient,13,8,t,1,0,
