@@ -2,3 +2,6 @@ cache/
 __pycache__/
 *.log
 odds_cs2_local.json
+dados_cito/
+.streamlit/secrets.toml
+.env
