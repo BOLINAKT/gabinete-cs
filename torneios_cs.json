@@ -4265,6 +4265,18 @@
 "inicio": "2025-08-05",
 "tier": "A"
 },
+"BLAST/Bounty/2025/Season 1/Qualifier": {
+"fim": "2025-01-19",
+"inicio": "2025-01-14",
+"pendente": true,
+"tier": "A"
+},
+"BLAST/Bounty/2025/Season 2/Qualifier": {
+"fim": "2025-08-10",
+"inicio": "2025-08-05",
+"pendente": true,
+"tier": "A"
+},
 "BLAST/Bounty/2025/Spring": {
 "fim": "2025-01-26",
 "inicio": "2025-01-23",
@@ -4273,6 +4285,30 @@
 "BLAST/Bounty/2025/Spring/Qualifier": {
 "fim": "2025-01-19",
 "inicio": "2025-01-14",
+"tier": "A"
+},
+"BLAST/Bounty/2026/Season 1": {
+"fim": "2026-01-25",
+"inicio": "2026-01-22",
+"pendente": true,
+"tier": "S"
+},
+"BLAST/Bounty/2026/Season 1/Qualifier": {
+"fim": "2026-01-18",
+"inicio": "2026-01-13",
+"pendente": true,
+"tier": "A"
+},
+"BLAST/Bounty/2026/Season 2": {
+"fim": "2026-08-02",
+"inicio": "2026-07-30",
+"pendente": true,
+"tier": "S"
+},
+"BLAST/Bounty/2026/Season 2/Qualifier": {
+"fim": "2026-07-26",
+"inicio": "2026-07-21",
+"pendente": true,
 "tier": "A"
 },
 "BLAST/Bounty/2026/Summer": {
@@ -4435,6 +4471,12 @@
 "inicio": "2025-08-27",
 "tier": "S"
 },
+"BLAST/Open/2025/London/Qualifier": {
+"fim": "2025-09-01",
+"inicio": "2025-08-27",
+"pendente": true,
+"tier": "S"
+},
 "BLAST/Open/2025/Spring": {
 "fim": "2025-03-30",
 "inicio": "2025-03-19",
@@ -4461,6 +4503,12 @@
 "inicio": "2026-06-28",
 "pendente": false,
 "tier": "C"
+},
+"BLAST/Open/2026/Rotterdam": {
+"fim": "2026-03-29",
+"inicio": "2026-03-18",
+"pendente": true,
+"tier": "S"
 },
 "BLAST/Open/2026/Spring": {
 "fim": "2026-03-29",
@@ -4845,6 +4893,12 @@
 "BLAST/Rivals/2026/Fall": {
 "fim": "2026-11-15",
 "inicio": "2026-11-11",
+"tier": "S"
+},
+"BLAST/Rivals/2026/Fort Worth": {
+"fim": "2026-05-03",
+"inicio": "2026-04-29",
+"pendente": true,
 "tier": "S"
 },
 "BLAST/Rivals/2026/Spring": {
@@ -48265,6 +48319,11 @@
 "fim": "2026-10-25",
 "inicio": "2026-08-17",
 "pendente": false,
+"tier": "C"
+},
+"Ibex Gaming League/2027/Spring": {
+"fim": "2027-05-23",
+"inicio": "2027-02-22",
 "tier": "C"
 },
 "IceBonus Series/1": {

@@ -1,21 +1,7 @@
 {
- "atualizado_em": "2026-12-09T21:39:50+00:00",
+ "atualizado_em": "2026-12-10T14:53:07+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "IC Esports",
-   "time_b": "GamerLegion",
-   "inicio_utc": "2026-11-19T11:00:00+00:00",
-   "placar": "1-2",
-   "torneio": "Stake Ranked Episode 6"
-  },
-  {
-   "time_a": "Ninjas in Pyjamas",
-   "time_b": "BIG",
-   "inicio_utc": "2026-11-19T14:25:00+00:00",
-   "placar": "1-2",
-   "torneio": "Stake Ranked Episode 6"
-  },
   {
    "time_a": "Luminosity Gaming",
    "time_b": "Sangal Esports",
@@ -1257,6 +1243,38 @@
    "time_b": "PaiN Gaming",
    "inicio_utc": "2026-12-08T22:00:00+00:00",
    "placar": "2-0",
+   "torneio": "ECL Season 52: SA Cup #4",
+   "leitor": 2
+  },
+  {
+   "time_a": "WhiteBIT Academy",
+   "time_b": "Team Nemesis",
+   "inicio_utc": "2026-12-09T14:00:00+00:00",
+   "placar": "0-2",
+   "torneio": "ECL Season 52: EU Cup #14",
+   "leitor": 2
+  },
+  {
+   "time_a": "Magic",
+   "time_b": "33",
+   "inicio_utc": "2026-12-09T14:00:00+00:00",
+   "placar": "2-1",
+   "torneio": "ECL Season 52: EU Cup #14",
+   "leitor": 2
+  },
+  {
+   "time_a": "Team Nemesis",
+   "time_b": "Magic",
+   "inicio_utc": "2026-12-09T18:00:00+00:00",
+   "placar": "0-2",
+   "torneio": "ECL Season 52: EU Cup #14",
+   "leitor": 2
+  },
+  {
+   "time_a": "PaiN Gaming",
+   "time_b": "DENDELE CS",
+   "inicio_utc": "2026-12-09T22:00:00+00:00",
+   "placar": "1-2",
    "torneio": "ECL Season 52: SA Cup #4",
    "leitor": 2
   }
