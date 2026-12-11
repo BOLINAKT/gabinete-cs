@@ -283,6 +283,17 @@ def _bloco_veto(est, j) -> None:
         try:
             with st.spinner("Lendo a Liquipedia..."):
                 v = vc.buscar_veto(est, j["casou"][0][0], j["casou"][1][0])
+            # 11/12/2026: a Liquipedia nao tem (ex.: playoffs do Major) -> a Cito, que traz o veto ao vivo.
+            # No maximo 1 vez a cada 10 min por jogo (cota 500/mes); o botao forca.
+            if not v["mapas"] and (clicou or _t.time() - st.session_state.get(f"tc_{chave}", 0.0) > 600):
+                st.session_state[f"tc_{chave}"] = _t.time()
+                try:
+                    with st.spinner("Lendo o veto na Cito..."):
+                        vci = vc.veto_cito(j["casa"], j["fora"], j.get("inicio_utc"))
+                    if vci["mapas"]:
+                        v = vci
+                except (RuntimeError, OSError, ValueError, SystemExit):
+                    pass
             linhas = vc.linhas_do_veto(est, j, v)
             novos = vc.registrar(j, linhas, v["pagina"]) if linhas else 0
             vc.registrar_resultados(j, linhas)

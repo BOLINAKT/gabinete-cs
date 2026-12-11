@@ -37,6 +37,68 @@ JANELA_JOGO_H = 12
 DESCONFIA = 15.0         # vantagem acima disso (em %): mais provavel o modelo nao saber algo (reserva, papel)
 
 
+REPO_DADOS = "BOLINAKT/gabinete-cs-dados"
+BAIXAR_NUVEM_MIN = 60
+
+
+def baixar_dados_nuvem(token: str, pasta: Path | None = None, agora: float | None = None, get=None) -> int:
+    """App na NUVEM (11/12/2026): os dados da Cito moram no repositorio PRIVADO (os termos proibem redistribuir),
+    entao o app baixa detalhes/ e props/ com um token so de leitura (segredo CITO_DADOS_TOKEN), no maximo 1 vez
+    por hora. Devolve quantos arquivos baixou (0 = ainda fresco)."""
+    import time
+    import urllib.request
+    pasta = Path(pasta or cc.DADOS)
+    marca = pasta / ".baixado_em"
+    agora = agora if agora is not None else time.time()
+    try:
+        if agora - float(marca.read_text()) < BAIXAR_NUVEM_MIN * 60 and any((pasta / "detalhes").glob("*.jsonl")):
+            return 0
+    except (OSError, ValueError):
+        pass
+
+    def _get(caminho, raw=False):
+        req = urllib.request.Request(f"https://api.github.com/repos/{REPO_DADOS}/contents/{caminho}", headers={
+            "Authorization": f"Bearer {token}", "User-Agent": "gabinete-cs",
+            "Accept": "application/vnd.github.raw" if raw else "application/vnd.github+json"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return r.read() if raw else json.load(r)
+    get = get or _get
+    n = 0
+    for sub in ("detalhes", "props"):
+        try:
+            itens = [x for x in get(sub) if str(x.get("name", "")).endswith(".jsonl")]
+        except Exception:  # noqa: BLE001 -- props/ pode nao existir ainda
+            if sub == "detalhes":
+                raise
+            continue
+        if sub == "props":
+            itens = sorted(itens, key=lambda x: x["name"])[-1:]   # so o mes corrente
+        (pasta / sub).mkdir(parents=True, exist_ok=True)
+        for x in itens:
+            dado = get(f"{sub}/{x['name']}", raw=True)
+            tmp = pasta / sub / (x["name"] + ".tmp")
+            tmp.write_bytes(dado)
+            tmp.replace(pasta / sub / x["name"])
+            n += 1
+    marca.write_text(str(agora))
+    return n
+
+
+def _preparar_nuvem(st) -> str | None:
+    """Na nuvem: baixa os dados se houver o segredo. Devolve um aviso (texto) se nao deu."""
+    try:
+        token = st.secrets.get("CITO_DADOS_TOKEN")
+    except Exception:  # noqa: BLE001
+        token = None
+    if not token:
+        return "falta o segredo CITO_DADOS_TOKEN no app da nuvem"
+    try:
+        baixar_dados_nuvem(str(token))
+    except Exception as e:  # noqa: BLE001
+        return f"não consegui baixar os dados da Cito ({type(e).__name__})"
+    return None
+
+
 def _versao() -> tuple:
     return tuple(sorted((p.name, p.stat().st_mtime) for p in Path(cc.DETALHES).glob("*.jsonl")))
 
@@ -290,10 +352,12 @@ def _buscar_cito() -> dict:
 
 
 # ----------------------------------------------------------------- tela
-def cartoes(m, df, time_id, props: list, n_mapas: int) -> list:
-    """Um cartao por jogador do elenco atual. Linha = a que MAIS casas oferecem (senao a justa do modelo).
-    Lado que entra = o de odd justa menor. Embaixo de cada lado: a casa que paga mais NESSA linha. Pura."""
+def cartoes(m, df, time_id, props: list, n_mapas: int, manual: dict | None = None) -> list:
+    """Um cartao por jogador do elenco atual. Linha = a que voce DIGITOU da Stake; senao a que MAIS casas
+    oferecem; senao a justa do modelo. Lado que entra = o de odd justa menor. Embaixo de cada lado: a odd da
+    Stake (se digitou) ou a casa que paga mais NESSA linha. Pura."""
     mercado = {1: "kills_map_1", 2: "kills_maps_1_2", 3: "kills_maps_1_3"}[n_mapas]
+    manual = manual or {}
     out = []
     for r in elenco(df, time_id).itertuples():
         meus = [p for p in props if (p.get("player") or {}).get("id") == r.player_id and p.get("market") == mercado]
@@ -301,104 +365,161 @@ def cartoes(m, df, time_id, props: list, n_mapas: int) -> list:
         for p in meus:
             por_linha.setdefault(float(p["line"]), []).append(p)
         justa = linha_justa(m, r.player_id, n_mapas)
+
         def _com_odd(x):   # casas com odd de verdade nessa linha (PrizePicks so da a linha)
             return sum(1 for p in por_linha[x] if any(pagamento(p, c)[0] and not pagamento(p, c)[1]
                                                     for c in ("over", "under")))
-        L = max(por_linha, key=lambda x: (_com_odd(x), len(por_linha[x]), -abs(x - justa))) if por_linha else justa
+        mine = manual.get(r.player_id)
+        if mine:
+            L = float(mine[0])
+        else:
+            L = max(por_linha, key=lambda x: (_com_odd(x), len(por_linha[x]), -abs(x - justa))) if por_linha else justa
         po, pdv, pu = p_lados(m, r.player_id, L, n_mapas)
         lados = {}
-        for nome, pg_, chave in (("Over", po, "over"), ("Under", pu, "under")):
+        for i, (nome, pg_, chave) in enumerate((("Over", po, "over"), ("Under", pu, "under"))):
             sem = pg_ / (1 - pdv) if pdv < 1 else pg_
             casa = None
-            for p in por_linha.get(L, []):
-                pag, equiv = pagamento(p, chave)
-                if pag and not equiv and (casa is None or pag > casa[1]):
-                    casa = (CASAS.get(p.get("provider"), p.get("provider")), pag, vantagem(pg_, pdv, pag))
+            if mine and mine[1 + i] and mine[1 + i] > 1:
+                casa = ("Stake", float(mine[1 + i]), vantagem(pg_, pdv, float(mine[1 + i])))
+            elif not mine:
+                for p in por_linha.get(L, []):
+                    pag, equiv = pagamento(p, chave)
+                    if pag and not equiv and (casa is None or pag > casa[1]):
+                        casa = (CASAS.get(p.get("provider"), p.get("provider")), pag, vantagem(pg_, pdv, pag))
             lados[nome] = {"justa": 1 / sem if sem > 0 else None, "casa": casa}
         entra = min(lados, key=lambda k: lados[k]["justa"] or 99)
-        so_linha = sorted({CASAS.get(p.get("provider"), p.get("provider")) for p in por_linha.get(L, [])
-                           if not any(pagamento(p, c)[0] and not pagamento(p, c)[1] for c in ("over", "under"))})
-        outras = sorted({f"{CASAS.get(p.get('provider'), p.get('provider'))} {float(p['line']):g}"
-                         for x, ps_ in por_linha.items() if x != L for p in ps_})
-        out.append({"jogador": r.jogador, "pouco": r.mapas < POUCO, "linha": L, "da_casa": bool(por_linha),
+        so_linha = [] if mine else sorted({CASAS.get(p.get("provider"), p.get("provider")) for p in por_linha.get(L, [])
+                                           if not any(pagamento(p, c)[0] and not pagamento(p, c)[1]
+                                                      for c in ("over", "under"))})
+        outras = [] if mine else sorted({f"{CASAS.get(p.get('provider'), p.get('provider'))} {float(p['line']):g}"
+                                         for x, ps_ in por_linha.items() if x != L for p in ps_})
+        origem = "Stake" if mine else ("casa" if por_linha else "modelo")
+        out.append({"pid": r.player_id, "jogador": r.jogador, "pouco": r.mapas < POUCO, "linha": L,
+                    "da_casa": origem != "modelo", "origem": origem,
                     "lados": lados, "entra": entra, "so_linha": so_linha, "outras": outras})
     return out
+
+
+CSS_K = """<style>
+  .kt { display:flex; gap:14px; flex-wrap:wrap; }
+  .kcol { flex:1 1 320px; min-width:280px; }
+  .kcol h3 { margin:0 0 6px; font-size:12px; font-weight:800; letter-spacing:.07em; text-transform:uppercase;
+             color:var(--modelo); }
+  .kc { display:grid; grid-template-columns:1.15fr 1fr 1fr; gap:6px; align-items:stretch; padding:7px 8px;
+        background:var(--painel); border:1px solid var(--borda); border-radius:10px; margin-bottom:6px; height:92px; }
+  .kc.stake { border-color:rgba(217,164,65,0.55); }
+  .kn { display:flex; flex-direction:column; justify-content:center; min-width:0; }
+  .kn b { font-size:14px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .kn .ln { color:var(--fraco); font-size:12px; margin-top:3px; }
+  .kn .ln b { font-size:13px; color:var(--texto); }
+  .kn .ou { color:var(--fraco); font-size:10.5px; margin-top:2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .ks { border:1px solid var(--linha); border-radius:8px; display:flex; flex-direction:column; align-items:center;
+        justify-content:center; gap:1px; background:var(--cab); min-width:0; }
+  .ks .lab { font-size:11px; color:var(--fraco); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:100%; }
+  .ks .o { font-size:17px; font-weight:800; color:var(--fraco); }
+  .ks.entra { box-shadow:inset 0 0 0 2px var(--modelo); }
+  .ks.entra .o { color:var(--modelo); }
+  .ks.forte .o::after { content:" ★"; font-size:12px; }
+  .ks .cs { font-size:11px; color:var(--fraco); }
+  .ks .cs b { color:var(--pin); }
+  .ks.valor { background:var(--verde-fundo); box-shadow:inset 0 0 0 2px var(--verde-borda); }
+  .ks .vv { font-size:10.5px; font-weight:800; color:var(--boa); }
+  .ks .vv.dx { color:var(--pin); }
+  .ks .vv.neg { color:var(--ruim); font-weight:700; }
+  .duelo { display:grid; grid-template-columns:1fr 1fr; gap:6px; padding:7px 8px; background:var(--painel);
+           border:1px solid var(--borda); border-radius:10px; height:78px; }
+</style>"""
+
+
+def _html_cartao(c: dict, merc: str) -> str:
+    from html import escape
+    lados = []
+    for lado in ("Over", "Under"):
+        x = c["lados"][lado]
+        classe = "ks"
+        if lado == c["entra"]:
+            classe += " entra" + (" forte" if x["justa"] and x["justa"] < DESTAQUE else "")
+        casa_txt = '<span class="cs">sem odd da casa</span>'
+        if x["casa"]:
+            nome_c, pag, v = x["casa"]
+            casa_txt = f'<span class="cs">{escape(nome_c)} <b>{pag:.2f}</b></span>'
+            if v is not None and v >= 0.01:
+                classe += " valor"
+                dx = 100 * v > DESCONFIA
+                casa_txt += f'<span class="vv{" dx" if dx else ""}">{"⚠ " if dx else ""}+{100 * v:.0f}%</span>'
+            elif v is not None and c["origem"] == "Stake":
+                casa_txt += f'<span class="vv neg">{100 * v:+.0f}%</span>'
+        elif c["so_linha"]:
+            casa_txt = f'<span class="cs">{escape(", ".join(c["so_linha"]))} (sem odd)</span>'
+        justa = f'{x["justa"]:.2f}' if x["justa"] else "—"
+        lados.append(f'<div class="{classe}"><span class="lab">{lado} {c["linha"]:g}</span>'
+                     f'<span class="o">{justa}</span>{casa_txt}</div>')
+    ln = f'linha <b>{c["linha"]:g}</b>' + {"Stake": " · Stake", "casa": "", "modelo": " · justa do modelo"}[c["origem"]]
+    ou = ("outras: " + ", ".join(c["outras"])) if c["outras"] else ("⚠ pouco dado" if c["pouco"] else merc)
+    return (f'<div class="kc{" stake" if c["origem"] == "Stake" else ""}"><div class="kn"><b>{escape(c["jogador"])}</b>'
+            f'<span class="ln">{ln}</span><span class="ou">{escape(ou)}</span></div>{"".join(lados)}</div>')
+
+
+MERC_TXT = {1: "Kills por mapa (1, 2 ou 3)", 2: "Kills mapas 1-2", 3: "Kills mapas 1-3"}
 
 
 def html_cartoes(times_cart: list, n_mapas: int) -> str:
     """Cartoes no visual do app (mesmo CSS do tela_cs)."""
     from html import escape
     import tela_cs as tl
-    css = """<style>
-      .kt { display:flex; gap:14px; flex-wrap:wrap; }
-      .kcol { flex:1 1 320px; min-width:280px; }
-      .kcol h3 { margin:0 0 6px; font-size:12px; font-weight:800; letter-spacing:.07em; text-transform:uppercase;
-                 color:var(--modelo); }
-      .kc { display:grid; grid-template-columns:1.15fr 1fr 1fr; gap:6px; align-items:stretch; padding:7px 8px;
-            background:var(--painel); border:1px solid var(--borda); border-radius:10px; margin-bottom:6px; height:92px; }
-      .kn { display:flex; flex-direction:column; justify-content:center; min-width:0; }
-      .kn b { font-size:14px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-      .kn .ln { color:var(--fraco); font-size:12px; margin-top:3px; }
-      .kn .ln b { font-size:13px; color:var(--texto); }
-      .kn .ou { color:var(--fraco); font-size:10.5px; margin-top:2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-      .ks { border:1px solid var(--linha); border-radius:8px; display:flex; flex-direction:column; align-items:center;
-            justify-content:center; gap:1px; background:var(--cab); }
-      .ks .lab { font-size:11px; color:var(--fraco); }
-      .ks .o { font-size:17px; font-weight:800; color:var(--fraco); }
-      .ks.entra { box-shadow:inset 0 0 0 2px var(--modelo); }
-      .ks.entra .o { color:var(--modelo); }
-      .ks.forte .o::after { content:" ★"; font-size:12px; }
-      .ks .cs { font-size:11px; color:var(--fraco); }
-      .ks .cs b { color:var(--pin); }
-      .ks.valor { background:var(--verde-fundo); box-shadow:inset 0 0 0 2px var(--verde-borda); }
-      .ks .vv { font-size:10.5px; font-weight:800; color:var(--boa); }
-      .ks .vv.dx { color:var(--pin); }
-    </style>"""
-    merc = {1: "Kills por mapa (1, 2 ou 3)", 2: "Kills mapas 1-2", 3: "Kills mapas 1-3"}[n_mapas]
+    merc = MERC_TXT[n_mapas]
     cols = []
     for nome, cs in times_cart:
-        cards = []
-        for c in cs:
-            lados = []
-            for lado in ("Over", "Under"):
-                x = c["lados"][lado]
-                classe = "ks"
-                if lado == c["entra"]:
-                    classe += " entra" + (" forte" if x["justa"] and x["justa"] < DESTAQUE else "")
-                casa_txt = '<span class="cs">sem odd da casa</span>'
-                if x["casa"]:
-                    nome_c, pag, v = x["casa"]
-                    casa_txt = f'<span class="cs">{escape(nome_c)} <b>{pag:.2f}</b></span>'
-                    if lado == c["entra"] and v is not None and v >= 0.01:
-                        classe += " valor"
-                        dx = 100 * v > DESCONFIA
-                        casa_txt += f'<span class="vv{" dx" if dx else ""}">{"⚠ " if dx else ""}+{100 * v:.0f}%</span>'
-                elif c["so_linha"]:
-                    casa_txt = f'<span class="cs">{escape(", ".join(c["so_linha"]))} (sem odd)</span>'
-                justa = f'{x["justa"]:.2f}' if x["justa"] else "—"
-                lados.append(f'<div class="{classe}"><span class="lab">{lado} {c["linha"]:g}</span>'
-                             f'<span class="o">{justa}</span>{casa_txt}</div>')
-            ln = (f'linha <b>{c["linha"]:g}</b>' + ("" if c["da_casa"] else " · justa do modelo"))
-            ou = ("outras: " + ", ".join(c["outras"])) if c["outras"] else ("⚠ pouco dado" if c["pouco"] else merc)
-            cards.append(f'<div class="kc"><div class="kn"><b>{escape(c["jogador"])}</b><span class="ln">{ln}</span>'
-                         f'<span class="ou">{escape(ou)}</span></div>{"".join(lados)}</div>')
-        cols.append(f'<div class="kcol"><h3>{escape(nome)}</h3>{"".join(cards) or "<div class=nada>sem elenco</div>"}</div>')
+        cards = "".join(_html_cartao(c, merc) for c in cs)
+        cols.append(f'<div class="kcol"><h3>{escape(nome)}</h3>{cards or "<div class=nada>sem elenco</div>"}</div>')
     nota = ('<div class="nota">Odd grande = <b>justa do modelo</b>; a de borda azul (a menor) é o lado que entra '
-            '(★ abaixo de 1,72). Embaixo, a casa que paga mais nessa linha; <b style="color:var(--boa)">verde</b> = a '
-            'casa paga acima da justa. ⚠ = vantagem acima de 15%: confira escalação antes. Modelo ainda não '
-            'medido contra a linha da casa.</div>')
-    return tl.pagina(css + '<div class="kt">' + "".join(cols) + "</div>" + nota)
+            '(★ abaixo de 1,72). Embaixo, a odd da casa (borda dourada = linha da Stake que você digitou); '
+            '<b style="color:var(--boa)">verde</b> = a casa paga acima da justa. ⚠ = vantagem acima de 15%: confira '
+            'a escalação antes. Modelo ainda não medido contra a linha da casa.</div>')
+    return tl.pagina(CSS_K + '<div class="kt">' + "".join(cols) + "</div>" + nota)
+
+
+def html_duelo(na: str, nb: str, ga: float, em: float, gb: float) -> str:
+    """Duelo no mesmo visual: dois lados, a odd justa (sem o empate); a menor entra."""
+    from html import escape
+    import tela_cs as tl
+    sem = ga + gb
+    caixas = []
+    for nome, p in ((na, ga / sem), (nb, gb / sem)):
+        o = 1 / p if p > 0 else None
+        entra = p >= 0.5
+        caixas.append(f'<div class="ks{" entra" if entra else ""}{" forte" if entra and o and o < DESTAQUE else ""}">'
+                      f'<span class="lab">{escape(nome)} mata mais</span><span class="o">{o:.2f}</span>'
+                      f'<span class="cs">{100 * p:.0f}%</span></div>')
+    return tl.pagina(CSS_K + f'<div class="duelo">{"".join(caixas)}</div><div class="nota">Empate em kills '
+                     f'{100 * em:.1f}% (costuma devolver; as odds já tiram o empate). Os dois jogam os mesmos rounds.</div>')
+
+
+def _estilo(st) -> None:
+    """Os campos de digitar no visual dos cartoes (painel escuro, borda, topo dourado da Stake)."""
+    st.markdown("""<style>
+      div[class*="st-key-kstake_"], div[class*="st-key-kduelo_"] {
+        background:rgba(255,255,255,0.035); border:1px solid rgba(255,255,255,0.12); border-radius:12px;
+        padding:10px 12px 4px; }
+      div[class*="st-key-kstake_"] { border-top:3px solid #d9a441; }
+      div[class*="st-key-kduelo_"] { border-top:3px solid #2daac4; }
+      div[class*="st-key-kstake_"] label p, div[class*="st-key-kduelo_"] label p { font-size:11.5px; opacity:.8; }
+      .ktit { font-weight:800; letter-spacing:.07em; font-size:12px; text-transform:uppercase; margin:0 0 2px; }
+    </style>""", unsafe_allow_html=True)
 
 
 def render(st, casa: str | None = None, fora: str | None = None, chave: str = "k", inicio_utc=None,
            bo=None, nuvem: bool = False) -> None:
     """11/12/2026 (ele): "como se fosse uma casa mesmo" -- um cartao por jogador: nome, linha embaixo, Over e
-    Under do lado com a odd justa; a MENOR e a que entra; embaixo, a odd da casa que tiver a linha."""
+    Under do lado com a odd justa; a MENOR e a que entra; embaixo, a odd da casa. A linha da Stake e o duelo
+    ficam EM CIMA dos cartoes, no mesmo visual; a linha digitada vai para o cartao do jogador."""
+    import streamlit.components.v1 as components
+    aviso_nuvem = _preparar_nuvem(st) if nuvem else None
     df, m = _base_cache(st)
     if df is None:
         n = len(list(Path(cc.DETALHES).glob("*.jsonl"))) if Path(cc.DETALHES).is_dir() else 0
-        st.info(f"Não achei jogadores da Cito em `{cc.DETALHES}` ({n} arquivo(s)). Feche e abra o app pelo "
-                "ABRIR_GABINETE_CS.bat (ele puxa os dados).")
+        st.info(f"Não achei jogadores da Cito ({n} arquivo(s)). "
+                + (f"Na nuvem: {aviso_nuvem}." if nuvem else "Feche e abra o app pelo atalho Gabinete CS2."))
         return
     t = times(df)
     nomes = dict(zip(t["time_id"], t["time"]))
@@ -424,67 +545,53 @@ def render(st, casa: str | None = None, fora: str | None = None, chave: str = "k
     # O modelo nao distingue o mapa (a linha justa vale para qualquer um deles); as casas de pick'em que a
     # Cito traz so tem MAPAS 1-2 somados, entao so entram aqui se um dia derem a linha de um mapa.
     n_mapas = 1
+    _estilo(st)
+    ea, eb = elenco(df, ia), elenco(df, ib)
+    manual = st.session_state.setdefault(f"{chave}_manual", {})
+    c_st, c_du = st.columns([3, 2])
+    with c_st, st.container(key=f"kstake_{chave}"):
+        st.markdown('<div class="ktit" style="color:#d9a441">Linha da Stake</div>', unsafe_allow_html=True)
+        todos = pd.concat([ea, eb], ignore_index=True)
+        if not todos.empty:
+            rot = dict(zip(todos["player_id"], todos["jogador"] + " (" + todos["time"] + ")"))
+            c1, c2, c3, c4 = st.columns([2.2, 1, 1, 1])
+            with c1:
+                pid = st.selectbox("Jogador", list(rot), format_func=rot.get, key=f"{chave}_pid")
+            ant = manual.get(pid) or (linha_justa(m, pid, n_mapas), 0.0, 0.0)
+            with c2:
+                L = st.number_input("Linha (mapa)", min_value=0.5, max_value=79.5, step=1.0, value=float(ant[0]),
+                                    key=f"{chave}_L_{pid}")
+            with c3:
+                oo = st.number_input("Odd over", min_value=0.0, value=float(ant[1]), step=0.01, key=f"{chave}_oo_{pid}")
+            with c4:
+                ou = st.number_input("Odd under", min_value=0.0, value=float(ant[2]), step=0.01, key=f"{chave}_ou_{pid}")
+            if oo > 1 or ou > 1:
+                manual[pid] = (L, oo, ou)
+            else:
+                manual.pop(pid, None)
+            st.caption("Digite a odd e o cartão do jogador muda para a linha da Stake (borda dourada).")
+    with c_du, st.container(key=f"kduelo_{chave}"):
+        st.markdown('<div class="ktit" style="color:#2daac4">Duelo · quem mata mais</div>', unsafe_allow_html=True)
+        if not (ea.empty or eb.empty):
+            ra = dict(zip(ea["player_id"], ea["jogador"]))
+            rb = dict(zip(eb["player_id"], eb["jogador"]))
+            c1, c2 = st.columns(2)
+            with c1:
+                pa = st.selectbox(nomes[ia], list(ra), format_func=ra.get, key=f"{chave}_pa")
+            with c2:
+                pb = st.selectbox(nomes[ib], list(rb), format_func=rb.get, key=f"{chave}_pb")
+            ga, em, gb = kj.p_duelo(m, pa, pb, n_mapas)
+            components.html(html_duelo(ra[pa], rb[pb], ga, em, gb), height=122, scrolling=False)
+
     ps = props_do_jogo(info["props"], {ia, ib}, inicio_utc)
-    times_cart = [(nomes[tid], cartoes(m, df, tid, ps, n_mapas)) for tid in (ia, ib)]
-    import streamlit.components.v1 as components
+    times_cart = [(nomes[tid], cartoes(m, df, tid, ps, n_mapas, manual)) for tid in (ia, ib)]
     n_lin = max([len(c) for _, c in times_cart] or [1])
     components.html(html_cartoes(times_cart, n_mapas), height=70 + 104 * n_lin, scrolling=False)
     if info.get("erro"):
         st.caption(f"⚠ A Cito não deu as linhas das casas agora ({info['erro']}); o teste grátis ia até 13/12/2026.")
-    elif info.get("lido_em") and _ts(info["lido_em"]):
-        st.caption("A linha justa vale para o mapa 1, 2 ou 3 (o modelo não diferencia o mapa). A Stake não "
-                   "entra sozinha: digite a linha e a odd dela abaixo e eu digo se tem vantagem. As casas de "
-                   "pick'em (Underdog, Sleeper, PrizePicks) só têm mapas 1-2 somados, por isso não aparecem aqui.")
-
-    with st.expander("Linha da Stake (por mapa) e duelo", expanded=True):
-        _manual_e_duelo(st, m, df, ia, ib, nomes, n_mapas, chave)
-
-
-def _manual_e_duelo(st, m, df, ia, ib, nomes, n_mapas, chave) -> None:
-    st.markdown("**Linha da Stake (ou outra casa)**")
-    ea, eb = elenco(df, ia), elenco(df, ib)
-    todos = pd.concat([ea, eb], ignore_index=True)
-    if todos.empty:
-        return
-    rot = dict(zip(todos["player_id"], todos["jogador"] + " (" + todos["time"] + ")"))
-    c1, c2, c3, c4 = st.columns([3, 1, 1, 1])
-    with c1:
-        pid = st.selectbox("Jogador", list(rot), format_func=rot.get, key=f"{chave}_pid")
-    with c2:
-        L = st.number_input("Linha (mapa)", min_value=0.5, max_value=159.5, step=1.0,
-                            value=float(linha_justa(m, pid, n_mapas)), key=f"{chave}_L_{pid}_{n_mapas}")
-    with c3:
-        o_over = st.number_input("Odd over", min_value=0.0, value=0.0, step=0.01, key=f"{chave}_oo_{pid}")
-    with c4:
-        o_under = st.number_input("Odd under", min_value=0.0, value=0.0, step=0.01, key=f"{chave}_ou_{pid}")
-    po, pdv, pu = p_lados(m, pid, L, n_mapas)
-    txt = f"Over {L:g}: **{po:.1%}** → justa **{odd(po / (1 - pdv))}** · Under {L:g}: **{pu:.1%}** → justa " \
-          f"**{odd(pu / (1 - pdv))}**"
-    if pdv:
-        txt += f" · empate (devolve) {pdv:.1%}"
-    st.write(txt)
-    for nome, pg_, o in (("Over", po, o_over), ("Under", pu, o_under)):
-        if o > 1:
-            v = vantagem(pg_, pdv, o)
-            (st.success if v > 0 else st.write)(f"{nome} {L:g} a {o:.2f}: vantagem **{v:+.1%}**"
-                                                 + (" ✅" if v > 0 else " (sem vantagem)"))
-
-    st.markdown("**Duelo (quem mata mais)**")
-    if ea.empty or eb.empty:
-        return
-    ra = dict(zip(ea["player_id"], ea["jogador"]))
-    rb = dict(zip(eb["player_id"], eb["jogador"]))
-    c1, c2 = st.columns(2)
-    with c1:
-        pa = st.selectbox(nomes[ia], list(ra), format_func=ra.get, key=f"{chave}_pa")
-    with c2:
-        pb = st.selectbox(nomes[ib], list(rb), format_func=rb.get, key=f"{chave}_pb")
-    ga, em, gb = kj.p_duelo(m, pa, pb, n_mapas)
-    sem = ga + gb
-    st.write(f"**{ra[pa]}** mata mais: {ga / sem:.1%} → justa **{odd(ga / sem)}** · "
-             f"**{rb[pb]}** mata mais: {gb / sem:.1%} → justa **{odd(gb / sem)}**")
-    st.caption(f"Empate em kills: {em:.1%} (normalmente devolve a aposta; as odds acima já tiram o empate). "
-               "Os dois jogam os MESMOS rounds no mapa — o modelo leva isso em conta.")
+    else:
+        st.caption("A linha justa vale para o mapa 1, 2 ou 3 (o modelo não diferencia o mapa). As casas de pick'em "
+                   "(Underdog, Sleeper, PrizePicks) só têm mapas 1-2 somados, por isso não aparecem aqui.")
 
 
 @__import__("functools").lru_cache(maxsize=1)

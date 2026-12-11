@@ -120,6 +120,17 @@ class TestLinhasDasCasas(unittest.TestCase):
         html = tk.html_cartoes([("T1", tk.cartoes(m, df, "T1", ps, 2))], 2)
         self.assertIn("Sleeper", html)
 
+    def test_cartao_com_linha_da_stake_digitada(self):
+        df = _base().assign(time_id="T1", time="T1", jogador=lambda d: d["player_id"])
+        m = kj.ajustar(df, **tk.PARAMS)
+        ps = [_prop("sleeper", "forte", "T1", 20.5, mercado="kills_map_1", over={"multiplier": 1.8})]
+        c = next(x for x in tk.cartoes(m, df, "T1", ps, 1, {"forte": (14.5, 1.85, 0.0)}) if x["jogador"] == "forte")
+        self.assertEqual((c["linha"], c["origem"]), (14.5, "Stake"))
+        self.assertEqual(c["lados"]["Over"]["casa"][:2], ("Stake", 1.85))
+        self.assertIsNone(c["lados"]["Under"]["casa"])
+        self.assertIn("Stake", tk.html_cartoes([("T1", [c])], 1))
+        self.assertIn("mata mais", tk.html_duelo("a", "b", 0.4, 0.1, 0.5))
+
     def test_outro_time_pelas_linhas(self):
         ps = [_prop("sleeper", "a", "T1", 20.5), _prop("sleeper", "b", "T2", 20.5),
               _prop("sleeper", "c", "T3", 20.5, match="mB")]
@@ -149,6 +160,25 @@ class TestLinhasDasCasas(unittest.TestCase):
             self.assertEqual(ok["fonte"], "lida agora")
             self.assertEqual(len(ok["props"]), 1)
             self.assertEqual(tk.ler_props(agora, pode_buscar=False)["props"][0]["line"], 30.5)
+
+
+class TestNuvem(unittest.TestCase):
+    def test_baixa_detalhes_e_so_o_ultimo_props_uma_vez_por_hora(self):
+        import tempfile
+        from pathlib import Path
+        d = Path(tempfile.mkdtemp())
+        pedidos = []
+
+        def get(caminho, raw=False):
+            pedidos.append(caminho)
+            if not raw:
+                return [{"name": "2026-11.jsonl"}, {"name": "2026-12.jsonl"}, {"name": "LEIA.md"}]
+            return b'{"id": "x"}\n'
+        self.assertEqual(tk.baixar_dados_nuvem("t", d, agora=1000.0, get=get), 3)   # 2 detalhes + 1 props
+        self.assertTrue((d / "detalhes" / "2026-11.jsonl").exists())
+        self.assertEqual(sorted(p.name for p in (d / "props").iterdir()), ["2026-12.jsonl"])
+        self.assertEqual(tk.baixar_dados_nuvem("t", d, agora=1000.0 + 600, get=get), 0)   # fresco: nada
+        self.assertEqual(tk.baixar_dados_nuvem("t", d, agora=1000.0 + 4000, get=get), 3)
 
 
 class TestTierPorLiga(unittest.TestCase):

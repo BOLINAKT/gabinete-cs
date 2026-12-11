@@ -288,3 +288,85 @@ def serie_com_mapas(est, jogo: dict, mapas: list, bo: int) -> float:
     ps = [p_com_mapa(est, ta, tb, m, base) for m in mapas] or [base]
     return p_serie(ps, bo)
 
+
+# ----------------------------------------------------------------- veto pela Cito (11/12/2026)
+# Ele: "nao estou conseguindo pegar os vetos do mapa da FURIA que ja esta acontecendo" -- o jogo era quartas do
+# PGL Major e a Liquipedia guarda os jogos dos playoffs/Swiss em pagina que a busca nao le. A Cito traz o veto
+# completo ao vivo (quem baniu, quem pickou, decisivo e placar de cada mapa). Custa 2-3 chamadas (cota 500/mes):
+# so entra quando a Liquipedia nao tem, e no maximo 1 vez a cada 10 min por jogo (o botao forca).
+CITO_MAPAS = {"dust2": "Dust II", "dust": "Dust II"}
+_IDS_CITO: dict = {}
+
+
+def nome_mapa_cito(nome) -> str:
+    k = str(nome or "").strip().lower().replace("de_", "")
+    return CITO_MAPAS.get(re.sub(r"[^a-z0-9]", "", k), k[:1].upper() + k[1:])
+
+
+def _n(s) -> str:
+    s = re.sub(r"[^a-z0-9]", "", str(s).casefold())
+    for pre in ("team",):
+        if s.startswith(pre) and len(s) > len(pre) + 2:
+            s = s[len(pre):]
+    for suf in ("esports", "esport", "gaming", "team"):
+        if s.endswith(suf) and len(s) >= len(suf) + 2:
+            s = s[:-len(suf)]
+    return s
+
+
+def _mesmo(a, b) -> bool:
+    x, y = _n(a), _n(b)
+    return bool(x and y) and (x == y or (min(len(x), len(y)) >= 3 and (x in y or y in x)))
+
+
+def achar_partida_cito(lista: list, casa: str, fora: str, inicio_utc=None):
+    """(id, casa_e_time1) da partida da Cito com os dois times (qualquer ordem), perto do horario. Pura."""
+    def _utc(v):
+        t = pd.Timestamp(v)
+        return t.tz_localize(None) if t.tzinfo is None else t.tz_convert(None)
+    ini = _utc(inicio_utc) if inicio_utc else None
+    for x in lista:
+        t1, t2 = x.get("team1Name"), x.get("team2Name")
+        if ini is not None and x.get("startsAt"):
+            if abs(_utc(x["startsAt"]) - ini) > pd.Timedelta(hours=6):
+                continue
+        if _mesmo(casa, t1) and _mesmo(fora, t2):
+            return x["id"], True
+        if _mesmo(casa, t2) and _mesmo(fora, t1):
+            return x["id"], False
+    return None, None
+
+
+def mapas_da_cito(x: dict, casa_e_time1: bool) -> list:
+    """Os mapas com nome da partida da Cito, no formato de mapas_na_pagina. Pura."""
+    fora = []
+    for m in sorted(x.get("maps") or [], key=lambda m: m.get("mapNumber") or 0):
+        nome = m.get("mapNameCanonical") or m.get("mapName")
+        if not nome or str(nome).lower() in _SEM_MAPA or m.get("resultType") == "forfeit":
+            continue
+        terminado = m.get("status") == "completed"
+        venc = None
+        if terminado and m.get("winnerTeamId"):
+            venc = int((m["winnerTeamId"] == x.get("team1Id")) == casa_e_time1)
+        fora.append({"n": int(m.get("mapNumber") or len(fora) + 1), "mapa": nome_mapa_cito(nome),
+                     "terminado": terminado, "vencedor_a": venc})
+    return fora
+
+
+def veto_cito(casa: str, fora: str, inicio_utc=None, api=None) -> dict:
+    """Como buscar_veto, mas pela Cito. Levanta RuntimeError/SystemExit se a Cito nao responde."""
+    import coletor_cito as cc
+    api = api or cc.Cito(cc._chave())
+    ch = (casa, fora, str(inicio_utc))
+    if ch not in _IDS_CITO:
+        for caminho in ("/cs2/matches/live", "/cs2/matches/upcoming?limit=100"):
+            mid, ordem = achar_partida_cito((api.get(caminho).get("data") or []), casa, fora, inicio_utc)
+            if mid:
+                _IDS_CITO[ch] = (mid, ordem)
+                break
+    if ch not in _IDS_CITO:
+        return {"pagina": None, "mapas": [], "lidas": ["Cito (ao vivo e próximos)"]}
+    mid, ordem = _IDS_CITO[ch]
+    x = (api.get(f"/cs2/matches?ids={mid}&expand=full").get("data") or [{}])[0]
+    return {"pagina": "Cito (ao vivo)", "mapas": mapas_da_cito(x, ordem), "lidas": ["Cito"],
+            "veto_status": x.get("vetoStatus")}

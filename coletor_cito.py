@@ -237,7 +237,15 @@ def _chave() -> str:
     try:
         return tomllib.loads(arq.read_text(encoding="utf-8"))["CITO_API_KEY"]
     except (OSError, KeyError, ValueError):
-        sys.exit("[cito] sem CITO_API_KEY no .streamlit/secrets.toml")
+        pass
+    try:   # app na nuvem (Streamlit Cloud): a chave fica nos Secrets do app
+        import streamlit as st
+        k = st.secrets.get("CITO_API_KEY")
+        if k:
+            return str(k)
+    except Exception:  # noqa: BLE001 -- sem streamlit (robo) ou sem secrets
+        pass
+    sys.exit("[cito] sem CITO_API_KEY no .streamlit/secrets.toml")
 
 
 class Cito:
