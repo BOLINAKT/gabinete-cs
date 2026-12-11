@@ -306,7 +306,7 @@ def _bloco_veto(est, j) -> None:
                 except SystemExit:
                     motivos.append("sem a chave da Cito (CITO_API_KEY)")
                 except Exception as e:  # noqa: BLE001
-                    motivos.append(f"a Cito não respondeu ({str(e)[:60] or type(e).__name__})")
+                    motivos.append(f"a Cito não respondeu ({str(e)[:180] or type(e).__name__})")
             else:
                 motivos.append("a Cito foi lida há menos de 10 min (o botão força)")
         if motivos:

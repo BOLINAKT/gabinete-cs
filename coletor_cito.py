@@ -269,7 +269,14 @@ class Cito:
                 return json.load(r)
         except urllib.error.HTTPError as e:
             self._ultima = time.monotonic()
-            raise RuntimeError(f"HTTP {e.code} em {caminho.split('?')[0]}") from None
+            try:   # a explicacao da Cito (sem a chave; corta curto)
+                corpo = json.loads(e.read().decode("utf-8", "replace") or "{}")
+                er = corpo.get("error") or corpo
+                er = er if isinstance(er, dict) else {"message": er}
+                expl = " ".join(str(er.get(k) or "") for k in ("code", "message")).strip()[:120]
+            except Exception:  # noqa: BLE001
+                expl = ""
+            raise RuntimeError(f"HTTP {e.code} em {caminho.split('?')[0]}" + (f": {expl}" if expl else "")) from None
 
 
 def main() -> int:
