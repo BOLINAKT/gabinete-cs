@@ -280,32 +280,52 @@ def _bloco_veto(est, j) -> None:
             st.caption("Perto do jogo (1 h antes até 4 h depois) a busca é sozinha, a cada 5 min; o botão força agora.")
     if clicou or auto:
         st.session_state[f"t_{chave}"] = _t.time()
+        v, motivos = {"pagina": None, "mapas": [], "lidas": []}, []
         try:
             with st.spinner("Lendo a Liquipedia..."):
                 v = vc.buscar_veto(est, j["casou"][0][0], j["casou"][1][0])
-            # 11/12/2026: a Liquipedia nao tem (ex.: playoffs do Major) -> a Cito, que traz o veto ao vivo.
-            # No maximo 1 vez a cada 10 min por jogo (cota 500/mes); o botao forca.
-            if not v["mapas"] and (clicou or _t.time() - st.session_state.get(f"tc_{chave}", 0.0) > 600):
+            if not v["mapas"]:
+                motivos.append("a Liquipedia ainda não tem os mapas deste jogo")
+        except lq.Pausado as e:
+            motivos.append(str(e))
+        except Exception as e:  # noqa: BLE001 -- rede: aviso, nunca derruba a tela
+            motivos.append(f"a Liquipedia não respondeu ({type(e).__name__})")
+        # 11/12/2026: a Liquipedia nao tem (ex.: playoffs do Major) ou falhou -> a Cito, que traz o veto ao vivo.
+        # Separado da Liquipedia: antes, a Liquipedia falhando pulava a Cito. No maximo 1 vez a cada 10 min por
+        # jogo (cota 500/mes); o botao forca.
+        if not v["mapas"]:
+            if clicou or _t.time() - st.session_state.get(f"tc_{chave}", 0.0) > 600:
                 st.session_state[f"tc_{chave}"] = _t.time()
                 try:
                     with st.spinner("Lendo o veto na Cito..."):
                         vci = vc.veto_cito(j["casa"], j["fora"], j.get("inicio_utc"))
                     if vci["mapas"]:
-                        v = vci
-                except (RuntimeError, OSError, ValueError, SystemExit):
-                    pass
-            linhas = vc.linhas_do_veto(est, j, v)
-            novos = vc.registrar(j, linhas, v["pagina"]) if linhas else 0
-            vc.registrar_resultados(j, linhas)
+                        v, motivos = vci, []
+                    else:
+                        motivos.append("a Cito não achou este jogo (ou o veto ainda não saiu)")
+                except SystemExit:
+                    motivos.append("sem a chave da Cito (CITO_API_KEY)")
+                except Exception as e:  # noqa: BLE001
+                    motivos.append(f"a Cito não respondeu ({str(e)[:60] or type(e).__name__})")
+            else:
+                motivos.append("a Cito foi lida há menos de 10 min (o botão força)")
+        if motivos:
+            st.session_state[f"m_{chave}"] = " · ".join(motivos)
+        else:
+            st.session_state.pop(f"m_{chave}", None)
+        if v["mapas"]:
+            try:
+                linhas = vc.linhas_do_veto(est, j, v)
+                novos = vc.registrar(j, linhas, v["pagina"]) if linhas else 0
+                vc.registrar_resultados(j, linhas)
+                if novos:
+                    st.toast(f"{novos} previsão(ões) de mapa gravada(s) para o placar")
+            except Exception:  # noqa: BLE001 -- gravar o placar nunca derruba a tela (ex.: disco da nuvem)
+                pass
             # 26/11/2026: guarda o VETO (quais mapas), nao a tabela pronta -- a tabela se refaz com o modelo atual
-            # (antes, mudar o modelo deixava a tabela velha na sessao)
             st.session_state[chave] = (v, v["pagina"])
-            if novos:
-                st.toast(f"{novos} previsão(ões) de mapa gravada(s) para o placar")
-        except lq.Pausado as e:
-            st.warning(str(e))
-        except Exception as e:  # rede: aviso, nunca derruba a tela
-            st.warning(f"Não consegui ler a Liquipedia agora ({type(e).__name__}).")
+    if st.session_state.get(f"m_{chave}") and chave not in st.session_state:
+        st.caption("Veto ainda não encontrado: " + st.session_state[f"m_{chave}"] + ". Dá para marcar os mapas abaixo.")
     if j["precificado"]:
         _clicar_mapas(est, j, chave)
     if chave in st.session_state:
