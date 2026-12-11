@@ -4268,13 +4268,13 @@
 "BLAST/Bounty/2025/Season 1/Qualifier": {
 "fim": "2025-01-19",
 "inicio": "2025-01-14",
-"pendente": true,
+"pendente": false,
 "tier": "A"
 },
 "BLAST/Bounty/2025/Season 2/Qualifier": {
 "fim": "2025-08-10",
 "inicio": "2025-08-05",
-"pendente": true,
+"pendente": false,
 "tier": "A"
 },
 "BLAST/Bounty/2025/Spring": {
@@ -4290,25 +4290,25 @@
 "BLAST/Bounty/2026/Season 1": {
 "fim": "2026-01-25",
 "inicio": "2026-01-22",
-"pendente": true,
+"pendente": false,
 "tier": "S"
 },
 "BLAST/Bounty/2026/Season 1/Qualifier": {
 "fim": "2026-01-18",
 "inicio": "2026-01-13",
-"pendente": true,
+"pendente": false,
 "tier": "A"
 },
 "BLAST/Bounty/2026/Season 2": {
 "fim": "2026-08-02",
 "inicio": "2026-07-30",
-"pendente": true,
+"pendente": false,
 "tier": "S"
 },
 "BLAST/Bounty/2026/Season 2/Qualifier": {
 "fim": "2026-07-26",
 "inicio": "2026-07-21",
-"pendente": true,
+"pendente": false,
 "tier": "A"
 },
 "BLAST/Bounty/2026/Summer": {
@@ -4474,7 +4474,7 @@
 "BLAST/Open/2025/London/Qualifier": {
 "fim": "2025-09-01",
 "inicio": "2025-08-27",
-"pendente": true,
+"pendente": false,
 "tier": "S"
 },
 "BLAST/Open/2025/Spring": {
@@ -4507,7 +4507,7 @@
 "BLAST/Open/2026/Rotterdam": {
 "fim": "2026-03-29",
 "inicio": "2026-03-18",
-"pendente": true,
+"pendente": false,
 "tier": "S"
 },
 "BLAST/Open/2026/Spring": {
@@ -4898,7 +4898,7 @@
 "BLAST/Rivals/2026/Fort Worth": {
 "fim": "2026-05-03",
 "inicio": "2026-04-29",
-"pendente": true,
+"pendente": false,
 "tier": "S"
 },
 "BLAST/Rivals/2026/Spring": {
