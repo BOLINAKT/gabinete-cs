@@ -354,7 +354,7 @@ def html_cartoes(times_cart: list, n_mapas: int) -> str:
       .ks .vv { font-size:10.5px; font-weight:800; color:var(--boa); }
       .ks .vv.dx { color:var(--pin); }
     </style>"""
-    merc = {1: "Kills no mapa 1", 2: "Kills mapas 1-2", 3: "Kills mapas 1-3"}[n_mapas]
+    merc = {1: "Kills por mapa (1, 2 ou 3)", 2: "Kills mapas 1-2", 3: "Kills mapas 1-3"}[n_mapas]
     cols = []
     for nome, cs in times_cart:
         cards = []
@@ -420,7 +420,10 @@ def render(st, casa: str | None = None, fora: str | None = None, chave: str = "k
         with c2:
             ib = st.selectbox("Time B", ids, index=ids.index(ib) if ib in ids else min(1, len(ids) - 1),
                               format_func=nomes.get, key=f"{chave}_tb")
-    n_mapas = 1 if bo == 1 else 2
+    # 11/12/2026 (ele): "as kills sao por mapa ... linha de 16.5, 17.5" -- a Stake da kills do mapa 1, 2 e 3.
+    # O modelo nao distingue o mapa (a linha justa vale para qualquer um deles); as casas de pick'em que a
+    # Cito traz so tem MAPAS 1-2 somados, entao so entram aqui se um dia derem a linha de um mapa.
+    n_mapas = 1
     ps = props_do_jogo(info["props"], {ia, ib}, inicio_utc)
     times_cart = [(nomes[tid], cartoes(m, df, tid, ps, n_mapas)) for tid in (ia, ib)]
     import streamlit.components.v1 as components
@@ -429,11 +432,11 @@ def render(st, casa: str | None = None, fora: str | None = None, chave: str = "k
     if info.get("erro"):
         st.caption(f"⚠ A Cito não deu as linhas das casas agora ({info['erro']}); o teste grátis ia até 13/12/2026.")
     elif info.get("lido_em") and _ts(info["lido_em"]):
-        st.caption(f"Linhas das casas (Underdog, Sleeper, PrizePicks) lidas "
-                   f"{_ts(info['lido_em']).astimezone(timezone(timedelta(hours=-3))):%d/%m %H:%M}. "
-                   "A Stake não entra sozinha: use a linha da Stake abaixo.")
+        st.caption("A linha justa vale para o mapa 1, 2 ou 3 (o modelo não diferencia o mapa). A Stake não "
+                   "entra sozinha: digite a linha e a odd dela abaixo e eu digo se tem vantagem. As casas de "
+                   "pick'em (Underdog, Sleeper, PrizePicks) só têm mapas 1-2 somados, por isso não aparecem aqui.")
 
-    with st.expander("Linha da Stake e duelo"):
+    with st.expander("Linha da Stake (por mapa) e duelo", expanded=True):
         _manual_e_duelo(st, m, df, ia, ib, nomes, n_mapas, chave)
 
 
@@ -448,7 +451,7 @@ def _manual_e_duelo(st, m, df, ia, ib, nomes, n_mapas, chave) -> None:
     with c1:
         pid = st.selectbox("Jogador", list(rot), format_func=rot.get, key=f"{chave}_pid")
     with c2:
-        L = st.number_input("Linha", min_value=0.5, max_value=159.5, step=1.0,
+        L = st.number_input("Linha (mapa)", min_value=0.5, max_value=159.5, step=1.0,
                             value=float(linha_justa(m, pid, n_mapas)), key=f"{chave}_L_{pid}_{n_mapas}")
     with c3:
         o_over = st.number_input("Odd over", min_value=0.0, value=0.0, step=0.01, key=f"{chave}_oo_{pid}")
