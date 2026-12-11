@@ -333,7 +333,9 @@ def render(st, casa: str | None = None, fora: str | None = None, chave: str = "k
            bo=None, nuvem: bool = False) -> None:
     df, m = _base_cache(st)
     if df is None:
-        st.info("Ainda não há dados de jogadores (dados_cito/). Rode `git pull` na pasta dados_cito.")
+        n = len(list(Path(cc.DETALHES).glob("*.jsonl"))) if Path(cc.DETALHES).is_dir() else 0
+        st.info(f"Não achei jogadores da Cito em `{cc.DETALHES}` ({n} arquivo(s)). Feche e abra o app pelo "
+                "ABRIR_GABINETE_CS.bat (ele puxa os dados).")
         return
     t = times(df)
     nomes = dict(zip(t["time_id"], t["time"]))
@@ -413,8 +415,16 @@ def render(st, casa: str | None = None, fora: str | None = None, chave: str = "k
                "Os dois jogam os MESMOS rounds no mapa — o modelo leva isso em conta.")
 
 
+@__import__("functools").lru_cache(maxsize=1)
+def _base_memo(v):
+    return base(v)
+
+
 def _base_cache(st):
-    @st.cache_resource(show_spinner="Lendo os jogadores da Cito...")
-    def _f(v):
-        return base(v)
-    return _f(_versao())
+    """Base guardada por versao dos arquivos. Leitura VAZIA nao fica guardada (11/12/2026: o app leu a pasta
+    no meio de um git pull e ficou mostrando 'ainda nao ha dados' com os dados la)."""
+    v = _versao()
+    r = _base_memo(v)
+    if r[0] is None:
+        _base_memo.cache_clear()
+    return r
