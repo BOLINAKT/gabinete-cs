@@ -105,6 +105,21 @@ class TestLinhasDasCasas(unittest.TestCase):
         self.assertGreater(t.iloc[0]["Vantagem"], 0)
         self.assertEqual(t.iloc[1]["Melhor lado"], "jogador fora da base")
 
+    def test_cartao_linha_da_casa_com_odd_e_lado_que_entra(self):
+        df = _base().assign(time_id="T1", time="T1", jogador=lambda d: d["player_id"])
+        m = kj.ajustar(df, **tk.PARAMS)
+        L = tk.linha_justa(m, "forte", 2)
+        ps = [_prop("prizepicks", "forte", "T1", L + 1),                                  # so linha, sem odd
+              _prop("sleeper", "forte", "T1", L - 4, over={"multiplier": 1.5}, under={"multiplier": 2.4})]
+        c = next(x for x in tk.cartoes(m, df, "T1", ps, 2) if x["jogador"] == "forte")
+        self.assertEqual(c["linha"], L - 4)                  # a linha que tem odd ganha da que so tem linha
+        self.assertEqual(c["entra"], "Over")                 # linha baixa: over e o lado mais provavel
+        self.assertEqual(c["lados"]["Over"]["casa"][:2], ("Sleeper", 1.5))
+        self.assertLess(c["lados"]["Over"]["justa"], c["lados"]["Under"]["justa"])
+        self.assertIn("PrizePicks", " ".join(c["outras"]))
+        html = tk.html_cartoes([("T1", tk.cartoes(m, df, "T1", ps, 2))], 2)
+        self.assertIn("Sleeper", html)
+
     def test_outro_time_pelas_linhas(self):
         ps = [_prop("sleeper", "a", "T1", 20.5), _prop("sleeper", "b", "T2", 20.5),
               _prop("sleeper", "c", "T3", 20.5, match="mB")]

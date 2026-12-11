@@ -610,19 +610,18 @@ def main() -> None:
                     pass
                 _bloco_polymarket(j)
                 _bloco_outras_casas(est, j)
-                # 11/12/2026: KILLS dentro do confronto, logo abaixo das odds (ele: "fazer nessa parte mais
-                # acima") -- linhas das casas x modelo, onde ha vantagem
-                st.markdown("### Kills de jogadores")
-                import tela_kills as tk
-                tk.render(st, casa=j["casa"], fora=j["fora"], chave=f"kills_{j['id']}",
-                          inicio_utc=j.get("inicio_utc"), bo=j.get("bo"), nuvem=nuvem)
-                st.divider()
                 _bloco_veto(est, j)
                 st.markdown("##### Mapas")
                 components.html(tl.pagina(tl.html_mapas(j)), height=tl.altura_mapas(j), scrolling=False)
                 n_j = max([len(f["jogadores"]) for f in j["fichas"] if f] or [1])
                 n_r = max([len(f.get("recentes") or []) for f in j["fichas"] if f] or [1])
                 components.html(tl.pagina(tl.html_fichas(j)), height=140 + 34 * n_j + 29 * n_r, scrolling=False)
+                # 11/12/2026 (ele): KILLS no fim, junto da analise dos jogadores, no visual de casa de aposta --
+                # um cartao por jogador, Over/Under com a odd justa (a menor entra) e a odd da casa embaixo
+                st.markdown("##### Kills de jogadores")
+                import tela_kills as tk
+                tk.render(st, casa=j["casa"], fora=j["fora"], chave=f"kills_{j['id']}",
+                          inicio_utc=j.get("inicio_utc"), bo=j.get("bo"), nuvem=nuvem)
                 with st.expander("Como o time foi achado nos dados"):
                     for (t, como), nome in zip(j["casou"], (j["casa"], j["fora"])):
                         st.write(f"**{nome}** → {t or 'nada'} ({como})")
