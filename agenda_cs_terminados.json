@@ -1,21 +1,7 @@
 {
- "atualizado_em": "2026-12-10T14:53:07+00:00",
+ "atualizado_em": "2026-12-11T07:51:04+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "Luminosity Gaming",
-   "time_b": "Sangal Esports",
-   "inicio_utc": "2026-11-19T17:45:00+00:00",
-   "placar": "0-2",
-   "torneio": "Stake Ranked Episode 6"
-  },
-  {
-   "time_a": "GamerLegion",
-   "time_b": "BIG",
-   "inicio_utc": "2026-11-19T19:55:00+00:00",
-   "placar": "1-2",
-   "torneio": "Stake Ranked Episode 6"
-  },
   {
    "time_a": "EYEBALLERS",
    "time_b": "WOPA Esport",
@@ -1276,6 +1262,30 @@
    "inicio_utc": "2026-12-09T22:00:00+00:00",
    "placar": "1-2",
    "torneio": "ECL Season 52: SA Cup #4",
+   "leitor": 2
+  },
+  {
+   "time_a": "G2 Esports",
+   "time_b": "Ninjas in Pyjamas",
+   "inicio_utc": "2026-12-10T09:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Natus Vincere",
+   "time_b": "FUT Esports",
+   "inicio_utc": "2026-12-10T12:25:00+00:00",
+   "placar": "2-0",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "TYLOO",
+   "time_b": "Avengers (Chinese team)",
+   "inicio_utc": "2026-12-10T14:00:00+00:00",
+   "placar": "0-2",
+   "torneio": "ECL Season 52: AS Cup #4",
    "leitor": 2
   }
  ]

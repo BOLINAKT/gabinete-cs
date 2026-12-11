@@ -1,78 +1,6 @@
 {
- "lido_em": "2026-12-10T14:53:05Z",
+ "lido_em": "2026-12-11T07:51:03Z",
  "jogos": [
-  {
-   "pagina": "ESL/Challenger League/Season 52/Asia/Cup 4",
-   "tier": "C",
-   "inicio_utc": "2026-12-10T14:00:00Z",
-   "time1": "tyloo",
-   "time2": "avengers (chinese team)",
-   "bo": 3,
-   "mapas_jogados": 1
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 16",
-   "tier": "B",
-   "inicio_utc": "2026-12-10T15:00:00Z",
-   "time1": "envy",
-   "time2": "johnny speeds",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 16",
-   "tier": "B",
-   "inicio_utc": "2026-12-10T18:00:00Z",
-   "time1": "apogee",
-   "time2": "ex-astral",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Gamers Club/Liga Série A/2026/December",
-   "tier": "C",
-   "inicio_utc": "2026-12-10T19:00:00Z",
-   "time1": "meia noite",
-   "time2": "alka gaming",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Gamers Club/Liga Série A/2026/December",
-   "tier": "C",
-   "inicio_utc": "2026-12-10T21:30:00Z",
-   "time1": "ulotota",
-   "time2": "rush gaming",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/South America/Cup 4",
-   "tier": "B",
-   "inicio_utc": "2026-12-10T22:00:00Z",
-   "time1": "shinden",
-   "time2": "dendele",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CROSSFIRE/Season 7",
-   "tier": "C",
-   "inicio_utc": "2026-12-10T23:00:00Z",
-   "time1": "marsborne",
-   "time2": "detonate",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/North America/Cup 4",
-   "tier": "B",
-   "inicio_utc": "2026-12-11T02:00:00Z",
-   "time1": "lag",
-   "time2": "voca",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
   {
    "pagina": "CCT/2026/Europe/Series 16",
    "tier": "B",
@@ -178,6 +106,15 @@
    "inicio_utc": "2026-12-11T18:30:00Z",
    "time1": "dh premium",
    "time2": "young sharks",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Gamers Club/Liga Série A/2026/December",
+   "tier": "C",
+   "inicio_utc": "2026-12-11T19:00:00Z",
+   "time1": "alka gaming",
+   "time2": "rush gaming",
    "bo": 3,
    "mapas_jogados": 0
   },

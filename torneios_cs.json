@@ -695,6 +695,12 @@
 "inicio": "2026-10-31",
 "tier": "C"
 },
+"5EPLAY/Pro League/2026/Season 5/November": {
+"fim": "2026-11-12",
+"inicio": "2026-10-31",
+"pendente": true,
+"tier": "C"
+},
 "5EPLAY/Professional Challenge/Season 1": {
 "fim": "2026-09-27",
 "inicio": "2026-09-19",
