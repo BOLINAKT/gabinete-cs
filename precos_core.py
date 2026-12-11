@@ -349,6 +349,32 @@ def casar_estrito(est: Estado, nome: str, mapa: dict = None):
     return None
 
 
+_TORNEIOS = None
+
+
+def tier_por_liga(liga: str, hoje=None):
+    """Tier (S/A/B/C) do torneio pelo NOME, para jogo que nao veio da agenda (so Pinnacle/Polymarket).
+    So nome igual (sem caixa/pontuacao) a um torneio da Liquipedia ativo nos ultimos 60 dias; senao None."""
+    global _TORNEIOS
+    if _TORNEIOS is None:
+        try:
+            _TORNEIOS = json.loads((RAIZ / "torneios_cs.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            _TORNEIOS = {}
+    import re as _re
+
+    def n(s):
+        return _re.sub(r"[^a-z0-9]", "", str(s).casefold().replace("cs2 - ", ""))
+    alvo = n(liga)
+    if not alvo:
+        return None
+    hoje = pd.Timestamp(hoje) if hoje is not None else pd.Timestamp.now()
+    cands = [(v.get("inicio") or "", v.get("tier")) for k, v in _TORNEIOS.items()
+             if n(k) == alvo and v.get("tier") in ("S", "A", "B", "C")
+             and (v.get("fim") or v.get("inicio") or "") >= (hoje - pd.Timedelta(days=60)).strftime("%Y-%m-%d")]
+    return max(cands)[1] if cands else None
+
+
 def montar_jogos(est: Estado, agenda: dict, odds: dict, agora=None, dias: int = 3, poly: dict = None) -> dict:
     """Os jogos VEM DA LIQUIPEDIA e as odds da Pinnacle entram quando ela abrir o
     mercado (27/10/2026, pedido dele). Devolve no formato das odds ({lido_em, jogos,
@@ -376,11 +402,11 @@ def montar_jogos(est: Estado, agenda: dict, odds: dict, agora=None, dias: int = 
                  None)
         if g:
             usados.add(g["id"])
-            fora.append({**g, "fonte": "liquipedia+pinnacle"})
+            fora.append({**g, "fonte": "liquipedia+pinnacle", "tier": a.get("tier")})
         else:
             fora.append({"id": f"lp-{a['pagina']}-{a['time1']}-{a['time2']}-{a['inicio_utc']}",
                          "liga": _nome_torneio(a["pagina"]), "casa": ta, "fora": tb, "bo": a.get("bo") or 3,
-                         "inicio_utc": a["inicio_utc"], "fonte": "liquipedia"})
+                         "inicio_utc": a["inicio_utc"], "fonte": "liquipedia", "tier": a.get("tier")})
     fora += [{**pg, "fonte": "pinnacle"} for pg in pin if pg["id"] not in usados]
 
     _memo_chave = {}
@@ -475,7 +501,7 @@ def calcular(est: Estado, odds: dict, hoje=None, agora=None) -> list:
                 "situacao": ("encerrado" if situacao(j.get("inicio_utc"), agora, j.get("bo") or 3) == "ao vivo"
                              and terminou(est, tc, tf, j.get("inicio_utc"), _terminados, j.get("bo") or 3) else
                              situacao(j.get("inicio_utc"), agora, j.get("bo") or 3)),
-                "fonte": j.get("fonte", "pinnacle"), "poly": j.get("poly"),
+                "fonte": j.get("fonte", "pinnacle"), "poly": j.get("poly"), "tier": j.get("tier"),
                 "fichas": [fc, ff], "precificado": not avisos, "avisos": avisos, "pouco_dado": pouco,
                 "mercados": [],
                 "mapas": [mapas_do_time(est, tc, hoje), mapas_do_time(est, tf, hoje)],

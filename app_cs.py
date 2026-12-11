@@ -496,14 +496,18 @@ def main() -> None:
     # 25/11/2026, ele: "no de CS nao precisa" de Melhores apostas / Modelo x Pinnacle / Placar / Como ler
     # 26/11/2026: st.tabs voltava para a 1a aba a cada clique (ele: "me jogou para a tela inicial") -- a tela
     # escolhida agora fica guardada na sessao
+    # 11/12/2026 (ele: "nao quero uma aba so para kills, quero que ela seja dentro do confronto"): a aba Kills
+    # saiu; os kills ficam no FIM de cada jogo, com as linhas das casas.
+    if st.session_state.get("cs_tela") not in (None, "Pesquisar", "Jogos"):
+        st.session_state["cs_tela"] = "Jogos"
     with st.container(key="gaveta_tela"):
-        aba = st.radio("Tela", ["Pesquisar", "Jogos", "Kills"], horizontal=True, label_visibility="collapsed", key="cs_tela")
+        aba = st.radio("Tela", ["Pesquisar", "Jogos"], horizontal=True, label_visibility="collapsed", key="cs_tela")
     if aba == "Pesquisar":
         _aba_pesquisar(est)
-    if aba == "Kills":   # 10/12/2026: kills por jogador e duelos (dados da Cito; tela_kills.py)
-        import tela_kills as tk
-        tk.render(st, chave="kills_aba")
     if aba == "Jogos":
+        for _j in jogos:   # jogo so da Pinnacle/Polymarket: tier pelo nome do torneio
+            if not _j.get("tier"):
+                _j["tier"] = pc.tier_por_liga(_j.get("liga") or "")
         encerrados = [j for j in jogos if j["situacao"] == "encerrado"]
         if encerrados and not st.toggle(f"Mostrar {len(encerrados)} jogo(s) já encerrado(s)", value=False):
             jogos = [j for j in jogos if j["situacao"] != "encerrado"]
@@ -518,9 +522,28 @@ def main() -> None:
                 dia = st.radio("Dia", dias, horizontal=True, label_visibility="collapsed",
                                format_func=lambda x: f"{x} ({_n_dia[x]} jogos)")
             do_dia = [j for j in jogos if _dia(j) == dia]
+            # AO VIVO e TIER (11/12/2026, ele: "ter uma separacao para o que esta ao vivo e separar por tier
+            # tambem, S, ..."). "Ao vivo" junta os jogos rolando de qualquer tier. A escolha fica na sessao.
+            def _grupo_tier(x):
+                return x.get("tier") if x.get("tier") in ("S", "A", "B", "C") else "sem tier"
+            ordem_g = ["ao vivo", "S", "A", "B", "C", "sem tier"]
+            cont_g = {"ao vivo": sum(1 for x in do_dia if x["situacao"] == "ao vivo")}
+            for x in do_dia:
+                cont_g[_grupo_tier(x)] = cont_g.get(_grupo_tier(x), 0) + 1
+            grupos = [g for g in ordem_g if cont_g.get(g)]
+            g_guard = st.session_state.setdefault("_grupos_escolhidos", set())
+            g_marc = st.pills("Ao vivo / tier", grupos, selection_mode="multi",
+                              default=[g for g in grupos if g in g_guard],
+                              format_func=lambda g: ("🔴 Ao vivo" if g == "ao vivo" else
+                                                     "Sem tier" if g == "sem tier" else f"Tier {g}")
+                              + f" ({cont_g[g]})", key=f"grupos_{dia}")
+            st.session_state["_grupos_escolhidos"] = (g_guard - set(grupos)) | set(g_marc or [])
+            do_dia = [x for x in do_dia if (x["situacao"] == "ao vivo" and "ao vivo" in (g_marc or []))
+                      or _grupo_tier(x) in (g_marc or [])]
             # FILTRO POR CAMPEONATO (16/11/2026, ele: "para nao ficar assim [30 jogos soltos],
             # gostaria que fosse possivel filtrar por campeonato"). A escolha
             # vale para todos os dias (fica na sessao); campeonato sem jogo no dia nao aparece.
+            # 11/12/2026: agora DENTRO do ao vivo/tier escolhido, e opcional (nenhum marcado = todos).
             def _camp(x):
                 return x.get("liga") or "(sem campeonato)"
             contagem = {}
@@ -528,17 +551,24 @@ def main() -> None:
                 contagem[_camp(x)] = contagem.get(_camp(x), 0) + 1
             camps = sorted(contagem, key=lambda c: (-contagem[c], c))
             guardados = st.session_state.setdefault("_camps_escolhidos", set())
-            marcados = st.pills("Campeonato", camps, selection_mode="multi",
-                                default=[c for c in camps if c in guardados],
-                                format_func=lambda c: f"{c} ({contagem[c]})", key=f"camps_{dia}")
-            st.session_state["_camps_escolhidos"] = (guardados - set(camps)) | set(marcados or [])
-            # 17/11/2026 (ele: "deixe mostrando so o campeonato"): sem campeonato marcado, so os
-            # botoes de campeonato; os jogos aparecem depois de escolher.
-            if not marcados:
-                st.caption("Escolha um ou mais campeonatos acima para ver os jogos.")
+            marcados = []
+            if len(camps) > 1:
+                marcados = st.pills("Campeonato", camps, selection_mode="multi",
+                                    default=[c for c in camps if c in guardados],
+                                    format_func=lambda c: f"{c} ({contagem[c]})", key=f"camps_{dia}")
+                st.session_state["_camps_escolhidos"] = (guardados - set(camps)) | set(marcados or [])
+            # 17/11/2026 (ele: "deixe mostrando so o campeonato"): sem escolha, so os botoes; os jogos
+            # aparecem depois de escolher (agora: ao vivo ou um tier).
+            if not g_marc:
+                st.caption("Escolha **ao vivo** ou um **tier** acima para ver os jogos.")
+            elif not do_dia:
+                st.caption("Nenhum jogo neste filtro.")
             else:
-                do_dia = [x for x in do_dia if _camp(x) in marcados]
-                rot = {j["id"]: "{} × {} · {}{}{}".format(
+                if marcados:
+                    do_dia = [x for x in do_dia if _camp(x) in marcados]
+                do_dia = sorted(do_dia, key=lambda x: (x["situacao"] != "ao vivo", x.get("inicio_utc") or ""))
+                rot = {j["id"]: "{}{} × {} · {}{}{}".format(
+                    f"[{j['tier']}] " if j.get("tier") in ("S", "A", "B", "C") else "",
                     j["casa"], j["fora"], tl.hora_br(j["inicio_utc"])[6:],
                     {"ao vivo": " · AO VIVO", "encerrado": " · encerrado"}.get(j["situacao"], ""),
                     "" if j["precificado"] else " · sem preço") + (
@@ -581,9 +611,6 @@ def main() -> None:
                 _bloco_polymarket(j)
                 _bloco_outras_casas(est, j)
                 _bloco_veto(est, j)
-                with st.expander("Kills e duelos de jogadores"):
-                    import tela_kills as tk
-                    tk.render(st, casa=j["casa"], fora=j["fora"], chave=f"kills_{j['id']}")
                 st.markdown("##### Mapas")
                 components.html(tl.pagina(tl.html_mapas(j)), height=tl.altura_mapas(j), scrolling=False)
                 n_j = max([len(f["jogadores"]) for f in j["fichas"] if f] or [1])
@@ -592,6 +619,12 @@ def main() -> None:
                 with st.expander("Como o time foi achado nos dados"):
                     for (t, como), nome in zip(j["casou"], (j["casa"], j["fora"])):
                         st.write(f"**{nome}** → {t or 'nada'} ({como})")
+                # 11/12/2026: KILLS no fim do confronto -- linhas das casas x modelo, onde ha vantagem
+                st.divider()
+                st.markdown("### Kills de jogadores")
+                import tela_kills as tk
+                tk.render(st, casa=j["casa"], fora=j["fora"], chave=f"kills_{j['id']}",
+                          inicio_utc=j.get("inicio_utc"), bo=j.get("bo"), nuvem=nuvem)
 
 
 main()

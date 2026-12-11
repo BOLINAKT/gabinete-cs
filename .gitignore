@@ -5,3 +5,4 @@ odds_cs2_local.json
 dados_cito/
 .streamlit/secrets.toml
 .env
+cache_props_cito.json

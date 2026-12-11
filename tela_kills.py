@@ -1,16 +1,20 @@
 # -*- coding: utf-8 -*-
-"""Tela de KILLS e DUELOS do CS2 (10/12/2026). Modelo: kills_jogador.py; dados: coletor_cito.py.
+"""KILLS e DUELOS do CS2, no fim de cada confronto (10/12/2026; 11/12: sem aba propria, com as linhas das casas).
+Modelo: kills_jogador.py; dados: coletor_cito.py.
 
 Medido as cegas (medir_kills.py, medir_kills_m12.py, medir_duelo.py), dobra B 26/11-10/12/2026:
   kills no mapa   +0,026 IC95 [+0,019; +0,032] sobre o historico do jogador; +0,019 sobre a moeda
   kills mapas 1-2 +0,032 IC95 [+0,019; +0,044]; +0,035 sobre a moeda
   duelo           +0,019 IC95 [+0,011; +0,027] sobre o historico
-O que NAO foi medido: contra a LINHA DA CASA (a Cito so da linhas de casas no plano pago).
+O que AINDA NAO foi medido: contra a LINHA DA CASA. As linhas (PrizePicks/Underdog/Sleeper) vem da Cito
+(/cs2/props, teste gratis ate 13/12/2026) e ficam guardadas em dados_cito/props/ para essa medicao.
 """
 from __future__ import annotations
 
+import json
 import math
 import re
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import numpy as np
@@ -22,6 +26,15 @@ import kills_jogador as kj
 PARAMS = dict(a_jog=150, b_adv=300, meia_vida=None, com_adv=False)   # escolhido na dobra A
 POUCO = 5      # menos mapas que isso: o numero e quase so a media geral
 DESTAQUE = 1.72
+MERCADOS = {"kills_map_1": 1, "kills_maps_1_2": 2, "kills_maps_1_3": 3}
+CASAS = {"prizepicks": "PrizePicks", "underdog": "Underdog", "sleeper": "Sleeper"}
+# PrizePicks nao da odd por pick: o Power Play de 2 paga 3x -> por pick equivale a raiz(3) = 1,73
+PAG_PRIZEPICKS = 3 ** 0.5
+PROPS_CACHE = cc.RAIZ / "cache_props_cito.json"     # leitura do proprio app (fora do git)
+RELER_PROPS_MIN = 60     # linha mais velha que isso: le de novo (1 chamada da Cito)
+ESPERA_ERRO_H = 6        # a Cito recusou: nao insiste antes disso
+JANELA_JOGO_H = 12
+DESCONFIA = 15.0         # vantagem acima disso (em %): mais provavel o modelo nao saber algo (reserva, papel)
 
 
 def _versao() -> tuple:
@@ -47,6 +60,9 @@ def _norm(s: str) -> str:
     for pre in ("team",):
         if s.startswith(pre) and len(s) > len(pre) + 2:
             s = s[len(pre):]
+    for suf in ("esports", "esport", "gaming", "team"):   # "G2 Esports" (Liquipedia) = "G2" (Cito)
+        if s.endswith(suf) and len(s) >= len(suf) + 2:
+            s = s[:-len(suf)]
     return s
 
 
@@ -100,59 +116,284 @@ def tabela_time(df, m, time_id, n_mapas: int) -> pd.DataFrame:
     for r in elenco(df, time_id).itertuples():
         L = linha_justa(m, r.player_id, n_mapas)
         p = kj.p_over_mapas(m, r.player_id, L, n_mapas)
+        pmf = kj.pmf_mapas(m, r.player_id, n_mapas)
         linhas.append({"Jogador": r.jogador + (" ⚠ pouco dado" if r.mapas < POUCO else ""),
                        "Mapas na base": int(r.mapas), "Média/mapa": round(float(r.media), 1),
-                       "Kills esperados": round(float(np.dot(np.arange(len(kj.pmf_mapas(m, r.player_id, n_mapas))),
-                                                             kj.pmf_mapas(m, r.player_id, n_mapas))), 1),
+                       "Kills esperados": round(float(np.dot(np.arange(len(pmf)), pmf)), 1),
                        "Linha justa": L, "Over (justa)": odd(p), "Under (justa)": odd(1 - p)})
     return pd.DataFrame(linhas)
 
 
-def render(st, casa: str | None = None, fora: str | None = None, chave: str = "k") -> None:
+# ----------------------------------------------------------------- linhas das casas (puras)
+def p_lados(m, pid, linha: float, n_mapas: int) -> tuple:
+    """(P over, P devolve, P under). Linha inteira (PrizePicks 30) tem empate = devolve. Pura."""
+    pmf = kj.pmf_mapas(m, pid, n_mapas)
+    k = math.floor(linha)
+    if linha == k:
+        return float(pmf[k + 1:].sum()), float(pmf[k]) if k < len(pmf) else 0.0, float(pmf[:k].sum())
+    return float(pmf[k + 1:].sum()), 0.0, float(pmf[:k + 1].sum())
+
+
+def pagamento(prop: dict, lado: str):
+    """Quanto a casa paga por 1 (odd decimal) neste lado; (valor, e_equivalente). None se nao ha. Pura."""
+    v = prop.get(lado) or {}
+    if v.get("decimal"):
+        return float(v["decimal"]), False
+    if v.get("multiplier"):
+        return float(v["multiplier"]), False
+    if prop.get("provider") == "prizepicks":
+        return PAG_PRIZEPICKS, True
+    return None, False
+
+
+def vantagem(p_ganha: float, p_devolve: float, pag) -> float | None:
+    """Retorno esperado por 1 apostado: p*odd + devolve - 1. Pura."""
+    if not pag:
+        return None
+    return p_ganha * pag + p_devolve - 1
+
+
+def _ts(x):
+    try:
+        return datetime.fromisoformat(str(x).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+
+
+def props_do_jogo(props: list, ids_times: set, inicio_utc=None) -> list:
+    """Linhas de KILLS deste confronto: o jogador e de um dos dois times e a partida e a mesma (o outro
+    time tambem bate, ou o adversario escrito bate) e comeca perto do horario. Sem repetir: fica a leitura
+    mais nova de cada (casa, jogador, mercado). Pura."""
+    ids_times = {t for t in ids_times if t}
+    ini = _ts(inicio_utc) if inicio_utc else None
+    # partidas (matchId) que tem jogadores dos DOIS times -- a Cito junta as casas no mesmo matchId
+    times_por_partida: dict = {}
+    for p in props:
+        times_por_partida.setdefault(p.get("matchId"), set()).add((p.get("team") or {}).get("id"))
+    melhor: dict = {}
+    for p in props:
+        if p.get("market") not in MERCADOS or (p.get("team") or {}).get("id") not in ids_times:
+            continue
+        if len(ids_times) == 2 and not ids_times <= times_por_partida.get(p.get("matchId"), set()):
+            continue
+        if ini is not None:
+            t = _ts(p.get("startsAt"))
+            if t is None or abs(t - ini) > timedelta(hours=JANELA_JOGO_H):
+                continue
+        ch = (p.get("provider"), (p.get("player") or {}).get("id"), p.get("market"))
+        if ch not in melhor or str(p.get("lido_em")) >= str(melhor[ch].get("lido_em")):
+            melhor[ch] = p
+    return list(melhor.values())
+
+
+def outro_time(props: list, tid, inicio_utc=None):
+    """O adversario de `tid` pelas linhas das casas (mesma partida, mesmo horario) -- quando o nome da
+    Liquipedia nao bate com o da Cito. None se nao ha ou se e ambiguo. Pura."""
+    ini = _ts(inicio_utc) if inicio_utc else None
+    outros = set()
+    partidas = {p.get("matchId") for p in props if (p.get("team") or {}).get("id") == tid
+                and (ini is None or (_ts(p.get("startsAt")) and abs(_ts(p.get("startsAt")) - ini)
+                                     <= timedelta(hours=JANELA_JOGO_H)))}
+    for p in props:
+        t = (p.get("team") or {}).get("id")
+        if p.get("matchId") in partidas and t and t != tid:
+            outros.add(t)
+    return outros.pop() if len(outros) == 1 else None
+
+
+def analisar(m, props: list, conhecidos: set) -> pd.DataFrame:
+    """Uma linha por (casa, jogador, mercado): chance do modelo, odd justa, pagamento e vantagem. Pura."""
+    out = []
+    for p in props:
+        pid = (p.get("player") or {}).get("id")
+        n = MERCADOS[p["market"]]
+        L = float(p["line"])
+        linha = {"Jogador": (p.get("player") or {}).get("ign"), "Time": (p.get("team") or {}).get("name"),
+                 "Casa": CASAS.get(p.get("provider"), p.get("provider")),
+                 "Mercado": {1: "Mapa 1", 2: "Mapas 1-2", 3: "Mapas 1-3"}[n], "Linha": L}
+        if pid not in conhecidos:
+            out.append({**linha, "Melhor lado": "jogador fora da base", "Chance": None, "Justa": "—",
+                        "Paga": "—", "Vantagem": None})
+            continue
+        po, pd_, pu = p_lados(m, pid, L, n)
+        lados = []
+        for nome, pg_, pp_ in (("Over", po, "over"), ("Under", pu, "under")):
+            pag, equiv = pagamento(p, pp_)
+            lados.append((nome, pg_, pag, equiv, vantagem(pg_, pd_, pag)))
+        # o lado com mais vantagem (sem pagamento: o lado mais provavel)
+        nome, pg_, pag, equiv, v = max(lados, key=lambda x: (x[4] if x[4] is not None else -9, x[1]))
+        sem = pg_ / (1 - pd_) if pd_ < 1 else pg_
+        if v is not None and 100 * v > DESCONFIA:
+            nome += " ⚠"
+        out.append({**linha, "Melhor lado": nome, "Chance": round(100 * pg_, 1), "Justa": odd(sem),
+                    "Paga": "—" if not pag else f"{pag:.2f}" + (" (eq.)" if equiv else ""),
+                    "Vantagem": None if v is None else round(100 * v, 1)})
+    df = pd.DataFrame(out)
+    if not df.empty:
+        df = df.sort_values("Vantagem", ascending=False, na_position="last").reset_index(drop=True)
+    return df
+
+
+# ----------------------------------------------------------------- linhas das casas (disco/rede)
+def _ler_cache() -> dict:
+    try:
+        return json.loads(PROPS_CACHE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def _ultima_do_robo() -> tuple:
+    """(lido_em, props) da leitura MAIS NOVA que o robo guardou em dados_cito/props/."""
+    pasta = cc.DADOS / "props"
+    arqs = sorted(pasta.glob("*.jsonl")) if pasta.is_dir() else []
+    if not arqs:
+        return None, []
+    xs = [json.loads(ln) for ln in arqs[-1].read_text(encoding="utf-8").splitlines() if ln.strip()]
+    if not xs:
+        return None, []
+    ult = max(str(x.get("lido_em")) for x in xs)
+    return ult, [x for x in xs if str(x.get("lido_em")) == ult]
+
+
+def ler_props(agora: datetime | None = None, pode_buscar: bool = True, forcar: bool = False, buscar=None) -> dict:
+    """{props, lido_em, fonte, erro, teste_ate}: a leitura mais nova (do app ou do robo); se tiver mais de
+    RELER_PROPS_MIN minutos, le de novo na Cito (1 chamada) -- menos se ela recusou ha pouco."""
+    agora = agora or datetime.now(timezone.utc)
+    c = _ler_cache()
+    r_lido, r_props = _ultima_do_robo()
+    if r_lido and str(r_lido) > str(c.get("lido_em") or ""):
+        c = {**c, "lido_em": r_lido, "props": r_props, "fonte": "robô"}
+    idade = (agora - _ts(c["lido_em"])) if c.get("lido_em") and _ts(c["lido_em"]) else None
+    velha = idade is None or idade > timedelta(minutes=RELER_PROPS_MIN)
+    errou = _ts(c.get("erro_em")) if c.get("erro_em") else None
+    pausa = errou is not None and agora - errou < timedelta(hours=ESPERA_ERRO_H)
+    if pode_buscar and (forcar or (velha and not pausa)):
+        try:
+            r = (buscar or _buscar_cito)()
+            lido = agora.isoformat(timespec="seconds")
+            novo = {"lido_em": lido, "fonte": "lida agora", "erro": None, "erro_em": None,
+                    "teste_ate": (r.get("oddsTrial") or {}).get("endsAt"),
+                    "props": [cc.enxugar_prop(x, lido) for x in ((r.get("data") or {}).get("props") or [])]}
+            c = novo
+        except (RuntimeError, OSError, ValueError, SystemExit) as e:
+            c = {**c, "erro": str(e) or type(e).__name__, "erro_em": agora.isoformat(timespec="seconds")}
+        try:
+            PROPS_CACHE.write_text(json.dumps(c, ensure_ascii=False), encoding="utf-8")
+        except OSError:
+            pass
+    c.setdefault("props", [])
+    return c
+
+
+def _buscar_cito() -> dict:
+    return cc.Cito(cc._chave()).get("/cs2/props?limit=500")
+
+
+# ----------------------------------------------------------------- tela
+def _bloco_casas(st, m, df, ia, ib, inicio_utc, chave: str, nuvem: bool) -> None:
+    st.markdown("##### Linhas das casas × modelo")
+    c1, c2 = st.columns([5, 1])
+    with c2:
+        forcar = (not nuvem) and st.button("Ler linhas agora", key=f"{chave}_props",
+                                           help="1 chamada da Cito (plano grátis: 500/mês)")
+    info = ler_props(pode_buscar=not nuvem, forcar=forcar)
+    with c1:
+        if info.get("lido_em"):
+            t = _ts(info["lido_em"])
+            st.caption(f"Linhas lidas {t.astimezone(timezone(timedelta(hours=-3))):%d/%m %H:%M} "
+                       f"({info.get('fonte') or 'app'}). PrizePicks, Underdog e Sleeper via Cito.")
+    if info.get("erro"):
+        st.warning(f"A Cito não deu as linhas agora ({info['erro']}). O teste grátis das linhas ia até 13/12/2026; "
+                   "depois disso só no plano pago. Use a **linha da casa** mais abaixo para a Stake.")
+    ps = props_do_jogo(info["props"], {ia, ib}, inicio_utc)
+    if not ps:
+        st.info("Nenhuma casa com linha de kills deste jogo na última leitura (as casas de pick'em só abrem "
+                "linha para os jogos maiores). Use a **linha da casa** mais abaixo.")
+        return
+    tab = analisar(m, ps, set(df["player_id"]))
+
+    def _cor(v):
+        if v is None or (isinstance(v, float) and math.isnan(v)):
+            return ""
+        return "background-color: rgba(40,160,80,.25)" if v > 0 else ""
+    st.dataframe(tab.style.map(_cor, subset=["Vantagem"]).format(
+        {"Linha": "{:g}", "Chance": lambda x: "—" if pd.isna(x) else f"{x:.1f}%",
+         "Vantagem": lambda x: "—" if pd.isna(x) else f"{x:+.1f}%"}),
+        hide_index=True, width="stretch")
+    pos = tab[tab["Vantagem"].fillna(-1) > 0]
+    st.caption(f"{len(pos)} de {len(tab)} linha(s) com vantagem pelo modelo (verde). **Vantagem** = chance × "
+               "pagamento − 1, por pick. **Justa** = 1/chance (★ abaixo de 1,72). PrizePicks não dá odd por pick: "
+               "uso o Power Play de 2 (3x → 1,73 por pick, marcado *eq.*). Sleeper e Underdog pagam por pick o "
+               "multiplicador mostrado. **⚠** = vantagem acima de 15%: o mais provável é o modelo não saber algo "
+               "(reserva, troca de papel, adversário muito mais forte) — confira antes. O modelo foi medido contra o histórico do jogador, **ainda não contra "
+               "a linha da casa** — trate a vantagem como pista, não como certeza.")
+
+
+def render(st, casa: str | None = None, fora: str | None = None, chave: str = "k", inicio_utc=None,
+           bo=None, nuvem: bool = False) -> None:
     df, m = _base_cache(st)
     if df is None:
         st.info("Ainda não há dados de jogadores (dados_cito/). Rode `git pull` na pasta dados_cito.")
         return
-    st.caption(f"Base da Cito: {df['map_id'].nunique()} mapas, {df['player_id'].nunique()} jogadores, "
-               f"{df['data'].min():%d/%m} a {df['data'].max():%d/%m}. Medido às cegas contra o histórico do "
-               "jogador e contra 50/50 — **não** contra a linha da casa (a Cito só dá linhas no plano pago).")
     t = times(df)
     nomes = dict(zip(t["time_id"], t["time"]))
     ids = list(nomes)
     ia, ib = achar_time(df, casa), achar_time(df, fora)
-    if casa and ia is None:
-        st.warning(f"**{casa}** não está na base da Cito (últimos 30 dias). Escolha o time abaixo, se for outro nome.")
-    if fora and ib is None:
-        st.warning(f"**{fora}** não está na base da Cito (últimos 30 dias). Escolha o time abaixo, se for outro nome.")
-    c1, c2, c3 = st.columns([2, 2, 1])
-    with c1:
-        ta = st.selectbox("Time A", ids, index=ids.index(ia) if ia in ids else 0, format_func=nomes.get, key=f"{chave}_ta")
-    with c2:
-        tb = st.selectbox("Time B", ids, index=ids.index(ib) if ib in ids else min(1, len(ids) - 1),
-                          format_func=nomes.get, key=f"{chave}_tb")
-    with c3:
-        n_mapas = st.radio("Mercado", [1, 2], format_func=lambda n: "1 mapa" if n == 1 else "Mapas 1-2",
-                           key=f"{chave}_n")
-    for tid in (ta, tb):
+    if (ia is None) != (ib is None):   # um so achou: o outro sai das linhas das casas (mesma partida)
+        _ps = ler_props(pode_buscar=False)["props"]
+        o = outro_time(_ps, ia or ib, inicio_utc)
+        if o in nomes:
+            ia, ib = (ia, o) if ib is None else (o, ib)
+    faltou = [n for n, i in ((casa, ia), (fora, ib)) if n and i is None]
+    for n in faltou:
+        st.warning(f"**{n}** não está na base da Cito (últimos 30 dias). Escolha o time abaixo, se for outro nome.")
+    if faltou or not (casa and fora):
+        c1, c2 = st.columns(2)
+        with c1:
+            ia = st.selectbox("Time A", ids, index=ids.index(ia) if ia in ids else 0, format_func=nomes.get,
+                              key=f"{chave}_ta")
+        with c2:
+            ib = st.selectbox("Time B", ids, index=ids.index(ib) if ib in ids else min(1, len(ids) - 1),
+                              format_func=nomes.get, key=f"{chave}_tb")
+
+    _bloco_casas(st, m, df, ia, ib, inicio_utc, chave, nuvem)
+
+    st.markdown("##### Linha justa de cada jogador (modelo)")
+    n_mapas = st.radio("Mercado", [2, 1], index=1 if bo == 1 else 0, horizontal=True,
+                       format_func=lambda n: "1 mapa" if n == 1 else "Mapas 1-2", key=f"{chave}_n")
+    for tid in (ia, ib):
         st.markdown(f"**{nomes[tid]}**")
         st.dataframe(tabela_time(df, m, tid, n_mapas), hide_index=True, width="stretch")
+    st.caption(f"Base da Cito: {df['map_id'].nunique()} mapas, {df['player_id'].nunique()} jogadores, "
+               f"{df['data'].min():%d/%m} a {df['data'].max():%d/%m}.")
 
-    st.markdown("##### Linha da casa")
-    ea, eb = elenco(df, ta), elenco(df, tb)
+    st.markdown("##### Linha da casa (ex.: Stake)")
+    ea, eb = elenco(df, ia), elenco(df, ib)
     todos = pd.concat([ea, eb], ignore_index=True)
     if todos.empty:
         return
     rot = dict(zip(todos["player_id"], todos["jogador"] + " (" + todos["time"] + ")"))
-    c1, c2 = st.columns([3, 1])
+    c1, c2, c3, c4 = st.columns([3, 1, 1, 1])
     with c1:
         pid = st.selectbox("Jogador", list(rot), format_func=rot.get, key=f"{chave}_pid")
     with c2:
-        L = st.number_input("Linha", min_value=0.5, max_value=79.5, step=1.0,
+        L = st.number_input("Linha", min_value=0.5, max_value=159.5, step=1.0,
                             value=float(linha_justa(m, pid, n_mapas)), key=f"{chave}_L_{pid}_{n_mapas}")
-    if L % 1 != 0.5:
-        L = math.floor(L) + 0.5
-    p = kj.p_over_mapas(m, pid, L, n_mapas)
-    st.write(f"Over {L}: **{p:.1%}** → justa **{odd(p)}** · Under {L}: **{1 - p:.1%}** → justa **{odd(1 - p)}**")
+    with c3:
+        o_over = st.number_input("Odd over", min_value=0.0, value=0.0, step=0.01, key=f"{chave}_oo_{pid}")
+    with c4:
+        o_under = st.number_input("Odd under", min_value=0.0, value=0.0, step=0.01, key=f"{chave}_ou_{pid}")
+    po, pdv, pu = p_lados(m, pid, L, n_mapas)
+    txt = f"Over {L:g}: **{po:.1%}** → justa **{odd(po / (1 - pdv))}** · Under {L:g}: **{pu:.1%}** → justa " \
+          f"**{odd(pu / (1 - pdv))}**"
+    if pdv:
+        txt += f" · empate (devolve) {pdv:.1%}"
+    st.write(txt)
+    for nome, pg_, o in (("Over", po, o_over), ("Under", pu, o_under)):
+        if o > 1:
+            v = vantagem(pg_, pdv, o)
+            (st.success if v > 0 else st.write)(f"{nome} {L:g} a {o:.2f}: vantagem **{v:+.1%}**"
+                                                 + (" ✅" if v > 0 else " (sem vantagem)"))
 
     st.markdown("##### Duelo (quem mata mais)")
     if ea.empty or eb.empty:
@@ -161,9 +402,9 @@ def render(st, casa: str | None = None, fora: str | None = None, chave: str = "k
     rb = dict(zip(eb["player_id"], eb["jogador"]))
     c1, c2 = st.columns(2)
     with c1:
-        pa = st.selectbox(nomes[ta], list(ra), format_func=ra.get, key=f"{chave}_pa")
+        pa = st.selectbox(nomes[ia], list(ra), format_func=ra.get, key=f"{chave}_pa")
     with c2:
-        pb = st.selectbox(nomes[tb], list(rb), format_func=rb.get, key=f"{chave}_pb")
+        pb = st.selectbox(nomes[ib], list(rb), format_func=rb.get, key=f"{chave}_pb")
     ga, em, gb = kj.p_duelo(m, pa, pb, n_mapas)
     sem = ga + gb
     st.write(f"**{ra[pa]}** mata mais: {ga / sem:.1%} → justa **{odd(ga / sem)}** · "

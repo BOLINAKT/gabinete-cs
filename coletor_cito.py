@@ -159,6 +159,32 @@ def achatar(detalhe: dict, serie: dict | None = None) -> list:
     return out
 
 
+_PROP = ("provider", "market", "lineType", "line", "status", "matchId", "matchTitle", "startsAt", "opponentName",
+         "updatedAt", "closedAt")
+
+
+def enxugar_prop(x: dict, lido_em: str) -> dict:
+    """Linha de jogador de uma casa (PrizePicks/Underdog/Sleeper) -- so o que a tela usa. Pura."""
+    out = {k: x[k] for k in _PROP if k in x}
+    out["lido_em"] = lido_em
+    for lado in ("over", "under"):
+        v = x.get(lado) or {}
+        out[lado] = {"decimal": v.get("decimal"), "multiplier": v.get("multiplier")}
+    out["player"] = {k: (x.get("player") or {}).get(k) for k in ("id", "ign")}
+    out["team"] = {k: (x.get("team") or {}).get(k) for k in ("id", "name")}
+    g = x.get("grading") or {}
+    out["grading"] = {k: g.get(k) for k in ("mapNumbers", "stat", "l5Avg", "l10Avg")}
+    return out
+
+
+def gravar_props(pasta: Path, props: list, lido_em: str) -> None:
+    """Acrescenta a leitura em props/AAAA-MM.jsonl (historico: para medir o modelo contra a linha real)."""
+    pasta.mkdir(parents=True, exist_ok=True)
+    with (pasta / f"{lido_em[:7]}.jsonl").open("a", encoding="utf-8") as f:
+        for p in props:
+            f.write(json.dumps(p, ensure_ascii=False, sort_keys=True) + "\n")
+
+
 def motivo_falta(serie: dict, detalhe: dict | None, agora: datetime) -> str | None:
     """Por que esta serie nao tem (todos os) jogadores na base. None = completa. Pura."""
     if serie.get("status") != "completed":
@@ -279,6 +305,19 @@ def main() -> int:
     except (RuntimeError, OSError, ValueError) as e:
         erro = str(e)
 
+    # 3) linhas de jogador das casas (11/12/2026): 1 chamada traz todas. Falhar aqui NAO derruba a rodada
+    # (o teste gratis das linhas acaba em 13/12/2026; depois disso a Cito deve recusar).
+    props_info = None
+    if erro is None and (api.restantes is None or api.restantes > RESERVA) and api.gastas < a.max:
+        try:
+            r = api.get("/cs2/props?limit=500")
+            lido = agora.isoformat(timespec="seconds")
+            ps = [enxugar_prop(x, lido) for x in ((r.get("data") or {}).get("props") or [])]
+            gravar_props(DADOS / "props", ps, lido)
+            props_info = {"ok": True, "linhas": len(ps), "teste_ate": (r.get("oddsTrial") or {}).get("endsAt")}
+        except (RuntimeError, OSError, ValueError) as e:
+            props_info = {"ok": False, "erro": str(e)}
+
     # 3) tabela achatada + status (sempre, mesmo com erro: o que ja veio fica)
     linhas = [ln for k, d in detalhes.items() for ln in achatar(d, series.get(k))]
     tmp = JOGADORES.with_suffix(".tmp")
@@ -297,7 +336,7 @@ def main() -> int:
           "chamadas_nesta_rodada": api.gastas, "chamadas_restantes_no_mes": api.restantes,
           "series_na_lista": len(series), "series_com_jogadores": len(detalhes) - sum(
               1 for d in detalhes.values() if mapas_sem_jogadores(d)),
-          "linhas_jogador_mapa": len(linhas), "faltando": faltas}
+          "linhas_jogador_mapa": len(linhas), "linhas_das_casas": props_info, "faltando": faltas}
     STATUS.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"[cito] {api.gastas} chamadas (restam {api.restantes} no mes); {len(series)} series na lista, "
           f"{st['series_com_jogadores']} com jogadores, {len(linhas)} linhas jogador x mapa, "

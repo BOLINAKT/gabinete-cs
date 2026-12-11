@@ -60,5 +60,94 @@ class TestKills(unittest.TestCase):
         self.assertIsNone(tk.achar_time(df, "Vitality"))
 
 
+def _prop(prov, pid, tid, linha, over=None, under=None, mercado="kills_maps_1_2", match="mA",
+          ini="2026-12-11T12:00:00Z", lido="2026-12-11T10:00:00+00:00"):
+    return {"provider": prov, "market": mercado, "line": linha, "matchId": match, "startsAt": ini, "lido_em": lido,
+            "over": over or {}, "under": under or {}, "player": {"id": pid, "ign": pid}, "team": {"id": tid, "name": tid}}
+
+
+class TestLinhasDasCasas(unittest.TestCase):
+    def setUp(self):
+        self.m = kj.ajustar(_base(), **tk.PARAMS)
+
+    def test_lados_somam_1_e_linha_inteira_devolve(self):
+        po, pd_, pu = tk.p_lados(self.m, "forte", 30.5, 2)
+        self.assertEqual(pd_, 0.0)
+        self.assertAlmostEqual(po + pu, 1.0, places=6)
+        po, pd_, pu = tk.p_lados(self.m, "forte", 30, 2)
+        self.assertGreater(pd_, 0)
+        self.assertAlmostEqual(po + pd_ + pu, 1.0, places=6)
+
+    def test_vantagem_e_pagamento(self):
+        self.assertAlmostEqual(tk.vantagem(0.6, 0, 2.0), 0.2)
+        self.assertAlmostEqual(tk.vantagem(0.5, 0.1, 1.9), 0.5 * 1.9 + 0.1 - 1)
+        self.assertIsNone(tk.vantagem(0.6, 0, None))
+        self.assertEqual(tk.pagamento({"over": {"decimal": 1.9}}, "over"), (1.9, False))
+        self.assertEqual(tk.pagamento({"over": {"multiplier": 1.6}}, "over"), (1.6, False))
+        self.assertEqual(tk.pagamento({"provider": "prizepicks"}, "over"), (tk.PAG_PRIZEPICKS, True))
+
+    def test_props_do_jogo_so_do_confronto_sem_repetir(self):
+        ps = [_prop("sleeper", "forte", "T1", 30.5), _prop("sleeper", "fraco", "T2", 20.5),
+              _prop("sleeper", "forte", "T1", 31.5, lido="2026-12-11T11:00:00+00:00"),   # mais nova: fica
+              _prop("sleeper", "outro", "T1", 25.5, match="mB"),        # T1 noutra partida sem T2: fora
+              _prop("sleeper", "x", "T3", 25.5),                        # time de fora
+              _prop("sleeper", "forte", "T1", 12.5, mercado="headshots_maps_1_2"),   # headshot: fora
+              _prop("underdog", "fraco", "T2", 20.5, ini="2026-12-13T12:00:00Z")]    # outro dia: fora
+        r = tk.props_do_jogo(ps, {"T1", "T2"}, "2026-12-11T12:00:00Z")
+        self.assertEqual(sorted((p["player"]["id"], p["line"]) for p in r), [("forte", 31.5), ("fraco", 20.5)])
+
+    def test_analisar_aponta_lado_com_vantagem(self):
+        L = tk.linha_justa(self.m, "forte", 2)
+        ps = [_prop("sleeper", "forte", "T1", L - 6, over={"multiplier": 1.8}, under={"multiplier": 1.8}),
+              _prop("sleeper", "ninguem", "T1", 20.5)]
+        t = tk.analisar(self.m, ps, {"forte", "fraco"})
+        self.assertTrue(t.iloc[0]["Melhor lado"].startswith("Over"))
+        self.assertGreater(t.iloc[0]["Vantagem"], 0)
+        self.assertEqual(t.iloc[1]["Melhor lado"], "jogador fora da base")
+
+    def test_outro_time_pelas_linhas(self):
+        ps = [_prop("sleeper", "a", "T1", 20.5), _prop("sleeper", "b", "T2", 20.5),
+              _prop("sleeper", "c", "T3", 20.5, match="mB")]
+        self.assertEqual(tk.outro_time(ps, "T1", "2026-12-11T12:00:00Z"), "T2")
+        self.assertIsNone(tk.outro_time(ps, "T9"))
+        self.assertEqual(tk._norm("G2 Esports"), tk._norm("G2"))
+
+    def test_ler_props_usa_cache_e_respeita_pausa_de_erro(self):
+        import tempfile
+        from datetime import datetime, timezone
+        from pathlib import Path
+        from unittest import mock
+        d = Path(tempfile.mkdtemp())
+        chamadas = []
+
+        def falha():
+            chamadas.append(1)
+            raise RuntimeError("HTTP 403 em /cs2/props")
+        agora = datetime(2026, 12, 14, 12, tzinfo=timezone.utc)
+        with mock.patch.object(tk, "PROPS_CACHE", d / "c.json"), mock.patch.object(tk.cc, "DADOS", d):
+            r = tk.ler_props(agora, buscar=falha)
+            self.assertIn("403", r["erro"])
+            tk.ler_props(agora, buscar=falha)            # dentro da pausa: nao chama de novo
+            self.assertEqual(len(chamadas), 1)
+            ok = tk.ler_props(agora, forcar=True, buscar=lambda: {"data": {"props": [
+                _prop("sleeper", "forte", "T1", 30.5)]}})
+            self.assertEqual(ok["fonte"], "lida agora")
+            self.assertEqual(len(ok["props"]), 1)
+            self.assertEqual(tk.ler_props(agora, pode_buscar=False)["props"][0]["line"], 30.5)
+
+
+class TestTierPorLiga(unittest.TestCase):
+    def test_nome_igual_e_recente(self):
+        import precos_core as pc
+        pc._TORNEIOS = {"CCT/2026/Europe/Series 16": {"tier": "B", "inicio": "2026-12-01", "fim": "2026-12-20"},
+                        "Velho Cup": {"tier": "A", "inicio": "2020-01-01", "fim": "2020-01-05"}}
+        try:
+            self.assertEqual(pc.tier_por_liga("CS2 - CCT 2026 Europe Series 16", "2026-12-11"), "B")
+            self.assertIsNone(pc.tier_por_liga("Velho Cup", "2026-12-11"))
+            self.assertIsNone(pc.tier_por_liga("", "2026-12-11"))
+        finally:
+            pc._TORNEIOS = None
+
+
 if __name__ == "__main__":
     unittest.main()
