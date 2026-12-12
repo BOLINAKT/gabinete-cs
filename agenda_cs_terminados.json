@@ -1,42 +1,7 @@
 {
- "atualizado_em": "2026-12-11T07:51:04+00:00",
+ "atualizado_em": "2026-12-12T02:51:48+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "EYEBALLERS",
-   "time_b": "WOPA Esport",
-   "inicio_utc": "2026-11-20T09:00:00+00:00",
-   "placar": "2-1",
-   "torneio": "United21 Season 58"
-  },
-  {
-   "time_a": "Team Nemesis",
-   "time_b": "33",
-   "inicio_utc": "2026-11-20T09:00:00+00:00",
-   "placar": "0-2",
-   "torneio": "NODWIN Clutch Series #14"
-  },
-  {
-   "time_a": "Luminosity Gaming",
-   "time_b": "BIG",
-   "inicio_utc": "2026-11-20T13:00:00+00:00",
-   "placar": "2-1",
-   "torneio": "Stake Ranked Episode 6"
-  },
-  {
-   "time_a": "Sangal Esports",
-   "time_b": "Luminosity Gaming",
-   "inicio_utc": "2026-11-20T16:30:00+00:00",
-   "placar": "1-3",
-   "torneio": "Stake Ranked Episode 6"
-  },
-  {
-   "time_a": "SINNERS Esports",
-   "time_b": "Metizport",
-   "inicio_utc": "2026-11-20T20:00:00+00:00",
-   "placar": "2-0",
-   "torneio": "RUSH:Brno 2026"
-  },
   {
    "time_a": "Virtus.pro",
    "time_b": "Nice Try",
@@ -1286,6 +1251,30 @@
    "inicio_utc": "2026-12-10T14:00:00+00:00",
    "placar": "0-2",
    "torneio": "ECL Season 52: AS Cup #4",
+   "leitor": 2
+  },
+  {
+   "time_a": "ShindeN",
+   "time_b": "DENDELE CS",
+   "inicio_utc": "2026-12-10T22:00:00+00:00",
+   "placar": "1-2",
+   "torneio": "ECL Season 52: SA Cup #4",
+   "leitor": 2
+  },
+  {
+   "time_a": "The One",
+   "time_b": "Team Vitality",
+   "inicio_utc": "2026-12-11T09:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "FURIA",
+   "time_b": "Team Spirit",
+   "inicio_utc": "2026-12-11T12:40:00+00:00",
+   "placar": "2-1",
+   "torneio": "PGL Major Singapore 2026",
    "leitor": 2
   }
  ]
