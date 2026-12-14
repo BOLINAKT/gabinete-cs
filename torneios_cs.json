@@ -4337,6 +4337,11 @@
 "inicio": "2026-01-13",
 "tier": "A"
 },
+"BLAST/Bounty/2027/Season 1": {
+"fim": "2027-01-24",
+"inicio": "2027-01-14",
+"tier": "A"
+},
 "BLAST/Bounty/2027/Summer": {
 "fim": "2027-09-12",
 "inicio": "2027-08-30",
@@ -10257,6 +10262,11 @@
 "CROSSFIRE/Europe/Christmas Kickoff Cup/2026": {
 "fim": "2026-12-06",
 "inicio": "2026-12-05",
+"tier": "C"
+},
+"CROSSFIRE/Europe/Frost & Fire Cup/2026": {
+"fim": "2026-12-13",
+"inicio": "2026-12-12",
 "tier": "C"
 },
 "CROSSFIRE/Season 1": {

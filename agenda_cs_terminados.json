@@ -1,35 +1,7 @@
 {
- "atualizado_em": "2026-12-13T09:20:47+00:00",
+ "atualizado_em": "2026-12-14T20:01:10+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "Virtus.pro",
-   "time_b": "INFINITE",
-   "inicio_utc": "2026-11-22T12:20:00+00:00",
-   "placar": "2-0",
-   "torneio": "NODWIN Clutch Series #14"
-  },
-  {
-   "time_a": "ENVY",
-   "time_b": "SINNERS Esports",
-   "inicio_utc": "2026-11-22T16:30:00+00:00",
-   "placar": "1-2",
-   "torneio": "RUSH:Brno 2026"
-  },
-  {
-   "time_a": "Virtus.pro",
-   "time_b": "Iberian Soul",
-   "inicio_utc": "2026-11-23T12:30:00+00:00",
-   "placar": "2-0",
-   "torneio": "NODWIN Clutch Series #14"
-  },
-  {
-   "time_a": "Virtus.pro",
-   "time_b": "Betclic Apogee Esports",
-   "inicio_utc": "2026-11-23T15:35:00+00:00",
-   "placar": "2-0",
-   "torneio": "NODWIN Clutch Series #14"
-  },
   {
    "time_a": "HEROIC",
    "time_b": "Imperial Esports",
@@ -1271,6 +1243,54 @@
    "inicio_utc": "2026-12-12T12:00:00+00:00",
    "placar": "2-0",
    "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "The One",
+   "time_b": "G2 Esports",
+   "inicio_utc": "2026-12-13T06:30:00+00:00",
+   "placar": "1-2",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "FURIA",
+   "time_b": "Natus Vincere",
+   "inicio_utc": "2026-12-13T10:45:00+00:00",
+   "placar": "3-1",
+   "torneio": "PGL Major Singapore 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Prestige Esport",
+   "time_b": "Natus Vincere Junior",
+   "inicio_utc": "2026-12-14T11:30:00+00:00",
+   "placar": "0-2",
+   "torneio": "EU Pro League Series 11",
+   "leitor": 2
+  },
+  {
+   "time_a": "Fnatic",
+   "time_b": "VELQOR",
+   "inicio_utc": "2026-12-14T14:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "ECL Season 52: Europe",
+   "leitor": 2
+  },
+  {
+   "time_a": "Team Nemesis",
+   "time_b": "Sökerorg",
+   "inicio_utc": "2026-12-14T14:00:00+00:00",
+   "placar": "2-1",
+   "torneio": "ECL Season 52: Europe",
+   "leitor": 2
+  },
+  {
+   "time_a": "Young TigeRES",
+   "time_b": "Magic",
+   "inicio_utc": "2026-12-14T14:00:00+00:00",
+   "placar": "0-2",
+   "torneio": "ECL Season 52: Europe",
    "leitor": 2
   }
  ]

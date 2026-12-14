@@ -1,156 +1,48 @@
 {
- "lido_em": "2026-12-13T09:20:46Z",
+ "lido_em": "2026-12-14T20:01:09Z",
  "jogos": [
   {
-   "pagina": "PGL/2026/Singapore/Playoffs",
-   "tier": "S",
-   "inicio_utc": "2026-12-13T06:30:00Z",
-   "time1": "1w",
-   "time2": "g2",
-   "bo": 3,
-   "mapas_jogados": 2
-  },
-  {
-   "pagina": "ESEA/Season 59/Intermediate/Oceania",
-   "tier": "C",
-   "inicio_utc": "2026-12-13T08:30:00Z",
-   "time1": "5dads",
-   "time2": "madlikewizards",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "PGL/2026/Singapore/Playoffs",
-   "tier": "S",
-   "inicio_utc": "2026-12-13T10:45:00Z",
-   "time1": "furia",
-   "time2": "navi",
-   "bo": 5,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 16",
+   "pagina": "ESL/Challenger League/Season 52/Europe",
    "tier": "B",
-   "inicio_utc": "2026-12-13T11:00:00Z",
-   "time1": "ex-rustec",
-   "time2": "nuclear tigeres",
+   "inicio_utc": "2026-12-14T18:00:00Z",
+   "time1": "fnc",
+   "time2": "wraith pcific",
    "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "European Pro League/Series 11",
-   "tier": "C",
-   "inicio_utc": "2026-12-13T11:30:00Z",
-   "time1": "prestige.dk",
-   "time2": "navi jr",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "E-spordi Meistriliiga/Season 5",
-   "tier": "C",
-   "inicio_utc": "2026-12-13T13:00:00Z",
-   "time1": "esprots",
-   "time2": "genesis.ee",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Series 16",
-   "tier": "B",
-   "inicio_utc": "2026-12-13T14:00:00Z",
-   "time1": "nv",
-   "time2": "infinite",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Contenders 12",
-   "tier": "C",
-   "inicio_utc": "2026-12-13T19:00:00Z",
-   "time1": "dnk",
-   "time2": "masq",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Contenders 12",
-   "tier": "C",
-   "inicio_utc": "2026-12-13T19:00:00Z",
-   "time1": "haze.ru",
-   "time2": "y23",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Punto Gamers Cup/2026/Season 2/Qualifier",
-   "tier": "C",
-   "inicio_utc": "2026-12-13T19:00:00Z",
-   "time1": "papagaio",
-   "time2": "villa san carlos team",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Punto Gamers Cup/2026/Season 2/Qualifier",
-   "tier": "C",
-   "inicio_utc": "2026-12-13T19:00:00Z",
-   "time1": "shinden",
-   "time2": "la falconeta",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Contenders 12",
-   "tier": "C",
-   "inicio_utc": "2026-12-13T21:45:00Z",
-   "time1": "boysband",
-   "time2": "young27",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Contenders 12",
-   "tier": "C",
-   "inicio_utc": "2026-12-13T21:45:00Z",
-   "time1": "trafficpills",
-   "time2": "poohank",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CROSSFIRE/Season 7",
-   "tier": "C",
-   "inicio_utc": "2026-12-14T01:00:00Z",
-   "time1": "regain",
-   "time2": "marsborne",
-   "bo": 5,
    "mapas_jogados": 1
   },
   {
-   "pagina": "European Pro League/Series 11",
-   "tier": "C",
-   "inicio_utc": "2026-12-14T09:00:00Z",
-   "time1": "spectre esports",
-   "time2": "lunacy team",
+   "pagina": "ESL/Challenger League/Season 52/Europe",
+   "tier": "B",
+   "inicio_utc": "2026-12-14T18:00:00Z",
+   "time1": "basement boys",
+   "time2": "metizport",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/Europe",
+   "tier": "B",
+   "inicio_utc": "2026-12-14T18:00:00Z",
+   "time1": "wbt academy",
+   "time2": "magic",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/Europe",
+   "tier": "B",
+   "inicio_utc": "2026-12-14T18:35:00Z",
+   "time1": "nemesis",
+   "time2": "ic academy",
    "bo": 3,
    "mapas_jogados": 0
   },
   {
    "pagina": "Epicbet Open/2",
    "tier": "C",
-   "inicio_utc": "2026-12-14T16:00:00Z",
+   "inicio_utc": "2026-12-14T18:40:00Z",
    "time1": "infurity",
-   "time2": "þór",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Epicbet Open/2",
-   "tier": "C",
-   "inicio_utc": "2026-12-14T16:00:00Z",
-   "time1": "komanda",
-   "time2": "leo",
+   "time2": "komanda",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -191,30 +83,39 @@
    "mapas_jogados": 0
   },
   {
-   "pagina": "IKIN/Masters/2026",
-   "tier": "C",
-   "inicio_utc": "2026-12-14T23:00:00Z",
-   "time1": "reclaim",
-   "time2": "ch gaming",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "IKIN/Masters/2026",
-   "tier": "C",
-   "inicio_utc": "2026-12-15T02:00:00Z",
-   "time1": "csg.cn",
-   "time2": "ease",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
    "pagina": "DraculaN/Season 8",
    "tier": "B",
    "inicio_utc": "2026-12-15T10:00:00Z",
    "time1": "bbl",
    "time2": "aimclub academy",
    "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/Asia-Pacific",
+   "tier": "B",
+   "inicio_utc": "2026-12-15T10:00:00Z",
+   "time1": "gz",
+   "time2": "ex-alter ego",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/Asia-Pacific",
+   "tier": "B",
+   "inicio_utc": "2026-12-15T10:00:00Z",
+   "time1": "nexvoid",
+   "time2": "avengers.cn",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/Asia-Pacific",
+   "tier": "B",
+   "inicio_utc": "2026-12-15T10:00:00Z",
+   "time1": "marknlarry",
+   "time2": "tyloo",
+   "bo": 3,
    "mapas_jogados": 0
   },
   {
@@ -236,6 +137,42 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "ESL/Challenger League/Season 52/Europe",
+   "tier": "B",
+   "inicio_utc": "2026-12-15T14:00:00Z",
+   "time1": "velqor",
+   "time2": "xmeta",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/Europe",
+   "tier": "B",
+   "inicio_utc": "2026-12-15T14:00:00Z",
+   "time1": "mnxt",
+   "time2": "fire flux",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/Europe",
+   "tier": "B",
+   "inicio_utc": "2026-12-15T14:00:00Z",
+   "time1": "sökerorg",
+   "time2": "noir verse",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/Europe",
+   "tier": "B",
+   "inicio_utc": "2026-12-15T14:00:00Z",
+   "time1": "spectre esports",
+   "time2": "young tigeres",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "DraculaN/Season 8",
    "tier": "B",
    "inicio_utc": "2026-12-15T15:15:00Z",
@@ -254,11 +191,137 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "Epicbet Open/2",
+   "tier": "C",
+   "inicio_utc": "2026-12-15T17:00:00Z",
+   "time1": "þór",
+   "time2": "leo",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "DraculaN/Season 8",
    "tier": "B",
    "inicio_utc": "2026-12-15T18:45:00Z",
    "time1": "lg",
    "time2": "infinite",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "IKIN/Masters/2026",
+   "tier": "C",
+   "inicio_utc": "2026-12-15T23:00:00Z",
+   "time1": "ch gaming",
+   "time2": "ease",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "IKIN/Masters/2026",
+   "tier": "C",
+   "inicio_utc": "2026-12-16T02:00:00Z",
+   "time1": "reclaim",
+   "time2": "csg.cn",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T09:00:00Z",
+   "time1": "wbt academy",
+   "time2": "next gaming (swedish team)",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T09:00:00Z",
+   "time1": "lazer cats",
+   "time2": "revenix",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T09:00:00Z",
+   "time1": "zotix",
+   "time2": "astral",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Svenska Cupen/2026",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T09:00:00Z",
+   "time1": "alliance",
+   "time2": "coinstep",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Svenska Cupen/2026",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T09:00:00Z",
+   "time1": "sokerorg",
+   "time2": "kappa bar",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T10:15:00Z",
+   "time1": "wbt academy",
+   "time2": "zotix",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T10:15:00Z",
+   "time1": "lazer cats",
+   "time2": "astral",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T10:15:00Z",
+   "time1": "revenix",
+   "time2": "next gaming (swedish team)",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T11:30:00Z",
+   "time1": "wbt academy",
+   "time2": "astral",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T11:30:00Z",
+   "time1": "lazer cats",
+   "time2": "next gaming (swedish team)",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T11:30:00Z",
+   "time1": "zotix",
+   "time2": "revenix",
    "bo": 1,
    "mapas_jogados": 0
   },
@@ -290,6 +353,78 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T12:45:00Z",
+   "time1": "wbt academy",
+   "time2": "revenix",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T12:45:00Z",
+   "time1": "lazer cats",
+   "time2": "zotix",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T12:45:00Z",
+   "time1": "astral",
+   "time2": "next gaming (swedish team)",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Svenska Cupen/2026",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T13:00:00Z",
+   "time1": "eyeballers",
+   "time2": "brandbergen shooters",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Svenska Cupen/2026",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T13:00:00Z",
+   "time1": "johnny speeds",
+   "time2": "lilmix",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T14:00:00Z",
+   "time1": "wbt academy",
+   "time2": "lazer cats",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T14:00:00Z",
+   "time1": "zotix",
+   "time2": "next gaming (swedish team)",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T14:00:00Z",
+   "time1": "astral",
+   "time2": "revenix",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "DraculaN/Season 8",
    "tier": "B",
    "inicio_utc": "2026-12-16T15:30:00Z",
@@ -317,6 +452,24 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T16:00:00Z",
+   "time1": "rbls",
+   "time2": "biga",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T16:00:00Z",
+   "time1": "famalicao",
+   "time2": "semperfi",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "Epicbet Open/2",
    "tier": "C",
    "inicio_utc": "2026-12-16T16:00:00Z",
@@ -331,6 +484,114 @@
    "inicio_utc": "2026-12-16T16:00:00Z",
    "time1": "masonic",
    "time2": "vasteras",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T17:15:00Z",
+   "time1": "rbls",
+   "time2": "semperfi",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T17:15:00Z",
+   "time1": "abt",
+   "time2": "biga",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T18:30:00Z",
+   "time1": "rbls",
+   "time2": "abt",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T18:30:00Z",
+   "time1": "famalicao",
+   "time2": "biga",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T19:45:00Z",
+   "time1": "famalicao",
+   "time2": "abt",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T19:45:00Z",
+   "time1": "biga",
+   "time2": "semperfi",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T21:00:00Z",
+   "time1": "rbls",
+   "time2": "famalicao",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Roman Imperium Cup/10",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T21:00:00Z",
+   "time1": "abt",
+   "time2": "semperfi",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/South America",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T22:00:00Z",
+   "time1": "dendele",
+   "time2": "turma do pagode",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/North America",
+   "tier": "B",
+   "inicio_utc": "2026-12-17T02:00:00Z",
+   "time1": "voca",
+   "time2": "chicken coop",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/South America",
+   "tier": "B",
+   "inicio_utc": "2026-12-17T22:00:00Z",
+   "time1": "barca esports",
+   "time2": "imp",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/North America",
+   "tier": "B",
+   "inicio_utc": "2026-12-18T02:00:00Z",
+   "time1": "marsborne",
+   "time2": "lag",
    "bo": 3,
    "mapas_jogados": 0
   }
