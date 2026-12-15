@@ -1,141 +1,6 @@
 {
- "lido_em": "2026-12-14T20:01:09Z",
+ "lido_em": "2026-12-15T15:42:45Z",
  "jogos": [
-  {
-   "pagina": "ESL/Challenger League/Season 52/Europe",
-   "tier": "B",
-   "inicio_utc": "2026-12-14T18:00:00Z",
-   "time1": "fnc",
-   "time2": "wraith pcific",
-   "bo": 3,
-   "mapas_jogados": 1
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/Europe",
-   "tier": "B",
-   "inicio_utc": "2026-12-14T18:00:00Z",
-   "time1": "basement boys",
-   "time2": "metizport",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/Europe",
-   "tier": "B",
-   "inicio_utc": "2026-12-14T18:00:00Z",
-   "time1": "wbt academy",
-   "time2": "magic",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/Europe",
-   "tier": "B",
-   "inicio_utc": "2026-12-14T18:35:00Z",
-   "time1": "nemesis",
-   "time2": "ic academy",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Epicbet Open/2",
-   "tier": "C",
-   "inicio_utc": "2026-12-14T18:40:00Z",
-   "time1": "infurity",
-   "time2": "komanda",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Contenders 12",
-   "tier": "C",
-   "inicio_utc": "2026-12-14T19:00:00Z",
-   "time1": "fortress",
-   "time2": "borealis",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Contenders 12",
-   "tier": "C",
-   "inicio_utc": "2026-12-14T19:00:00Z",
-   "time1": "rise.al",
-   "time2": "travamonaco",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Contenders 12",
-   "tier": "C",
-   "inicio_utc": "2026-12-14T21:45:00Z",
-   "time1": "yngods",
-   "time2": "1wing lab",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Contenders 12",
-   "tier": "C",
-   "inicio_utc": "2026-12-14T21:45:00Z",
-   "time1": "encelade",
-   "time2": "jouluposti2005",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "DraculaN/Season 8",
-   "tier": "B",
-   "inicio_utc": "2026-12-15T10:00:00Z",
-   "time1": "bbl",
-   "time2": "aimclub academy",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/Asia-Pacific",
-   "tier": "B",
-   "inicio_utc": "2026-12-15T10:00:00Z",
-   "time1": "gz",
-   "time2": "ex-alter ego",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/Asia-Pacific",
-   "tier": "B",
-   "inicio_utc": "2026-12-15T10:00:00Z",
-   "time1": "nexvoid",
-   "time2": "avengers.cn",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/Asia-Pacific",
-   "tier": "B",
-   "inicio_utc": "2026-12-15T10:00:00Z",
-   "time1": "marknlarry",
-   "time2": "tyloo",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "DraculaN/Season 8",
-   "tier": "B",
-   "inicio_utc": "2026-12-15T11:45:00Z",
-   "time1": "lg",
-   "time2": "monte",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "DraculaN/Season 8",
-   "tier": "B",
-   "inicio_utc": "2026-12-15T13:30:00Z",
-   "time1": "aimclub academy",
-   "time2": "wbt",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
   {
    "pagina": "ESL/Challenger League/Season 52/Europe",
    "tier": "B",
@@ -151,15 +16,6 @@
    "inicio_utc": "2026-12-15T14:00:00Z",
    "time1": "mnxt",
    "time2": "fire flux",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/Europe",
-   "tier": "B",
-   "inicio_utc": "2026-12-15T14:00:00Z",
-   "time1": "sökerorg",
-   "time2": "noir verse",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -200,30 +56,21 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "ESL/Challenger League/Season 52/Europe",
+   "tier": "B",
+   "inicio_utc": "2026-12-15T18:00:00Z",
+   "time1": "basement boys",
+   "time2": "sökerorg",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "DraculaN/Season 8",
    "tier": "B",
    "inicio_utc": "2026-12-15T18:45:00Z",
    "time1": "lg",
    "time2": "infinite",
    "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "IKIN/Masters/2026",
-   "tier": "C",
-   "inicio_utc": "2026-12-15T23:00:00Z",
-   "time1": "ch gaming",
-   "time2": "ease",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "IKIN/Masters/2026",
-   "tier": "C",
-   "inicio_utc": "2026-12-16T02:00:00Z",
-   "time1": "reclaim",
-   "time2": "csg.cn",
-   "bo": 3,
    "mapas_jogados": 0
   },
   {
@@ -268,6 +115,15 @@
    "inicio_utc": "2026-12-16T09:00:00Z",
    "time1": "sokerorg",
    "time2": "kappa bar",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/Asia-Pacific",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T10:00:00Z",
+   "time1": "lvg",
+   "time2": "ex-alter ego",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -425,6 +281,24 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "ESL/Challenger League/Season 52/Europe",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T14:00:00Z",
+   "time1": "fnc",
+   "time2": "metizport",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/Europe",
+   "tier": "B",
+   "inicio_utc": "2026-12-16T14:00:00Z",
+   "time1": "nemesis",
+   "time2": "magic",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "DraculaN/Season 8",
    "tier": "B",
    "inicio_utc": "2026-12-16T15:30:00Z",
@@ -569,11 +443,65 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "ESEA/Season 59/Finals/North America",
+   "tier": "C",
+   "inicio_utc": "2026-12-17T01:30:00Z",
+   "time1": "swole patrol",
+   "time2": "keep talking",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Finals/North America",
+   "tier": "C",
+   "inicio_utc": "2026-12-17T01:30:00Z",
+   "time1": "the esea clout tokens",
+   "time2": "the milkmen",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Finals/North America",
+   "tier": "C",
+   "inicio_utc": "2026-12-17T01:30:00Z",
+   "time1": "farmville",
+   "time2": "orbit esports",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Finals/North America",
+   "tier": "C",
+   "inicio_utc": "2026-12-17T01:30:00Z",
+   "time1": "crazy minecraft hangover",
+   "time2": "milk esports",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "ESL/Challenger League/Season 52/North America",
    "tier": "B",
    "inicio_utc": "2026-12-17T02:00:00Z",
    "time1": "voca",
    "time2": "chicken coop",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "IKIN/Masters/2026",
+   "tier": "C",
+   "inicio_utc": "2026-12-17T02:00:00Z",
+   "time1": "reclaim",
+   "time2": "ch gaming",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/Asia-Pacific",
+   "tier": "B",
+   "inicio_utc": "2026-12-17T10:00:00Z",
+   "time1": "nexvoid",
+   "time2": "tyloo",
    "bo": 3,
    "mapas_jogados": 0
   },

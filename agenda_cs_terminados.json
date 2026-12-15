@@ -1,119 +1,7 @@
 {
- "atualizado_em": "2026-12-14T20:01:10+00:00",
+ "atualizado_em": "2026-12-15T15:42:46+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "HEROIC",
-   "time_b": "Imperial Esports",
-   "inicio_utc": "2026-11-24T04:05:00+00:00",
-   "placar": "6-13",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "9z Team",
-   "time_b": "Lynn Vision Gaming",
-   "inicio_utc": "2026-11-24T04:05:00+00:00",
-   "placar": "11-13",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "Ninjas in Pyjamas",
-   "time_b": "M80",
-   "inicio_utc": "2026-11-24T05:05:00+00:00",
-   "placar": "13-10",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "100 Thieves",
-   "time_b": "Chinggis Warriors",
-   "inicio_utc": "2026-11-24T05:25:00+00:00",
-   "placar": "13-6",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "Team Liquid",
-   "time_b": "GOSH",
-   "inicio_utc": "2026-11-24T06:10:00+00:00",
-   "placar": "13-1",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "PVISION",
-   "time_b": "DENDELE CS",
-   "inicio_utc": "2026-11-24T06:25:00+00:00",
-   "placar": "13-3",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "FaZe Clan",
-   "time_b": "Wildcard",
-   "inicio_utc": "2026-11-24T07:00:00+00:00",
-   "placar": "9-13",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "Eternal Fire",
-   "time_b": "FlyQuest",
-   "inicio_utc": "2026-11-24T07:20:00+00:00",
-   "placar": "7-13",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "HEROIC",
-   "time_b": "Chinggis Warriors",
-   "inicio_utc": "2026-11-24T08:45:00+00:00",
-   "placar": "13-3",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "Ninjas in Pyjamas",
-   "time_b": "Lynn Vision Gaming",
-   "inicio_utc": "2026-11-24T08:45:00+00:00",
-   "placar": "13-10",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "9z Team",
-   "time_b": "M80",
-   "inicio_utc": "2026-11-24T09:40:00+00:00",
-   "placar": "8-13",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "100 Thieves",
-   "time_b": "Imperial Esports",
-   "inicio_utc": "2026-11-24T09:50:00+00:00",
-   "placar": "11-13",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "Eternal Fire",
-   "time_b": "DENDELE CS",
-   "inicio_utc": "2026-11-24T10:45:00+00:00",
-   "placar": "13-8",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "PVISION",
-   "time_b": "FlyQuest",
-   "inicio_utc": "2026-11-24T11:00:00+00:00",
-   "placar": "9-13",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "Team Liquid",
-   "time_b": "Wildcard",
-   "inicio_utc": "2026-11-24T11:55:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "FaZe Clan",
-   "time_b": "GOSH",
-   "inicio_utc": "2026-11-24T12:10:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
   {
    "time_a": "HEROIC",
    "time_b": "M80",
@@ -1291,6 +1179,38 @@
    "inicio_utc": "2026-12-14T14:00:00+00:00",
    "placar": "0-2",
    "torneio": "ECL Season 52: Europe",
+   "leitor": 2
+  },
+  {
+   "time_a": "Fnatic",
+   "time_b": "WRAITH PCIFIC",
+   "inicio_utc": "2026-12-14T18:00:00+00:00",
+   "placar": "2-1",
+   "torneio": "ECL Season 52: Europe",
+   "leitor": 2
+  },
+  {
+   "time_a": "WhiteBIT Academy",
+   "time_b": "Magic",
+   "inicio_utc": "2026-12-14T18:00:00+00:00",
+   "placar": "1-2",
+   "torneio": "ECL Season 52: Europe",
+   "leitor": 2
+  },
+  {
+   "time_a": "Team Nemesis",
+   "time_b": "IC Academy",
+   "inicio_utc": "2026-12-14T18:35:00+00:00",
+   "placar": "2-0",
+   "torneio": "ECL Season 52: Europe",
+   "leitor": 2
+  },
+  {
+   "time_a": "MARKnLARRY",
+   "time_b": "TYLOO",
+   "inicio_utc": "2026-12-15T10:00:00+00:00",
+   "placar": "0-2",
+   "torneio": "ECL Season 52: Asia-Pacific",
    "leitor": 2
   }
  ]

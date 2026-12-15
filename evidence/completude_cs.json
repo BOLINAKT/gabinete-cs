@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-14T20:01:10+00:00",
+ "quando": "2026-12-15T15:42:46+00:00",
  "fonte": "Liquipedia:Matches",
  "janela_dias": 21,
  "prazo_horas": 8,
- "series_conferidas": 171,
+ "series_conferidas": 159,
  "faltando": [
   {
    "inicio": "2026-11-30T11:00:00+00:00",
@@ -20,14 +20,6 @@
    "liga": "ECL Season 52: AS Cup #4",
    "placar": "",
    "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"
-  },
-  {
-   "inicio": "2026-12-14T11:30:00+00:00",
-   "a": "Prestige Esport",
-   "b": "Natus Vincere Junior",
-   "liga": "EU Pro League Series 11",
-   "placar": "0-2",
-   "motivo": "não está na base (torneio fora da coleta ou nome do time diferente)"
   }
  ]
 }
