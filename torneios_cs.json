@@ -4521,6 +4521,12 @@
 "pendente": false,
 "tier": "S"
 },
+"BLAST/Open/2026/Porto/North America": {
+"fim": "2026-07-11",
+"inicio": "2026-07-09",
+"pendente": true,
+"tier": "B"
+},
 "BLAST/Open/2026/Rotterdam": {
 "fim": "2026-03-29",
 "inicio": "2026-03-18",
@@ -4555,6 +4561,11 @@
 "BLAST/Open/2027/Summer": {
 "fim": "2027-05-23",
 "inicio": "2027-05-10",
+"tier": "S"
+},
+"BLAST/Open/2027/USA": {
+"fim": "2027-09-12",
+"inicio": "2027-09-03",
 "tier": "S"
 },
 "BLAST/Open/2027/Ulaanbaatar": {
@@ -69546,6 +69557,64 @@
 "RLG/RES/Showdown/2027/Winter/South America/Qualifier/2": {
 "fim": "2026-11-23",
 "inicio": "2026-11-23",
+"tier": "C"
+},
+"RLG/RES/Showdown/4/Europe": {
+"fim": "2026-07-11",
+"inicio": "2026-07-09",
+"pendente": true,
+"tier": "B"
+},
+"RLG/RES/Showdown/4/South America": {
+"fim": "2026-07-11",
+"inicio": "2026-07-09",
+"pendente": true,
+"tier": "B"
+},
+"RLG/RES/Showdown/5/Europe": {
+"fim": "2027-01-03",
+"inicio": "2027-01-01",
+"tier": "B"
+},
+"RLG/RES/Showdown/5/Europe/Adria": {
+"fim": "2026-11-22",
+"inicio": "2026-11-22",
+"pendente": true,
+"tier": "C"
+},
+"RLG/RES/Showdown/5/Europe/Eastern Europe": {
+"fim": "2026-11-22",
+"inicio": "2026-11-22",
+"pendente": true,
+"tier": "C"
+},
+"RLG/RES/Showdown/5/Europe/Nordics": {
+"fim": "2026-11-22",
+"inicio": "2026-11-22",
+"pendente": true,
+"tier": "C"
+},
+"RLG/RES/Showdown/5/Europe/Western Europe": {
+"fim": "2026-11-22",
+"inicio": "2026-11-22",
+"pendente": true,
+"tier": "C"
+},
+"RLG/RES/Showdown/5/South America": {
+"fim": "2027-01-03",
+"inicio": "2027-01-01",
+"tier": "B"
+},
+"RLG/RES/Showdown/5/South America/Qualifier/1": {
+"fim": "2026-11-22",
+"inicio": "2026-11-22",
+"pendente": true,
+"tier": "C"
+},
+"RLG/RES/Showdown/5/South America/Qualifier/2": {
+"fim": "2026-11-23",
+"inicio": "2026-11-23",
+"pendente": true,
 "tier": "C"
 },
 "RLG/RES/Western European Masters/2024/Spring": {

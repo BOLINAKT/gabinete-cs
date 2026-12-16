@@ -1,21 +1,7 @@
 {
- "atualizado_em": "2026-12-16T08:51:43+00:00",
+ "atualizado_em": "2026-12-16T19:41:13+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "GOSH",
-   "time_b": "Chinggis Warriors",
-   "inicio_utc": "2026-11-25T10:00:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "Ninjas in Pyjamas",
-   "time_b": "Team Liquid",
-   "inicio_utc": "2026-11-25T11:00:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
   {
    "time_a": "HEROIC",
    "time_b": "FaZe Clan",
@@ -1181,10 +1167,114 @@
   },
   {
    "time_a": "FlyQuest",
+   "time_b": "Oasis Gaming",
+   "inicio_utc": "2026-12-16T04:20:00+00:00",
+   "placar": "13-3",
+   "torneio": "eXTREMESLAND 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "FlyQuest",
    "time_b": "100RA",
    "inicio_utc": "2026-12-16T06:00:00+00:00",
    "placar": "13-8",
    "torneio": "eXTREMESLAND 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "FlyQuest",
+   "time_b": "100RA",
+   "inicio_utc": "2026-12-16T07:35:00+00:00",
+   "placar": "13-8",
+   "torneio": "eXTREMESLAND 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Alliance",
+   "time_b": "Coinstep United",
+   "inicio_utc": "2026-12-16T09:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "Svenska Cupen 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Lynn Vision Gaming",
+   "time_b": "Ex-Alter Ego",
+   "inicio_utc": "2026-12-16T10:00:00+00:00",
+   "placar": "0-2",
+   "torneio": "ECL Season 52: Asia-Pacific",
+   "leitor": 2
+  },
+  {
+   "time_a": "HOTU",
+   "time_b": "9INE",
+   "inicio_utc": "2026-12-16T12:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "HEROIC",
+   "time_b": "PURE",
+   "inicio_utc": "2026-12-16T12:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "IC Esports",
+   "time_b": "ILLYRIANS",
+   "inicio_utc": "2026-12-16T12:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "EYEBALLERS",
+   "time_b": "BRB SHOOTERS",
+   "inicio_utc": "2026-12-16T13:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "Svenska Cupen 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Fnatic",
+   "time_b": "Metizport",
+   "inicio_utc": "2026-12-16T14:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "ECL Season 52: Europe",
+   "leitor": 2
+  },
+  {
+   "time_a": "Team Nemesis",
+   "time_b": "Magic",
+   "inicio_utc": "2026-12-16T14:00:00+00:00",
+   "placar": "1-2",
+   "torneio": "ECL Season 52: Europe",
+   "leitor": 2
+  },
+  {
+   "time_a": "Eternal Fire",
+   "time_b": "WOPA Esport",
+   "inicio_utc": "2026-12-16T15:30:00+00:00",
+   "placar": "0-2",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "B8",
+   "time_b": "Hype Tech",
+   "inicio_utc": "2026-12-16T15:30:00+00:00",
+   "placar": "2-1",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "Alliance",
+   "time_b": "Kappa Bar",
+   "inicio_utc": "2026-12-16T16:00:00+00:00",
+   "placar": "2-1",
+   "torneio": "Svenska Cupen 2026",
    "leitor": 2
   }
  ]
