@@ -1,7 +1,7 @@
 {
- "quando": "2026-12-17T01:26:01+00:00",
- "resultado": "failure",
- "rodada": "https://github.com/BOLINAKT/gabinete-cs/actions/runs/49948462882",
- "motivo": "um passo do robo falhou antes de gravar (ver a rodada)",
- "ultimo_sucesso": "2026-12-16T09:46:36+00:00"
+ "quando": "2026-12-17T01:50:28+00:00",
+ "resultado": "success",
+ "rodada": "https://github.com/BOLINAKT/gabinete-cs/actions/runs/49952340865",
+ "motivo": "",
+ "ultimo_sucesso": "2026-12-17T01:50:28+00:00"
 }
