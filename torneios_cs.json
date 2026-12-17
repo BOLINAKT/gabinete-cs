@@ -4524,7 +4524,7 @@
 "BLAST/Open/2026/Porto/North America": {
 "fim": "2026-07-11",
 "inicio": "2026-07-09",
-"pendente": true,
+"pendente": false,
 "tier": "B"
 },
 "BLAST/Open/2026/Rotterdam": {
@@ -69562,13 +69562,13 @@
 "RLG/RES/Showdown/4/Europe": {
 "fim": "2026-07-11",
 "inicio": "2026-07-09",
-"pendente": true,
+"pendente": false,
 "tier": "B"
 },
 "RLG/RES/Showdown/4/South America": {
 "fim": "2026-07-11",
 "inicio": "2026-07-09",
-"pendente": true,
+"pendente": false,
 "tier": "B"
 },
 "RLG/RES/Showdown/5/Europe": {
@@ -69579,25 +69579,25 @@
 "RLG/RES/Showdown/5/Europe/Adria": {
 "fim": "2026-11-22",
 "inicio": "2026-11-22",
-"pendente": true,
+"pendente": false,
 "tier": "C"
 },
 "RLG/RES/Showdown/5/Europe/Eastern Europe": {
 "fim": "2026-11-22",
 "inicio": "2026-11-22",
-"pendente": true,
+"pendente": false,
 "tier": "C"
 },
 "RLG/RES/Showdown/5/Europe/Nordics": {
 "fim": "2026-11-22",
 "inicio": "2026-11-22",
-"pendente": true,
+"pendente": false,
 "tier": "C"
 },
 "RLG/RES/Showdown/5/Europe/Western Europe": {
 "fim": "2026-11-22",
 "inicio": "2026-11-22",
-"pendente": true,
+"pendente": false,
 "tier": "C"
 },
 "RLG/RES/Showdown/5/South America": {
@@ -69608,13 +69608,13 @@
 "RLG/RES/Showdown/5/South America/Qualifier/1": {
 "fim": "2026-11-22",
 "inicio": "2026-11-22",
-"pendente": true,
+"pendente": false,
 "tier": "C"
 },
 "RLG/RES/Showdown/5/South America/Qualifier/2": {
 "fim": "2026-11-23",
 "inicio": "2026-11-23",
-"pendente": true,
+"pendente": false,
 "tier": "C"
 },
 "RLG/RES/Western European Masters/2024/Spring": {
