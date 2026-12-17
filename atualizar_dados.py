@@ -400,6 +400,7 @@ def _elencos(cli, times: set, hoje: date) -> int:
 
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8")
+    lq.ESPERAS_REDE_S = (15, 60, 180)   # rede que pisca nao derruba a coleta (16/12/2026)
     ap = argparse.ArgumentParser()
     ap.add_argument("--orcamento", type=int, default=80)
     ap.add_argument("--hoje", default=None)

@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import gzip
 import hashlib
+import http.client
 import json
 import time
 import urllib.error
@@ -42,6 +43,10 @@ PAUSA_MAX_S = 24 * 3600
 # motivo do 429 -- erro nosso. Agora o ritmo depende do tipo de chamada.
 PESADAS = {"parse", "expandtemplates"}
 INTERVALO_PESADA_S = 31.0
+# REDE CAIU (16/12/2026): "Network is unreachable" por um instante no GitHub derrubou a coleta inteira e perdeu
+# 8 min de leitura. O robo liga a nova tentativa (atualizar_dados.py); no app fica vazio, para a tela nao travar.
+# So erro de CONEXAO: resposta do site (429, 5xx) nunca e repetida aqui.
+ESPERAS_REDE_S: tuple = ()
 
 
 class Pausado(RuntimeError):
@@ -72,6 +77,21 @@ def do_cache(**params):
     return json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else None
 
 
+def _abrir(req) -> tuple:
+    """(corpo, Content-Encoding). Conexao que falha e tentada de novo conforme ESPERAS_REDE_S."""
+    for espera in (*ESPERAS_REDE_S, None):
+        try:
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return r.read(), r.headers.get("Content-Encoding")
+        except urllib.error.HTTPError:
+            raise
+        except (OSError, http.client.HTTPException) as e:   # URLError, timeout e conexao cortada
+            if espera is None:
+                raise
+            print(f"[liquipedia] rede falhou ({e}); nova tentativa em {espera} s", flush=True)
+            time.sleep(espera)
+
+
 def chamar(fresco: bool = False, **params) -> dict:
     """Uma chamada a API, com cache em disco e ritmo garantido.
 
@@ -94,7 +114,7 @@ def chamar(fresco: bool = False, **params) -> dict:
     url = API + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "gzip"})
     try:
-        r = urllib.request.urlopen(req, timeout=40)
+        corpo, codificacao = _abrir(req)
     except urllib.error.HTTPError as e:
         _ultima[0] = time.monotonic()
         if e.code == 429:
@@ -112,10 +132,8 @@ def chamar(fresco: bool = False, **params) -> dict:
             BLOQUEIO.write_text(f"{time.time() + pausa} {pausa}", encoding="utf-8")
             raise Pausado(f"Liquipedia respondeu 429: pausa de {pausa / 60:.0f} min") from e
         raise
-    with r:
-        corpo = r.read()
-        if r.headers.get("Content-Encoding") == "gzip":
-            corpo = gzip.decompress(corpo)
+    if codificacao == "gzip":
+        corpo = gzip.decompress(corpo)
     _ultima[0] = time.monotonic()
     dados = json.loads(corpo.decode("utf-8"))
     CACHE.mkdir(parents=True, exist_ok=True)
