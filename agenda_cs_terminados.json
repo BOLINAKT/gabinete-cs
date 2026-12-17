@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T19:41:13+00:00",
+ "atualizado_em": "2026-12-17T01:17:16+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -1275,6 +1275,54 @@
    "inicio_utc": "2026-12-16T16:00:00+00:00",
    "placar": "2-1",
    "torneio": "Svenska Cupen 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Team Nemesis",
+   "time_b": "Sökerorg",
+   "inicio_utc": "2026-12-16T18:35:00+00:00",
+   "placar": "1-2",
+   "torneio": "ECL Season 52: Europe",
+   "leitor": 2
+  },
+  {
+   "time_a": "IC Esports",
+   "time_b": "PURE",
+   "inicio_utc": "2026-12-16T19:00:00+00:00",
+   "placar": "2-1",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "WhiteBIT Team",
+   "time_b": "HOTU",
+   "inicio_utc": "2026-12-16T19:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "HEROIC",
+   "time_b": "ILLYRIANS",
+   "inicio_utc": "2026-12-16T19:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "EYEBALLERS",
+   "time_b": "Johnny Speeds",
+   "inicio_utc": "2026-12-16T19:00:00+00:00",
+   "placar": "1-2",
+   "torneio": "Svenska Cupen 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "DENDELE CS",
+   "time_b": "Turma do Pagode",
+   "inicio_utc": "2026-12-16T22:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "ECL Season 52: South America",
    "leitor": 2
   }
  ]
