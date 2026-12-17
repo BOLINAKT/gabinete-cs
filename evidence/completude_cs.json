@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-17T18:05:43+00:00",
+ "quando": "2026-12-17T22:29:28+00:00",
  "fonte": "Liquipedia:Matches",
  "janela_dias": 21,
  "prazo_horas": 8,
- "series_conferidas": 171,
+ "series_conferidas": 179,
  "faltando": [
   {
    "inicio": "2026-11-30T11:00:00+00:00",
@@ -36,6 +36,14 @@
    "liga": "eXTREMESLAND 2026",
    "placar": "13-3",
    "motivo": "não está na base (torneio fora da coleta ou nome do time diferente)"
+  },
+  {
+   "inicio": "2026-12-17T11:00:00+00:00",
+   "a": "M80",
+   "b": "ZOTIX",
+   "liga": "Roman Imperium Cup X",
+   "placar": "",
+   "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"
   }
  ]
 }

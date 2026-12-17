@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T18:05:43+00:00",
+ "atualizado_em": "2026-12-17T22:29:28+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -1322,6 +1322,70 @@
    "inicio_utc": "2026-12-17T14:00:00+00:00",
    "placar": "1-2",
    "torneio": "ECL Season 52: Europe",
+   "leitor": 2
+  },
+  {
+   "time_a": "PURE",
+   "time_b": "HOTU",
+   "inicio_utc": "2026-12-17T16:30:00+00:00",
+   "placar": "0-2",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "Eternal Fire",
+   "time_b": "Monte",
+   "inicio_utc": "2026-12-17T16:40:00+00:00",
+   "placar": "0-2",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "Lazer Cats",
+   "time_b": "SAW",
+   "inicio_utc": "2026-12-17T17:00:00+00:00",
+   "placar": "0-2",
+   "torneio": "Roman Imperium Cup X",
+   "leitor": 2
+  },
+  {
+   "time_a": "Fnatic",
+   "time_b": "Sökerorg",
+   "inicio_utc": "2026-12-17T18:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "ECL Season 52: Europe",
+   "leitor": 2
+  },
+  {
+   "time_a": "EYEBALLERS",
+   "time_b": "Lilmix",
+   "inicio_utc": "2026-12-17T18:00:00+00:00",
+   "placar": "2-1",
+   "torneio": "Svenska Cupen 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "IC Esports",
+   "time_b": "WhiteBIT Team",
+   "inicio_utc": "2026-12-17T19:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "ENVY",
+   "time_b": "B8",
+   "inicio_utc": "2026-12-17T19:00:00+00:00",
+   "placar": "1-2",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "HEROIC",
+   "time_b": "BBL Esports",
+   "inicio_utc": "2026-12-17T19:10:00+00:00",
+   "placar": "2-1",
+   "torneio": "DraculaN Season 8",
    "leitor": 2
   }
  ]
