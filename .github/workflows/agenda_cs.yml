@@ -22,6 +22,10 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          # 16/12/2026: quem espera na fila do grupo dados-cs2 baixava o commit de quando foi DISPARADO, sem o que o
+          # outro robo acabou de gravar -> conflito no mapas_cs.csv e coleta perdida (12, 13 e 16/12). Sempre a ponta.
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
