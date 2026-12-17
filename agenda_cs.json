@@ -1,51 +1,6 @@
 {
- "lido_em": "2026-12-17T01:58:17Z",
+ "lido_em": "2026-12-17T10:30:04Z",
  "jogos": [
-  {
-   "pagina": "ESEA/Season 59/Finals/North America",
-   "tier": "C",
-   "inicio_utc": "2026-12-17T01:30:00Z",
-   "time1": "swole patrol",
-   "time2": "keep talking",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/North America",
-   "tier": "C",
-   "inicio_utc": "2026-12-17T01:30:00Z",
-   "time1": "farmville",
-   "time2": "orbit esports",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/North America",
-   "tier": "C",
-   "inicio_utc": "2026-12-17T01:30:00Z",
-   "time1": "crazy minecraft hangover",
-   "time2": "milk esports",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/North America",
-   "tier": "B",
-   "inicio_utc": "2026-12-17T02:00:00Z",
-   "time1": "voca",
-   "time2": "chicken coop",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/North America",
-   "tier": "C",
-   "inicio_utc": "2026-12-17T03:00:00Z",
-   "time1": "the esea clout tokens",
-   "time2": "the milkmen",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
   {
    "pagina": "Svenska Cupen/2026",
    "tier": "B",
@@ -53,7 +8,7 @@
    "time1": "coinstep",
    "time2": "sokerorg",
    "bo": 3,
-   "mapas_jogados": 0
+   "mapas_jogados": 1
   },
   {
    "pagina": "ESL/Challenger League/Season 52/Asia-Pacific",
@@ -65,75 +20,12 @@
    "mapas_jogados": 0
   },
   {
-   "pagina": "IESF/World Esports Championship/2026/Female",
-   "tier": "B",
-   "inicio_utc": "2026-12-17T10:00:00Z",
-   "time1": "team indonesia (female team)",
-   "time2": "team morocco (female team)",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "IESF/World Esports Championship/2026/Female",
-   "tier": "B",
-   "inicio_utc": "2026-12-17T10:00:00Z",
-   "time1": "team france (female team)",
-   "time2": "team usa (female team)",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "IESF/World Esports Championship/2026/Female",
-   "tier": "B",
-   "inicio_utc": "2026-12-17T10:00:00Z",
-   "time1": "team portugal (female team)",
-   "time2": "team hong kong (female team)",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Roman Imperium Cup/10",
-   "tier": "B",
-   "inicio_utc": "2026-12-17T11:00:00Z",
-   "time1": "m80",
-   "time2": "zotix",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
    "pagina": "Roman Imperium Cup/10",
    "tier": "B",
    "inicio_utc": "2026-12-17T11:00:00Z",
    "time1": "abt",
    "time2": "saw",
    "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "IESF/World Esports Championship/2026/Female",
-   "tier": "B",
-   "inicio_utc": "2026-12-17T11:30:00Z",
-   "time1": "team poland (female team)",
-   "time2": "team south africa (female team)",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "IESF/World Esports Championship/2026/Female",
-   "tier": "B",
-   "inicio_utc": "2026-12-17T11:30:00Z",
-   "time1": "team netherlands (female team)",
-   "time2": "brazil.mibr fe",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "IESF/World Esports Championship/2026/Female",
-   "tier": "B",
-   "inicio_utc": "2026-12-17T11:30:00Z",
-   "time1": "team kyrgyzstan (female team)",
-   "time2": "team australia (female team)",
-   "bo": 1,
    "mapas_jogados": 0
   },
   {
@@ -182,33 +74,6 @@
    "mapas_jogados": 0
   },
   {
-   "pagina": "IESF/World Esports Championship/2026",
-   "tier": "B",
-   "inicio_utc": "2026-12-17T13:00:00Z",
-   "time1": "indonesia",
-   "time2": "usa",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "IESF/World Esports Championship/2026",
-   "tier": "B",
-   "inicio_utc": "2026-12-17T13:00:00Z",
-   "time1": "iraq",
-   "time2": "egypt",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "IESF/World Esports Championship/2026",
-   "tier": "B",
-   "inicio_utc": "2026-12-17T13:00:00Z",
-   "time1": "lithuania",
-   "time2": "kazakhstan.omega",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
    "pagina": "ESL/Challenger League/Season 52/Europe",
    "tier": "B",
    "inicio_utc": "2026-12-17T14:00:00Z",
@@ -224,33 +89,6 @@
    "time1": "ic academy",
    "time2": "sökerorg",
    "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "IESF/World Esports Championship/2026",
-   "tier": "B",
-   "inicio_utc": "2026-12-17T14:30:00Z",
-   "time1": "romania",
-   "time2": "argentina",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "IESF/World Esports Championship/2026",
-   "tier": "B",
-   "inicio_utc": "2026-12-17T14:30:00Z",
-   "time1": "australia",
-   "time2": "south africa.kitsune",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "IESF/World Esports Championship/2026",
-   "tier": "B",
-   "inicio_utc": "2026-12-17T14:30:00Z",
-   "time1": "mongolia",
-   "time2": "iran.oxingame",
-   "bo": 1,
    "mapas_jogados": 0
   },
   {
@@ -290,21 +128,30 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "IESF/World Esports Championship/2026/Female",
+   "tier": "B",
+   "inicio_utc": "2026-12-17T16:00:00Z",
+   "time1": "team usa (female team)",
+   "time2": "team kyrgyzstan (female team)",
+   "bo": 3,
+   "mapas_jogados": 1
+  },
+  {
+   "pagina": "IESF/World Esports Championship/2026/Female",
+   "tier": "B",
+   "inicio_utc": "2026-12-17T16:00:00Z",
+   "time1": "brazil.mibr fe",
+   "time2": "team portugal (female team)",
+   "bo": 3,
+   "mapas_jogados": 1
+  },
+  {
    "pagina": "Epicbet Open/2",
    "tier": "C",
    "inicio_utc": "2026-12-17T17:00:00Z",
    "time1": "kuusamo",
    "time2": "vasteras",
    "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "EXTREMESLAND/2026",
-   "tier": "A",
-   "inicio_utc": "2026-12-17T18:00:00Z",
-   "time1": "6yubojlbl",
-   "time2": "maestro.kr",
-   "bo": 1,
    "mapas_jogados": 0
   },
   {
@@ -344,15 +191,6 @@
    "mapas_jogados": 0
   },
   {
-   "pagina": "EXTREMESLAND/2026",
-   "tier": "A",
-   "inicio_utc": "2026-12-17T19:00:00Z",
-   "time1": "nora gaming",
-   "time2": "stallions",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
    "pagina": "DraculaN/Season 8",
    "tier": "B",
    "inicio_utc": "2026-12-17T19:00:00Z",
@@ -371,11 +209,110 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "IESF/World Esports Championship/2026/Female",
+   "tier": "B",
+   "inicio_utc": "2026-12-17T19:00:00Z",
+   "time1": "team france (female team)",
+   "time2": "team netherlands (female team)",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "IESF/World Esports Championship/2026/Female",
+   "tier": "B",
+   "inicio_utc": "2026-12-17T19:00:00Z",
+   "time1": "team poland (female team)",
+   "time2": "team indonesia (female team)",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CCT/2026/Europe/Contenders 12",
+   "tier": "C",
+   "inicio_utc": "2026-12-17T19:00:00Z",
+   "time1": "jouluposti2005",
+   "time2": "1wing lab",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CCT/2026/Europe/Contenders 12",
+   "tier": "C",
+   "inicio_utc": "2026-12-17T19:00:00Z",
+   "time1": "travamonaco",
+   "time2": "boysband",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CCT/2026/Europe/Contenders 12",
+   "tier": "C",
+   "inicio_utc": "2026-12-17T21:45:00Z",
+   "time1": "young27",
+   "time2": "trafficpills",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CCT/2026/Europe/Contenders 12",
+   "tier": "C",
+   "inicio_utc": "2026-12-17T21:45:00Z",
+   "time1": "yngods",
+   "time2": "encelade",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "ESL/Challenger League/Season 52/South America",
    "tier": "B",
    "inicio_utc": "2026-12-17T22:00:00Z",
    "time1": "barca esports",
    "time2": "imp",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "EXTREMESLAND/2026",
+   "tier": "A",
+   "inicio_utc": "2026-12-18T00:20:00Z",
+   "time1": "stallions",
+   "time2": "nora gaming",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Finals/North America",
+   "tier": "C",
+   "inicio_utc": "2026-12-18T01:30:00Z",
+   "time1": "flow state",
+   "time2": "swole patrol",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Finals/North America",
+   "tier": "C",
+   "inicio_utc": "2026-12-18T01:30:00Z",
+   "time1": "feet67",
+   "time2": "the milkmen",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Finals/North America",
+   "tier": "C",
+   "inicio_utc": "2026-12-18T01:30:00Z",
+   "time1": "sedated",
+   "time2": "farmville",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Finals/North America",
+   "tier": "C",
+   "inicio_utc": "2026-12-18T01:30:00Z",
+   "time1": "kairo",
+   "time2": "milk esports",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -449,6 +386,33 @@
    "time1": "iran.oxingame",
    "time2": "australia",
    "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Epicbet Open/2",
+   "tier": "C",
+   "inicio_utc": "2026-12-18T19:00:00Z",
+   "time1": "masonic",
+   "time2": "komanda",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CCT/2026/Europe/Contenders 12",
+   "tier": "C",
+   "inicio_utc": "2026-12-18T21:45:00Z",
+   "time1": "dnk",
+   "time2": "fortress",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CCT/2026/Europe/Contenders 12",
+   "tier": "C",
+   "inicio_utc": "2026-12-18T21:45:00Z",
+   "time1": "poohank",
+   "time2": "haze.ru",
+   "bo": 3,
    "mapas_jogados": 0
   },
   {
