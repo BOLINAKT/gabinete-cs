@@ -1,28 +1,7 @@
 {
- "atualizado_em": "2026-12-18T05:53:43+00:00",
+ "atualizado_em": "2026-12-18T13:20:52+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "Lynn Vision Gaming",
-   "time_b": "HEROIC",
-   "inicio_utc": "2026-11-27T06:00:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "Imperial Esports",
-   "time_b": "Wildcard",
-   "inicio_utc": "2026-11-27T08:30:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "M80",
-   "time_b": "100 Thieves",
-   "inicio_utc": "2026-11-27T12:00:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
   {
    "time_a": "FUT Esports",
    "time_b": "FlyQuest",
@@ -1394,6 +1373,54 @@
    "inicio_utc": "2026-12-17T22:00:00+00:00",
    "placar": "2-0",
    "torneio": "ECL Season 52: South America",
+   "leitor": 2
+  },
+  {
+   "time_a": "FlyQuest",
+   "time_b": "Stallions",
+   "inicio_utc": "2026-12-18T04:00:00+00:00",
+   "placar": "13-4",
+   "torneio": "eXTREMESLAND 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Chinggis Warriors",
+   "time_b": "TYLOO",
+   "inicio_utc": "2026-12-18T05:20:00+00:00",
+   "placar": "6-13",
+   "torneio": "eXTREMESLAND 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "FlyQuest",
+   "time_b": "TYLOO",
+   "inicio_utc": "2026-12-18T06:50:00+00:00",
+   "placar": "5-13",
+   "torneio": "eXTREMESLAND 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Acend",
+   "time_b": "Natus Vincere Junior",
+   "inicio_utc": "2026-12-18T09:00:00+00:00",
+   "placar": "0-2",
+   "torneio": "EU Pro League Series 11",
+   "leitor": 2
+  },
+  {
+   "time_a": "FlyQuest",
+   "time_b": "Chinggis Warriors",
+   "inicio_utc": "2026-12-18T10:15:00+00:00",
+   "placar": "2-0",
+   "torneio": "eXTREMESLAND 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "M80",
+   "time_b": "BIG Academy",
+   "inicio_utc": "2026-12-18T11:00:00+00:00",
+   "placar": "",
+   "torneio": "Roman Imperium Cup X",
    "leitor": 2
   }
  ]
