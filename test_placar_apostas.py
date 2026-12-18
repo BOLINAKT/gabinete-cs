@@ -48,5 +48,44 @@ class TestGanhou(unittest.TestCase):
         self.assertEqual(pa.resumo([])["todas"], {"n": 0})
 
 
+class TestFechamentoDaPinnacle(unittest.TestCase):
+    """18/12/2026: a odd pega x a Pinnacle justa na ultima leitura antes do inicio."""
+    PART = [{"id": 9, "casa": "Vitality", "fora": "FURIA", "inicio_utc": "2026-12-01T18:00:00Z"}]
+
+    def _l(self, lido, tipo, per, lado, odd, pts=None):
+        return {"lido_em": lido, "jogo": 9, "matchup": 9, "tipo": tipo, "periodo": per, "alternativa": False,
+                "lado": lado, "pontos": pts, "odd": odd}
+
+    def _linhas(self):
+        return [self._l("2026-12-01T12:00:00+00:00", "moneyline", 0, "home", 1.5),
+                self._l("2026-12-01T12:00:00+00:00", "moneyline", 0, "away", 2.8),
+                self._l("2026-12-01T17:00:00+00:00", "moneyline", 0, "home", 1.4),   # a do fechamento
+                self._l("2026-12-01T17:00:00+00:00", "moneyline", 0, "away", 3.1),
+                self._l("2026-12-01T19:00:00+00:00", "moneyline", 0, "home", 5.0),   # depois do inicio
+                self._l("2026-12-01T19:00:00+00:00", "moneyline", 0, "away", 1.2),
+                self._l("2026-12-01T17:00:00+00:00", "spread", 0, "home", 2.1, -1.5),
+                self._l("2026-12-01T17:00:00+00:00", "spread", 0, "away", 1.8, 1.5)]
+
+    def test_vencedor_invertido_e_handicap(self):
+        r = {"jogo": "lp-x", "inicio_utc": "2026-12-01T18:00:00Z", "casa": "FURIA", "fora": "Team Vitality",
+             "odd": 3.3, "chave": {"tipo": "venc", "lado": "casa"}}
+        f = pa.fechamento(r, self.PART, lambda j: self._linhas())
+        p = (1 / 3.1) / (1 / 3.1 + 1 / 1.4)
+        self.assertAlmostEqual(f["p_fech"], round(p, 4))
+        self.assertGreater(f["clv_pct"], 0)
+        h = dict(r, odd=1.9, chave={"tipo": "hc_mapas", "lado": "casa", "linha": 1.5})   # FURIA +1,5 = away +1,5
+        self.assertAlmostEqual(pa.fechamento(h, self.PART, lambda j: self._linhas())["p_fech"],
+                               round((1 / 1.8) / (1 / 1.8 + 1 / 2.1), 4))
+
+    def test_sem_jogo_ou_sem_mercado(self):
+        r = {"jogo": "lp-x", "inicio_utc": "2026-12-01T18:00:00Z", "casa": "NAVI", "fora": "G2",
+             "odd": 2.0, "chave": {"tipo": "venc", "lado": "casa"}}
+        self.assertIsNone(pa.fechamento(r, self.PART, lambda j: self._linhas()))
+        r2 = dict(r, casa="Vitality", fora="FURIA", chave={"tipo": "tot_mapas", "lado": "over", "linha": 2.5})
+        self.assertIsNone(pa.fechamento(r2, self.PART, lambda j: self._linhas()))
+        self.assertEqual(pa.resumo_do_fechamento([]), {"n": 0})
+        self.assertEqual(pa.resumo_do_fechamento([{"clv_pct": 2.0}, {"clv_pct": -1.0}])["bateu"], 1)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -11,9 +11,10 @@ from __future__ import annotations
 
 import json
 import random
+import re
 import sys
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Mapping, Optional
 
 import pandas as pd
 
@@ -117,6 +118,131 @@ def placar(d: pd.DataFrame, regs: list) -> dict:
     return {"resumo": resumo(conf), "linhas": conf}
 
 
+# ---- O FECHAMENTO DA PINNACLE (18/12/2026) ------------------------------------------------------
+# Ele mandou o texto "The Quantitative Edge in Sports Pricing" e pediu para ver se faz sentido. O
+# lucro em dinheiro so aparece com milhares de apostas; "a odd pega bateu a Pinnacle justa no
+# fechamento" aparece com centenas. Medido em 18/12: comprar na Polymarket quando ela paga mais que
+# a Pinnacle justa bateu o fechamento em ~77% das vezes no CS (+3,7% a +4,2% em media).
+# Fechamento = a ULTIMA leitura do robo da Pinnacle (odds_cs2_historico.jsonl) antes do inicio.
+_ENFEITE = re.compile(r"\b(team|gaming|esports?|e-sports|club|clan|gg)\b", re.I)
+JANELA_H = 6.0
+LADOS = {"casa": "home", "fora": "away", "over": "over", "under": "under"}
+OPOSTO = {"home": "away", "away": "home", "over": "under", "under": "over"}
+
+
+def _k(n: Any) -> str:
+    return re.sub(r"[^a-z0-9]", "", _ENFEITE.sub(" ", str(n or "").lower()))
+
+
+def mesmo_time(a: Any, b: Any) -> bool:
+    ka, kb = _k(a), _k(b)
+    if not ka or not kb:
+        return False
+    curto, longo = sorted((ka, kb), key=len)
+    return ka == kb or (len(curto) >= 3 and (longo.startswith(curto) or longo.endswith(curto)))
+
+
+def _t(v: Any):
+    try:
+        t = pd.Timestamp(str(v).replace(" ", "T"))
+        return t.tz_localize("UTC") if t.tzinfo is None else t.tz_convert("UTC")
+    except (ValueError, TypeError):
+        return None
+
+
+def jogo_da_pinnacle(r: Mapping[str, Any], partidas: List[Mapping[str, Any]]):
+    """(partida da Pinnacle, invertido) da aposta. Pura."""
+    t0 = _t(r.get("inicio_utc"))
+    for p in partidas:
+        if isinstance(r.get("jogo"), int) and p.get("id") == r["jogo"]:
+            return p, False
+    for p in partidas:
+        t1 = _t(p.get("inicio_utc"))
+        if t0 is None or t1 is None or abs((t0 - t1).total_seconds()) > JANELA_H * 3600:
+            continue
+        nc = [r.get("casa"), r.get("time_casa")]
+        nf = [r.get("fora"), r.get("time_fora")]
+        c1 = any(mesmo_time(p.get("casa"), n) for n in nc) and any(mesmo_time(p.get("fora"), n) for n in nf)
+        c2 = any(mesmo_time(p.get("casa"), n) for n in nf) and any(mesmo_time(p.get("fora"), n) for n in nc)
+        if c1 != c2:
+            return p, c2
+    return None, False
+
+
+def _mercado(chave: Mapping[str, Any]):
+    """(tipo, periodo) da Pinnacle para a chave da aposta, ou None."""
+    t = chave.get("tipo")
+    return {"venc": ("moneyline", 0), "hc_mapas": ("spread", 0), "tot_mapas": ("total", 0)}.get(t) or (
+        ("spread", int(chave.get("mapa") or 0)) if t == "hc_rounds" and chave.get("mapa") else None)
+
+
+def fechamento(r: Mapping[str, Any], partidas: List[Mapping[str, Any]], linhas_do_jogo) -> Optional[Dict[str, Any]]:
+    """{p_fech, justa_fech, clv_pct} da aposta pela Pinnacle sem margem no fechamento, ou None. Pura."""
+    ch = r.get("chave") or {}
+    mk, lado = _mercado(ch), LADOS.get(str(ch.get("lado")))
+    odd = r.get("odd")
+    if mk is None or lado is None or not odd:
+        return None
+    p, inv = jogo_da_pinnacle(r, partidas)
+    if p is None:
+        return None
+    if inv and lado in ("home", "away"):
+        lado = OPOSTO[lado]
+    ini = _t(p.get("inicio_utc"))
+    L = None if ch.get("linha") is None else float(ch["linha"])
+    ult: Dict[tuple, tuple] = {}
+    for l in linhas_do_jogo(p.get("id")) or []:
+        if l.get("matchup") != l.get("jogo") or l.get("alternativa") is True and mk[0] == "moneyline":
+            continue
+        if (l.get("tipo"), l.get("periodo")) != mk or l.get("lado") not in OPOSTO:
+            continue
+        t = _t(l.get("lido_em"))
+        if t is None or (ini is not None and t >= ini):
+            continue
+        k = (l["lado"], None if l.get("pontos") is None else float(l["pontos"]))
+        if k not in ult or t >= ult[k][0]:
+            ult[k] = (t, float(l["odd"]))
+    if mk[0] == "moneyline":
+        a, b = ult.get((lado, None)), ult.get((OPOSTO[lado], None))
+    elif mk[0] == "spread":
+        a, b = ult.get((lado, L)), ult.get((OPOSTO[lado], -L if L is not None else None))
+    else:
+        a, b = ult.get((lado, L)), ult.get((OPOSTO[lado], L))
+    if not a or not b or a[1] <= 1 or b[1] <= 1:
+        return None
+    pj = (1 / a[1]) / (1 / a[1] + 1 / b[1])
+    return {"p_fech": round(pj, 4), "justa_fech": round(1 / pj, 2), "clv_pct": round((pj * float(odd) - 1) * 100, 1)}
+
+
+def historico_pinnacle(raiz: Path = RAIZ):
+    """(partidas, {jogo: [linhas]}) dos arquivos do robo da Pinnacle do CS."""
+    partidas, por_jogo = [], {}
+    for arq, alvo in (("odds_cs2_partidas.jsonl", "p"), ("odds_cs2_historico.jsonl", "h")):
+        try:
+            txt = (raiz / arq).read_text(encoding="utf-8")
+        except OSError:
+            continue
+        for t in txt.splitlines():
+            try:
+                x = json.loads(t)
+            except ValueError:
+                continue
+            if alvo == "p":
+                partidas.append(x)
+            else:
+                por_jogo.setdefault(x.get("jogo"), []).append(x)
+    return partidas, por_jogo
+
+
+def resumo_do_fechamento(ls: list) -> dict:
+    """Pura: {n, bateu, pct_bateu, media_pct} das apostas com clv_pct."""
+    v = [float(l["clv_pct"]) for l in ls if l.get("clv_pct") is not None]
+    if not v:
+        return {"n": 0}
+    b = sum(1 for x in v if x > 0)
+    return {"n": len(v), "bateu": b, "pct_bateu": round(100 * b / len(v)), "media_pct": round(sum(v) / len(v), 1)}
+
+
 def carregar() -> list:
     if not SAIDA.exists():
         return []
@@ -163,8 +289,20 @@ def main() -> int:
     if "--registrar" in sys.argv:
         return registrar()
     import base_elo as be
-    pl = placar(be.carregar(incluir_c=True), carregar())
+    regs = carregar()
+    pl = placar(be.carregar(incluir_c=True), regs)
     print(json.dumps(pl["resumo"], ensure_ascii=False, indent=1))
+    partidas, por_jogo = historico_pinnacle()
+    med = []
+    for r in ultimas(regs):
+        f = fechamento(r, partidas, lambda j: por_jogo.get(j, []))
+        if f:
+            med.append({**r, **f})
+    print("Contra o fechamento da Pinnacle (18/12/2026):")
+    print(json.dumps({"todas": resumo_do_fechamento(med),
+                      "justa_pinnacle": resumo_do_fechamento([m for m in med if m["fonte"] == "Pinnacle"]),
+                      "justa_modelo": resumo_do_fechamento([m for m in med if m["fonte"] == "modelo"])},
+                     ensure_ascii=False, indent=1))
     return 0
 
 
