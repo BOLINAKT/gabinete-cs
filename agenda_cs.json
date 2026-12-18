@@ -1,105 +1,6 @@
 {
- "lido_em": "2026-12-17T22:29:27Z",
+ "lido_em": "2026-12-18T05:53:42Z",
  "jogos": [
-  {
-   "pagina": "ESEA/Season 59/Finals/Europe",
-   "tier": "C",
-   "inicio_utc": "2026-12-17T18:30:00Z",
-   "time1": "trafficpills",
-   "time2": "aaa",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Contenders 12",
-   "tier": "C",
-   "inicio_utc": "2026-12-17T19:00:00Z",
-   "time1": "jouluposti2005",
-   "time2": "1wing lab",
-   "bo": 3,
-   "mapas_jogados": 2
-  },
-  {
-   "pagina": "CCT/2026/Europe/Contenders 12",
-   "tier": "C",
-   "inicio_utc": "2026-12-17T19:00:00Z",
-   "time1": "travamonaco",
-   "time2": "boysband",
-   "bo": 3,
-   "mapas_jogados": 2
-  },
-  {
-   "pagina": "Epicbet Open/2",
-   "tier": "C",
-   "inicio_utc": "2026-12-17T21:00:00Z",
-   "time1": "dusty",
-   "time2": "vasteras",
-   "bo": 3,
-   "mapas_jogados": 1
-  },
-  {
-   "pagina": "CCT/2026/Europe/Contenders 12",
-   "tier": "C",
-   "inicio_utc": "2026-12-17T21:45:00Z",
-   "time1": "young27",
-   "time2": "trafficpills",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Contenders 12",
-   "tier": "C",
-   "inicio_utc": "2026-12-17T21:45:00Z",
-   "time1": "yngods",
-   "time2": "encelade",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESL/Challenger League/Season 52/South America",
-   "tier": "B",
-   "inicio_utc": "2026-12-17T22:00:00Z",
-   "time1": "barca esports",
-   "time2": "imp",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/North America",
-   "tier": "C",
-   "inicio_utc": "2026-12-18T01:30:00Z",
-   "time1": "flow state",
-   "time2": "swole patrol",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/North America",
-   "tier": "C",
-   "inicio_utc": "2026-12-18T01:30:00Z",
-   "time1": "feet67",
-   "time2": "the milkmen",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/North America",
-   "tier": "C",
-   "inicio_utc": "2026-12-18T01:30:00Z",
-   "time1": "sedated",
-   "time2": "farmville",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/North America",
-   "tier": "C",
-   "inicio_utc": "2026-12-18T01:30:00Z",
-   "time1": "kairo",
-   "time2": "milk esports",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
   {
    "pagina": "ESL/Challenger League/Season 52/North America",
    "tier": "B",
@@ -122,28 +23,10 @@
    "pagina": "IESF/World Esports Championship/2026",
    "tier": "B",
    "inicio_utc": "2026-12-18T10:00:00Z",
-   "time1": "indonesia",
-   "time2": "egypt",
-   "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "IESF/World Esports Championship/2026",
-   "tier": "B",
-   "inicio_utc": "2026-12-18T10:00:00Z",
    "time1": "lithuania",
    "time2": "usa",
    "bo": 1,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "IESF/World Esports Championship/2026",
-   "tier": "B",
-   "inicio_utc": "2026-12-18T10:00:00Z",
-   "time1": "kazakhstan.omega",
-   "time2": "iraq",
-   "bo": 1,
-   "mapas_jogados": 0
+   "mapas_jogados": 1
   },
   {
    "pagina": "Roman Imperium Cup/10",
@@ -344,6 +227,15 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "CCT/2026/Europe/Contenders 12",
+   "tier": "C",
+   "inicio_utc": "2026-12-18T19:00:00Z",
+   "time1": "1wing lab",
+   "time2": "boysband",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "Svenska Cupen/2026",
    "tier": "B",
    "inicio_utc": "2026-12-18T19:30:00Z",
@@ -368,6 +260,15 @@
    "time1": "poohank",
    "time2": "haze.ru",
    "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESL/Challenger League/Season 52/South America",
+   "tier": "B",
+   "inicio_utc": "2026-12-18T22:00:00Z",
+   "time1": "dendele",
+   "time2": "barca esports",
+   "bo": 5,
    "mapas_jogados": 0
   },
   {

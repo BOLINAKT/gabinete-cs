@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T22:29:28+00:00",
+ "atualizado_em": "2026-12-18T05:53:43+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -1386,6 +1386,14 @@
    "inicio_utc": "2026-12-17T19:10:00+00:00",
    "placar": "2-1",
    "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "BARCA esports",
+   "time_b": "Imperial Esports",
+   "inicio_utc": "2026-12-17T22:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "ECL Season 52: South America",
    "leitor": 2
   }
  ]
