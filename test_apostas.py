@@ -33,6 +33,7 @@ class TestApostas(unittest.TestCase):
         a = next(x for x in ap.candidatos(j) if x["aposta"] == "A")   # A e o time_b da Polymarket: 0,61
         self.assertAlmostEqual(a["odd"], 1 / 0.61, places=6)
         self.assertEqual(a["fonte"], "modelo")
+        self.assertEqual(ap.melhores_nas_casas([a]), [])           # 18/12: justa do modelo nao entra na lista
         self.assertEqual(ap.candidatos(_jogo(poly={"p_a": 0.5, "p_b": 0.5, "spread": 0.5, "invertido": False})), [])
         absurdo = ap.candidatos(_jogo(p_pin=0.9, poly={"p_a": 0.5, "p_b": 0.5, "spread": 0.02, "invertido": False}))
         self.assertEqual(ap.melhores_nas_casas(absurdo), [])        # +76%: dado errado
@@ -47,7 +48,7 @@ class TestApostas(unittest.TestCase):
         c = ap.candidatos(com, stake=stake) + ap.candidatos(sem)
         m = ap.melhores_nas_casas(c)
         self.assertEqual([(x["casa"], x["fonte"]) for x in m],
-                         [("Polymarket", "Pinnacle"), ("Stake", "Pinnacle"), ("Polymarket", "modelo")])
+                         [("Polymarket", "Pinnacle"), ("Stake", "Pinnacle")])   # 18/12: sem as so-modelo
         ja = _jogo(poly={"p_a": 0.53, "p_b": 0.47, "spread": 0.04, "invertido": False}, ja_comecou=True)
         self.assertEqual(ap.melhores_nas_casas(ap.candidatos(ja)), [])
 

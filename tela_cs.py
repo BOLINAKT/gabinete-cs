@@ -297,8 +297,8 @@ def html_melhores_casas(lista, limite=25) -> str:
                 "★ " if x["destaque"] else "", escape(x["aposta"]), _odd(x["odd"]), escape(x["casa"]),
                 _odd(x["odd_justa"]), escape(x["fonte"]), escape(modelo), f"{x['valor']:+.1f}%".replace(".", ",")))
     return ('<div class="lista">' + cab + "".join(corpo) + '</div><div class="nota"><b>Justa</b>: a Pinnacle sem margem '
-            'quando ela tem o mercado (na medição o modelo não acrescentou nada a ela); sem Pinnacle, o modelo — essas '
-            'vêm depois, porque não têm régua. <b>★</b>: justa abaixo de 1,72. <b>Casa paga</b>: na Polymarket é a odd '
+            'quando ela tem o mercado; sem Pinnacle a aposta não entra (18/12: as do modelo perderam para o '
+            'fechamento da Pinnacle em 85% das vezes). <b>★</b>: justa abaixo de 1,72. <b>Casa paga</b>: na Polymarket é a odd '
             'de compra (meio do livro + meio spread). Valor acima de 20% fica de fora: quase sempre é dado errado.</div>')
 
 

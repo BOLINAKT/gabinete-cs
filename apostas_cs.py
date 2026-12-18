@@ -9,6 +9,11 @@ A regra, toda medida ou dita por ele:
   - entra o que tem valor entre 1% e 20% (acima disso quase sempre e dado errado);
   - DESTAQUE: justa abaixo de 1,72 (a regra dele: aposta provavel primeiro, depois o valor).
 Mercados: vencedor da serie, +-1,5 e total de mapas, handicap de rounds por mapa (o validado).
+
+18/12/2026 -- SO A REGUA DA PINNACLE ENTRA NA LISTA. Medido contra o fechamento da Pinnacle
+(placar_apostas.py): indicadas pela justa da Pinnacle bateram o fechamento em 91% (+4,5%); pela
+justa do MODELO (jogo sem Pinnacle no mercado) so em 15% (-3,7%; handicap de rounds 5%). Ele: "sim,
+pode tirar as do modelo no CS". candidatos() continua marcando a fonte; melhores_nas_casas() corta.
 """
 from __future__ import annotations
 
@@ -94,8 +99,8 @@ def candidatos(j: dict, rounds_poly: Optional[list] = None, stake: Optional[list
 
 
 def melhores_nas_casas(lista: List[Dict[str, Any]], minimo: float = VALOR_MIN, maximo: float = VALOR_MAX) -> List[Dict[str, Any]]:
-    """Filtra pelo valor e ordena: com regua (Pinnacle) antes de so-modelo; destaque (justa < 1,72)
-    primeiro; depois o valor. Pura."""
-    ok = [c for c in lista if minimo <= c["valor"] <= maximo
+    """So justa da Pinnacle (18/12/2026), valor entre minimo e maximo; destaque (justa < 1,72)
+    primeiro, depois o valor. Pura."""
+    ok = [c for c in lista if c["fonte"] == "Pinnacle" and minimo <= c["valor"] <= maximo
           and not c["jogo"].get("ja_comecou") and c["jogo"].get("situacao", "a jogar") == "a jogar"]
     return sorted(ok, key=lambda c: (c["fonte"] != "Pinnacle", not c["destaque"], -c["valor"]))
