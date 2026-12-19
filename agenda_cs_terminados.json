@@ -1,77 +1,7 @@
 {
- "atualizado_em": "2026-12-19T00:55:59+00:00",
+ "atualizado_em": "2026-12-19T09:40:14+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "FUT Esports",
-   "time_b": "FlyQuest",
-   "inicio_utc": "2026-11-28T04:00:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "The MongolZ",
-   "time_b": "Lynn Vision Gaming",
-   "inicio_utc": "2026-11-28T04:00:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "Nemiga Gaming",
-   "time_b": "Ninjas in Pyjamas",
-   "inicio_utc": "2026-11-28T05:10:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "Astralis",
-   "time_b": "Imperial Esports",
-   "inicio_utc": "2026-11-28T05:10:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "G2 Esports",
-   "time_b": "Team Liquid",
-   "inicio_utc": "2026-11-28T06:15:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "The One",
-   "time_b": "Eternal Fire",
-   "inicio_utc": "2026-11-28T06:15:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "Natus Vincere",
-   "time_b": "PVISION",
-   "inicio_utc": "2026-11-28T07:20:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "MIBR",
-   "time_b": "100 Thieves",
-   "inicio_utc": "2026-11-28T07:25:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "G2 Esports",
-   "time_b": "Ninjas in Pyjamas",
-   "inicio_utc": "2026-11-28T09:25:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "Nemiga Gaming",
-   "time_b": "Lynn Vision Gaming",
-   "inicio_utc": "2026-11-28T09:25:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
   {
    "time_a": "Team Liquid",
    "time_b": "Eternal Fire",
@@ -1480,11 +1410,35 @@
    "leitor": 2
   },
   {
+   "time_a": "HOTU",
+   "time_b": "BBL Esports",
+   "inicio_utc": "2026-12-18T19:00:00+00:00",
+   "placar": "2-1",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
    "time_a": "Alliance",
    "time_b": "EYEBALLERS",
    "inicio_utc": "2026-12-18T19:30:00+00:00",
    "placar": "2-0",
    "torneio": "Svenska Cupen 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "DENDELE CS",
+   "time_b": "BARCA esports",
+   "inicio_utc": "2026-12-18T22:00:00+00:00",
+   "placar": "3-1",
+   "torneio": "ECL Season 52: South America",
+   "leitor": 2
+  },
+  {
+   "time_a": "Lynn Vision Gaming",
+   "time_b": "100RA",
+   "inicio_utc": "2026-12-19T04:00:00+00:00",
+   "placar": "8-13",
+   "torneio": "eXTREMESLAND 2026",
    "leitor": 2
   }
  ]
