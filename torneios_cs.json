@@ -6061,6 +6061,11 @@
 "pendente": false,
 "tier": "B"
 },
+"BetBoom/Streamers Battle/7": {
+"fim": "2026-12-27",
+"inicio": "2026-12-18",
+"tier": "B"
+},
 "BetBoom/Women Cup/1": {
 "fim": "2025-01-11",
 "inicio": "2025-01-10",
@@ -44755,6 +44760,11 @@
 "fim": "2025-02-22",
 "inicio": "2025-02-21",
 "pendente": false,
+"tier": "C"
+},
+"Gamespot Masters/Season 6": {
+"fim": "2026-12-13",
+"inicio": "2026-12-11",
 "tier": "C"
 },
 "Gametoon Challenge": {

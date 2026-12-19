@@ -1,9 +1,9 @@
 {
- "quando": "2026-12-18T13:20:52+00:00",
+ "quando": "2026-12-19T00:55:59+00:00",
  "fonte": "Liquipedia:Matches",
  "janela_dias": 21,
  "prazo_horas": 8,
- "series_conferidas": 183,
+ "series_conferidas": 191,
  "faltando": [
   {
    "inicio": "2026-11-30T11:00:00+00:00",
@@ -41,6 +41,14 @@
    "inicio": "2026-12-17T11:00:00+00:00",
    "a": "M80",
    "b": "ZOTIX",
+   "liga": "Roman Imperium Cup X",
+   "placar": "",
+   "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"
+  },
+  {
+   "inicio": "2026-12-18T11:00:00+00:00",
+   "a": "M80",
+   "b": "BIG Academy",
    "liga": "Roman Imperium Cup X",
    "placar": "",
    "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"

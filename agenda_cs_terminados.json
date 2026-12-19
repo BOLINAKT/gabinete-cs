@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T13:20:52+00:00",
+ "atualizado_em": "2026-12-19T00:55:59+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -1368,6 +1368,14 @@
    "leitor": 2
   },
   {
+   "time_a": "HEROIC",
+   "time_b": "BBL Esports",
+   "inicio_utc": "2026-12-17T19:20:00+00:00",
+   "placar": "2-1",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
    "time_a": "BARCA esports",
    "time_b": "Imperial Esports",
    "inicio_utc": "2026-12-17T22:00:00+00:00",
@@ -1408,6 +1416,14 @@
    "leitor": 2
   },
   {
+   "time_a": "Ex-Alter Ego",
+   "time_b": "TYLOO",
+   "inicio_utc": "2026-12-18T10:00:00+00:00",
+   "placar": "3-2",
+   "torneio": "ECL Season 52: Asia-Pacific",
+   "leitor": 2
+  },
+  {
    "time_a": "FlyQuest",
    "time_b": "Chinggis Warriors",
    "inicio_utc": "2026-12-18T10:15:00+00:00",
@@ -1421,6 +1437,54 @@
    "inicio_utc": "2026-12-18T11:00:00+00:00",
    "placar": "",
    "torneio": "Roman Imperium Cup X",
+   "leitor": 2
+  },
+  {
+   "time_a": "Luminosity Gaming",
+   "time_b": "HOTU",
+   "inicio_utc": "2026-12-18T12:10:00+00:00",
+   "placar": "0-2",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "IC Esports",
+   "time_b": "B8",
+   "inicio_utc": "2026-12-18T15:30:00+00:00",
+   "placar": "2-1",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "HEROIC",
+   "time_b": "WOPA Esport",
+   "inicio_utc": "2026-12-18T15:30:00+00:00",
+   "placar": "2-0",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "Magic",
+   "time_b": "Fnatic",
+   "inicio_utc": "2026-12-18T18:00:00+00:00",
+   "placar": "1-3",
+   "torneio": "ECL Season 52: Europe",
+   "leitor": 2
+  },
+  {
+   "time_a": "WhiteBIT Academy",
+   "time_b": "SAW",
+   "inicio_utc": "2026-12-18T18:25:00+00:00",
+   "placar": "1-2",
+   "torneio": "Roman Imperium Cup X",
+   "leitor": 2
+  },
+  {
+   "time_a": "Alliance",
+   "time_b": "EYEBALLERS",
+   "inicio_utc": "2026-12-18T19:30:00+00:00",
+   "placar": "2-0",
+   "torneio": "Svenska Cupen 2026",
    "leitor": 2
   }
  ]
