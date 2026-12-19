@@ -66902,6 +66902,11 @@
 "pendente": false,
 "tier": "C"
 },
+"Prime Circuit/Series 1": {
+"fim": "2026-12-14",
+"inicio": "2026-12-10",
+"tier": "C"
+},
 "Pro Club/Jilin Championship/Season 3": {
 "fim": "2022-07-31",
 "fora": true,
@@ -76514,6 +76519,16 @@
 "fim": "2026-07-12",
 "inicio": "2026-07-08",
 "tier": "B"
+},
+"Thunderpick/World Championship/2027": {
+"fim": "2027-10-25",
+"inicio": "2027-10-18",
+"tier": "S"
+},
+"Thunderpick/World Championship/2027/Qualifier": {
+"fim": "2027-09-19",
+"inicio": "2027-09-15",
+"tier": "A"
 },
 "Thy Party/11": {
 "fim": "2019-11-03",
