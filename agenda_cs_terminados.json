@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T17:20:02+00:00",
+ "atualizado_em": "2026-12-19T21:42:52+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -1429,6 +1429,46 @@
    "inicio_utc": "2026-12-19T13:00:00+00:00",
    "placar": "2-0",
    "torneio": "Svenska Cupen 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "IC Esports",
+   "time_b": "HEROIC",
+   "inicio_utc": "2026-12-19T15:40:00+00:00",
+   "placar": "0-2",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "SAW",
+   "time_b": "BIG Academy",
+   "inicio_utc": "2026-12-19T16:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "Roman Imperium Cup X",
+   "leitor": 2
+  },
+  {
+   "time_a": "9z Team",
+   "time_b": "LA FALCONETA",
+   "inicio_utc": "2026-12-19T16:25:00+00:00",
+   "placar": "2-0",
+   "torneio": "Punto Gamers Cup 2026 Season 2",
+   "leitor": 2
+  },
+  {
+   "time_a": "Alliance",
+   "time_b": "Johnny Speeds",
+   "inicio_utc": "2026-12-19T17:10:00+00:00",
+   "placar": "3-1",
+   "torneio": "Svenska Cupen 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "B8",
+   "time_b": "WhiteBIT Team",
+   "inicio_utc": "2026-12-19T19:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "DraculaN Season 8",
    "leitor": 2
   }
  ]

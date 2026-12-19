@@ -1,96 +1,6 @@
 {
- "lido_em": "2026-12-19T17:20:01Z",
+ "lido_em": "2026-12-19T21:42:51Z",
  "jogos": [
-  {
-   "pagina": "BetBoom/Streamers Battle/7",
-   "tier": "B",
-   "inicio_utc": "2026-12-19T14:00:00Z",
-   "time1": "team strogo",
-   "time2": "team solo",
-   "bo": 3,
-   "mapas_jogados": 1
-  },
-  {
-   "pagina": "DraculaN/Season 8",
-   "tier": "B",
-   "inicio_utc": "2026-12-19T15:40:00Z",
-   "time1": "ic",
-   "time2": "heroic",
-   "bo": 3,
-   "mapas_jogados": 1
-  },
-  {
-   "pagina": "Punto Gamers Cup/2026/Season 2",
-   "tier": "C",
-   "inicio_utc": "2026-12-19T16:00:00Z",
-   "time1": "9z",
-   "time2": "la falconeta",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Roman Imperium Cup/10",
-   "tier": "B",
-   "inicio_utc": "2026-12-19T16:00:00Z",
-   "time1": "saw",
-   "time2": "biga",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Epicbet Open/2",
-   "tier": "C",
-   "inicio_utc": "2026-12-19T16:00:00Z",
-   "time1": "spectre esports",
-   "time2": "infurity",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "BetBoom/Streamers Battle/7",
-   "tier": "B",
-   "inicio_utc": "2026-12-19T17:00:00Z",
-   "time1": "team chopper",
-   "time2": "team shadowkek",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Svenska Cupen/2026",
-   "tier": "B",
-   "inicio_utc": "2026-12-19T17:00:00Z",
-   "time1": "alliance",
-   "time2": "johnny speeds",
-   "bo": 5,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/Europe",
-   "tier": "C",
-   "inicio_utc": "2026-12-19T17:00:00Z",
-   "time1": "falcons force",
-   "time2": "vpp",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Spanish Circuit/2026/Winter",
-   "tier": "C",
-   "inicio_utc": "2026-12-19T18:00:00Z",
-   "time1": "korvax",
-   "time2": "gringos",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/Europe",
-   "tier": "C",
-   "inicio_utc": "2026-12-19T18:30:00Z",
-   "time1": "trafficpills",
-   "time2": "ttg esports",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
   {
    "pagina": "BetBoom/Streamers Battle/7",
    "tier": "B",
@@ -101,31 +11,22 @@
    "mapas_jogados": 0
   },
   {
-   "pagina": "DraculaN/Season 8",
-   "tier": "B",
-   "inicio_utc": "2026-12-19T19:00:00Z",
-   "time1": "b8",
-   "time2": "wbt",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
    "pagina": "CCT/2026/Europe/Contenders 12",
    "tier": "C",
    "inicio_utc": "2026-12-19T19:00:00Z",
    "time1": "fortress",
    "time2": "1wing lab",
    "bo": 3,
-   "mapas_jogados": 0
+   "mapas_jogados": 2
   },
   {
-   "pagina": "Punto Gamers Cup/2026/Season 2",
+   "pagina": "Epicbet Open/2",
    "tier": "C",
-   "inicio_utc": "2026-12-19T19:30:00Z",
-   "time1": "shinden",
-   "time2": "papagaio",
+   "inicio_utc": "2026-12-19T19:05:00Z",
+   "time1": "infurity",
+   "time2": "havu",
    "bo": 3,
-   "mapas_jogados": 0
+   "mapas_jogados": 2
   },
   {
    "pagina": "CCT/2026/Europe/Contenders 12",
@@ -151,6 +52,15 @@
    "inicio_utc": "2026-12-19T22:30:00Z",
    "time1": "underworld",
    "time2": "0trader",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Punto Gamers Cup/2026/Season 2",
+   "tier": "C",
+   "inicio_utc": "2026-12-19T23:00:00Z",
+   "time1": "9z",
+   "time2": "shinden",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -209,6 +119,15 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "DraculaN/Season 8",
+   "tier": "B",
+   "inicio_utc": "2026-12-20T11:00:00Z",
+   "time1": "ic",
+   "time2": "b8",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "ESEA/Season 59/Finals/Asia",
    "tier": "C",
    "inicio_utc": "2026-12-20T11:30:00Z",
@@ -236,6 +155,15 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "Punto Gamers Cup/2026/Season 2",
+   "tier": "C",
+   "inicio_utc": "2026-12-20T16:00:00Z",
+   "time1": "la falconeta",
+   "time2": "papagaio",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "BetBoom/Streamers Battle/7",
    "tier": "B",
    "inicio_utc": "2026-12-20T18:00:00Z",
@@ -250,6 +178,15 @@
    "inicio_utc": "2026-12-20T18:00:00Z",
    "time1": "tyloo",
    "time2": "100ra",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Finals/Europe",
+   "tier": "C",
+   "inicio_utc": "2026-12-20T18:30:00Z",
+   "time1": "falcons force",
+   "time2": "ttg esports",
    "bo": 3,
    "mapas_jogados": 0
   },
