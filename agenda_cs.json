@@ -1,105 +1,6 @@
 {
- "lido_em": "2026-12-19T09:40:13Z",
+ "lido_em": "2026-12-19T17:20:01Z",
  "jogos": [
-  {
-   "pagina": "BRO CYBER LEAGUE/Season 2/AMATEURS Division",
-   "tier": "C",
-   "inicio_utc": "2026-12-19T07:00:00Z",
-   "time1": "astanavista",
-   "time2": "team hornet",
-   "bo": 3,
-   "mapas_jogados": 1
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/Oceania",
-   "tier": "C",
-   "inicio_utc": "2026-12-19T08:30:00Z",
-   "time1": "abyssal",
-   "time2": "blazing beavers",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/Oceania",
-   "tier": "C",
-   "inicio_utc": "2026-12-19T08:30:00Z",
-   "time1": "madlikewizards",
-   "time2": "jade gaming",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/Asia",
-   "tier": "C",
-   "inicio_utc": "2026-12-19T11:30:00Z",
-   "time1": "blight nv",
-   "time2": "pressure monsters",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/Asia",
-   "tier": "C",
-   "inicio_utc": "2026-12-19T11:30:00Z",
-   "time1": "bibimbap",
-   "time2": "wxm",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "BetBoom/Streamers Battle/7",
-   "tier": "B",
-   "inicio_utc": "2026-12-19T12:00:00Z",
-   "time1": "team shadowkek",
-   "time2": "team vladragovsky",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Roman Imperium Cup/10",
-   "tier": "B",
-   "inicio_utc": "2026-12-19T12:00:00Z",
-   "time1": "wbt academy",
-   "time2": "biga",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "DraculaN/Season 8",
-   "tier": "B",
-   "inicio_utc": "2026-12-19T12:00:00Z",
-   "time1": "b8",
-   "time2": "hotu",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "DraculaN/Season 8",
-   "tier": "B",
-   "inicio_utc": "2026-12-19T12:00:00Z",
-   "time1": "wopa",
-   "time2": "wbt",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Svenska Cupen/2026",
-   "tier": "B",
-   "inicio_utc": "2026-12-19T13:00:00Z",
-   "time1": "eyeballers",
-   "time2": "kappa bar",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Epicbet Open/2",
-   "tier": "C",
-   "inicio_utc": "2026-12-19T13:00:00Z",
-   "time1": "havu",
-   "time2": "infurity",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
   {
    "pagina": "BetBoom/Streamers Battle/7",
    "tier": "B",
@@ -107,16 +8,16 @@
    "time1": "team strogo",
    "time2": "team solo",
    "bo": 3,
-   "mapas_jogados": 0
+   "mapas_jogados": 1
   },
   {
    "pagina": "DraculaN/Season 8",
    "tier": "B",
-   "inicio_utc": "2026-12-19T15:30:00Z",
+   "inicio_utc": "2026-12-19T15:40:00Z",
    "time1": "ic",
    "time2": "heroic",
    "bo": 3,
-   "mapas_jogados": 0
+   "mapas_jogados": 1
   },
   {
    "pagina": "Punto Gamers Cup/2026/Season 2",
@@ -128,20 +29,11 @@
    "mapas_jogados": 0
   },
   {
-   "pagina": "BetBoom/Streamers Battle/7",
+   "pagina": "Roman Imperium Cup/10",
    "tier": "B",
    "inicio_utc": "2026-12-19T16:00:00Z",
-   "time1": "team chopper",
-   "time2": "team shadowkek",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "IESF/World Esports Championship/2026/Female",
-   "tier": "B",
-   "inicio_utc": "2026-12-19T16:00:00Z",
-   "time1": "team usa (female team)",
-   "time2": "team netherlands (female team)",
+   "time1": "saw",
+   "time2": "biga",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -150,7 +42,16 @@
    "tier": "C",
    "inicio_utc": "2026-12-19T16:00:00Z",
    "time1": "spectre esports",
-   "time2": "masonic",
+   "time2": "infurity",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "BetBoom/Streamers Battle/7",
+   "tier": "B",
+   "inicio_utc": "2026-12-19T17:00:00Z",
+   "time1": "team chopper",
+   "time2": "team shadowkek",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -166,9 +67,18 @@
   {
    "pagina": "ESEA/Season 59/Finals/Europe",
    "tier": "C",
-   "inicio_utc": "2026-12-19T18:30:00Z",
+   "inicio_utc": "2026-12-19T17:00:00Z",
    "time1": "falcons force",
    "time2": "vpp",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Spanish Circuit/2026/Winter",
+   "tier": "C",
+   "inicio_utc": "2026-12-19T18:00:00Z",
+   "time1": "korvax",
+   "time2": "gringos",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -191,11 +101,11 @@
    "mapas_jogados": 0
   },
   {
-   "pagina": "IESF/World Esports Championship/2026/Female",
+   "pagina": "DraculaN/Season 8",
    "tier": "B",
    "inicio_utc": "2026-12-19T19:00:00Z",
-   "time1": "brazil.mibr fe",
-   "time2": "team poland (female team)",
+   "time1": "b8",
+   "time2": "wbt",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -227,15 +137,6 @@
    "mapas_jogados": 0
   },
   {
-   "pagina": "EXTREMESLAND/2026",
-   "tier": "A",
-   "inicio_utc": "2026-12-19T22:00:00Z",
-   "time1": "lvg",
-   "time2": "6yubojlbl",
-   "bo": 3,
-   "mapas_jogados": 1
-  },
-  {
    "pagina": "ESEA/Season 59/Finals/South America",
    "tier": "C",
    "inicio_utc": "2026-12-19T22:30:00Z",
@@ -256,7 +157,7 @@
   {
    "pagina": "ESEA/Season 59/Finals/North America",
    "tier": "C",
-   "inicio_utc": "2026-12-20T01:00:00Z",
+   "inicio_utc": "2026-12-20T01:30:00Z",
    "time1": "marsborne",
    "time2": "feet67",
    "bo": 3,
@@ -281,6 +182,15 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "ESEA/Season 59/Finals/Oceania",
+   "tier": "C",
+   "inicio_utc": "2026-12-20T07:30:00Z",
+   "time1": "team abyssal",
+   "time2": "jade gaming",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "AOC Masters/2026",
    "tier": "C",
    "inicio_utc": "2026-12-20T10:00:00Z",
@@ -295,6 +205,15 @@
    "inicio_utc": "2026-12-20T10:00:00Z",
    "time1": "mongolia",
    "time2": "romania",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Finals/Asia",
+   "tier": "C",
+   "inicio_utc": "2026-12-20T11:30:00Z",
+   "time1": "pressure monsters",
+   "time2": "wxm",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -326,11 +245,29 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "EXTREMESLAND/2026",
+   "tier": "A",
+   "inicio_utc": "2026-12-20T18:00:00Z",
+   "time1": "tyloo",
+   "time2": "100ra",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "CCT/2026/Europe/Contenders 12",
    "tier": "C",
    "inicio_utc": "2026-12-20T19:00:00Z",
    "time1": "dnk",
    "time2": "haze.ru",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "EXTREMESLAND/2026",
+   "tier": "A",
+   "inicio_utc": "2026-12-20T21:00:00Z",
+   "time1": "fq",
+   "time2": "bc.game",
    "bo": 3,
    "mapas_jogados": 0
   },

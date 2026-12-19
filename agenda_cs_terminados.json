@@ -1,49 +1,7 @@
 {
- "atualizado_em": "2026-12-19T09:40:14+00:00",
+ "atualizado_em": "2026-12-19T17:20:02+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "Team Liquid",
-   "time_b": "Eternal Fire",
-   "inicio_utc": "2026-11-28T10:15:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "The One",
-   "time_b": "The MongolZ",
-   "inicio_utc": "2026-11-28T10:30:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "FUT Esports",
-   "time_b": "100 Thieves",
-   "inicio_utc": "2026-11-28T11:40:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "MIBR",
-   "time_b": "Imperial Esports",
-   "inicio_utc": "2026-11-28T12:00:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "Natus Vincere",
-   "time_b": "Astralis",
-   "inicio_utc": "2026-11-28T12:45:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
-  {
-   "time_a": "FlyQuest",
-   "time_b": "PVISION",
-   "inicio_utc": "2026-11-28T13:30:00+00:00",
-   "placar": "",
-   "torneio": "PGL Major Singapore 2026"
-  },
   {
    "time_a": "Ninjas in Pyjamas",
    "time_b": "MIBR",
@@ -1439,6 +1397,38 @@
    "inicio_utc": "2026-12-19T04:00:00+00:00",
    "placar": "8-13",
    "torneio": "eXTREMESLAND 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Lynn Vision Gaming",
+   "time_b": "6yuBoJlbl",
+   "inicio_utc": "2026-12-19T08:00:00+00:00",
+   "placar": "2-1",
+   "torneio": "eXTREMESLAND 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "100RA",
+   "time_b": "Lynn Vision Gaming",
+   "inicio_utc": "2026-12-19T11:45:00+00:00",
+   "placar": "2-1",
+   "torneio": "eXTREMESLAND 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "B8",
+   "time_b": "HOTU",
+   "inicio_utc": "2026-12-19T12:00:00+00:00",
+   "placar": "2-1",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "EYEBALLERS",
+   "time_b": "Kappa Bar",
+   "inicio_utc": "2026-12-19T13:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "Svenska Cupen 2026",
    "leitor": 2
   }
  ]
