@@ -32,6 +32,10 @@ def _recarregar_se_o_codigo_mudou() -> None:
     import threading as _th
     from pathlib import Path as _P
 
+    import os as _os
+
+    if _os.environ.get("PYTEST_CURRENT_TEST"):
+        return  # nos testes o processo e compartilhado: tirar modulos quebraria o isolamento
     raiz = _P(__file__).resolve().parent
     try:
         git = raiz / ".git"
