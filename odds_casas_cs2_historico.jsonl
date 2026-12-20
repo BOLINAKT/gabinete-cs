@@ -4523,3 +4523,7 @@
 {"lido_em": "2026-12-19T14:41:47+00:00", "fixtureId": "od174002343563150", "time1": "ShindeN", "time2": "PAPAGAIO", "inicio_utc": "2026-12-19T19:30:00.000Z", "casa": "stake", "mercado": "Mapa 1", "odds": [1.1, 5.8]}
 {"lido_em": "2026-12-19T14:41:47+00:00", "fixtureId": "od174002343563150", "time1": "ShindeN", "time2": "PAPAGAIO", "inicio_utc": "2026-12-19T19:30:00.000Z", "casa": "stake", "mercado": "Mapa 2", "odds": [1.1, 5.8]}
 {"lido_em": "2026-12-19T14:41:47+00:00", "fixtureId": "od174002343563150", "time1": "ShindeN", "time2": "PAPAGAIO", "inicio_utc": "2026-12-19T19:30:00.000Z", "casa": "stake", "mercado": "Mapa 3", "odds": [1.1, 5.8]}
+{"lido_em": "2026-12-20T14:52:15+00:00", "fixtureId": "od174002343563152", "time1": "LA FALCONETA", "time2": "PAPAGAIO", "inicio_utc": "2026-12-20T16:00:00.000Z", "casa": "stake", "mercado": "Série", "odds": [5.3, 1.12]}
+{"lido_em": "2026-12-20T14:52:15+00:00", "fixtureId": "od174002343563152", "time1": "LA FALCONETA", "time2": "PAPAGAIO", "inicio_utc": "2026-12-20T16:00:00.000Z", "casa": "stake", "mercado": "Mapa 1", "odds": [4.0, 1.2]}
+{"lido_em": "2026-12-20T14:52:15+00:00", "fixtureId": "od174002343563152", "time1": "LA FALCONETA", "time2": "PAPAGAIO", "inicio_utc": "2026-12-20T16:00:00.000Z", "casa": "stake", "mercado": "Mapa 2", "odds": [4.0, 1.2]}
+{"lido_em": "2026-12-20T14:52:15+00:00", "fixtureId": "od174002343563152", "time1": "LA FALCONETA", "time2": "PAPAGAIO", "inicio_utc": "2026-12-20T16:00:00.000Z", "casa": "stake", "mercado": "Mapa 3", "odds": [2.8, 1.38]}
