@@ -1,86 +1,14 @@
 {
- "lido_em": "2026-12-19T21:42:51Z",
+ "lido_em": "2026-12-20T05:37:41Z",
  "jogos": [
   {
-   "pagina": "BetBoom/Streamers Battle/7",
-   "tier": "B",
-   "inicio_utc": "2026-12-19T19:00:00Z",
-   "time1": "team chopper",
-   "time2": "team buster",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Contenders 12",
-   "tier": "C",
-   "inicio_utc": "2026-12-19T19:00:00Z",
-   "time1": "fortress",
-   "time2": "1wing lab",
-   "bo": 3,
-   "mapas_jogados": 2
-  },
-  {
-   "pagina": "Epicbet Open/2",
-   "tier": "C",
-   "inicio_utc": "2026-12-19T19:05:00Z",
-   "time1": "infurity",
-   "time2": "havu",
-   "bo": 3,
-   "mapas_jogados": 2
-  },
-  {
-   "pagina": "CCT/2026/Europe/Contenders 12",
-   "tier": "C",
-   "inicio_utc": "2026-12-19T21:45:00Z",
-   "time1": "poohank",
-   "time2": "encelade",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/South America",
-   "tier": "C",
-   "inicio_utc": "2026-12-19T22:30:00Z",
-   "time1": "rush gaming",
-   "time2": "rostypower",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/South America",
-   "tier": "C",
-   "inicio_utc": "2026-12-19T22:30:00Z",
-   "time1": "underworld",
-   "time2": "0trader",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Punto Gamers Cup/2026/Season 2",
-   "tier": "C",
-   "inicio_utc": "2026-12-19T23:00:00Z",
-   "time1": "9z",
-   "time2": "shinden",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
    "pagina": "ESEA/Season 59/Finals/North America",
    "tier": "C",
-   "inicio_utc": "2026-12-20T01:30:00Z",
-   "time1": "marsborne",
-   "time2": "feet67",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/North America",
-   "tier": "C",
-   "inicio_utc": "2026-12-20T01:30:00Z",
+   "inicio_utc": "2026-12-20T02:35:00Z",
    "time1": "farmville",
    "time2": "kairo",
    "bo": 3,
-   "mapas_jogados": 0
+   "mapas_jogados": 2
   },
   {
    "pagina": "AOC Masters/2026",
@@ -97,6 +25,24 @@
    "inicio_utc": "2026-12-20T07:30:00Z",
    "time1": "team abyssal",
    "time2": "jade gaming",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Brace For Impact/Cash Cup/2026/Europe/December",
+   "tier": "C",
+   "inicio_utc": "2026-12-20T09:00:00Z",
+   "time1": "needachance",
+   "time2": "haze (female team)",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Brace For Impact/Cash Cup/2026/Europe/December",
+   "tier": "C",
+   "inicio_utc": "2026-12-20T09:00:00Z",
+   "time1": "requiem",
+   "time2": "lalala",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -205,6 +151,24 @@
    "inicio_utc": "2026-12-20T21:00:00Z",
    "time1": "fq",
    "time2": "bc.game",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CCT/2026/Europe/Contenders 12",
+   "tier": "C",
+   "inicio_utc": "2026-12-20T21:45:00Z",
+   "time1": "fortress",
+   "time2": "encelade",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "ESEA/Season 59/Finals/South America",
+   "tier": "C",
+   "inicio_utc": "2026-12-20T22:30:00Z",
+   "time1": "rush gaming",
+   "time2": "underworld",
    "bo": 3,
    "mapas_jogados": 0
   },

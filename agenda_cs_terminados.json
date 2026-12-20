@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T21:42:52+00:00",
+ "atualizado_em": "2026-12-20T05:37:42+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -1469,6 +1469,14 @@
    "inicio_utc": "2026-12-19T19:00:00+00:00",
    "placar": "2-0",
    "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "9z Team",
+   "time_b": "ShindeN",
+   "inicio_utc": "2026-12-19T22:00:00+00:00",
+   "placar": "0-2",
+   "torneio": "Punto Gamers Cup 2026 Season 2",
    "leitor": 2
   }
  ]
