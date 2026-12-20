@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T12:52:01+00:00",
+ "atualizado_em": "2026-12-20T19:36:23+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -1461,6 +1461,22 @@
    "inicio_utc": "2026-12-20T09:40:00+00:00",
    "placar": "0-2",
    "torneio": "eXTREMESLAND 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Natus Vincere Junior",
+   "time_b": "QUAZAR",
+   "inicio_utc": "2026-12-20T11:30:00+00:00",
+   "placar": "2-1",
+   "torneio": "EU Pro League Series 11",
+   "leitor": 2
+  },
+  {
+   "time_a": "IC Esports",
+   "time_b": "B8",
+   "inicio_utc": "2026-12-20T14:00:00+00:00",
+   "placar": "1-2",
+   "torneio": "DraculaN Season 8",
    "leitor": 2
   }
  ]

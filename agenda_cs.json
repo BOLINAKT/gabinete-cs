@@ -1,78 +1,6 @@
 {
- "lido_em": "2026-12-20T12:52:00Z",
+ "lido_em": "2026-12-20T19:36:22Z",
  "jogos": [
-  {
-   "pagina": "IESF/World Esports Championship/2026",
-   "tier": "B",
-   "inicio_utc": "2026-12-20T10:00:00Z",
-   "time1": "mongolia",
-   "time2": "romania",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/Asia",
-   "tier": "C",
-   "inicio_utc": "2026-12-20T11:30:00Z",
-   "time1": "pressure monsters",
-   "time2": "wxm",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "IESF/World Esports Championship/2026",
-   "tier": "B",
-   "inicio_utc": "2026-12-20T13:00:00Z",
-   "time1": "kazakhstan.omega",
-   "time2": "lithuania",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "DraculaN/Season 8",
-   "tier": "B",
-   "inicio_utc": "2026-12-20T14:00:00Z",
-   "time1": "ic",
-   "time2": "b8",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "BetBoom/Streamers Battle/7",
-   "tier": "B",
-   "inicio_utc": "2026-12-20T15:00:00Z",
-   "time1": "team buster",
-   "time2": "team vladragovsky",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Punto Gamers Cup/2026/Season 2",
-   "tier": "C",
-   "inicio_utc": "2026-12-20T16:00:00Z",
-   "time1": "la falconeta",
-   "time2": "papagaio",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Brace For Impact/Cash Cup/2026/Europe/December",
-   "tier": "C",
-   "inicio_utc": "2026-12-20T17:00:00Z",
-   "time1": "requiem",
-   "time2": "lalala",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Brace For Impact/Cash Cup/2026/Europe/December",
-   "tier": "C",
-   "inicio_utc": "2026-12-20T17:05:00Z",
-   "time1": "needachance",
-   "time2": "haze (female team)",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
   {
    "pagina": "BetBoom/Streamers Battle/7",
    "tier": "B",
@@ -80,7 +8,16 @@
    "time1": "team overdrive",
    "time2": "team strogo",
    "bo": 3,
-   "mapas_jogados": 0
+   "mapas_jogados": 1
+  },
+  {
+   "pagina": "DraculaN/Season 8",
+   "tier": "B",
+   "inicio_utc": "2026-12-20T18:05:00Z",
+   "time1": "heroic",
+   "time2": "b8",
+   "bo": 3,
+   "mapas_jogados": 1
   },
   {
    "pagina": "ESEA/Season 59/Finals/Europe",
@@ -94,9 +31,18 @@
   {
    "pagina": "CCT/2026/Europe/Contenders 12",
    "tier": "C",
-   "inicio_utc": "2026-12-20T19:00:00Z",
+   "inicio_utc": "2026-12-20T19:15:00Z",
    "time1": "dnk",
    "time2": "haze.ru",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "Punto Gamers Cup/2026/Season 2",
+   "tier": "C",
+   "inicio_utc": "2026-12-20T20:00:00Z",
+   "time1": "9z",
+   "time2": "papagaio",
    "bo": 3,
    "mapas_jogados": 0
   },
