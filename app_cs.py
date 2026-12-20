@@ -47,9 +47,10 @@ def _recarregar_se_o_codigo_mudou() -> None:
     with trava:
         antes = getattr(_s, "_gabinete_commit_carregado", None)
         _s._gabinete_commit_carregado = head
-        if antes is None or antes == head:
+        if antes == head:
             return
         principal = _P(__file__).resolve()
+        do_projeto = []
         for nome, mod in list(_s.modules.items()):
             arq = getattr(mod, "__file__", None)
             if not arq:
@@ -59,7 +60,13 @@ def _recarregar_se_o_codigo_mudou() -> None:
             except (OSError, ValueError):
                 continue
             if p != principal and raiz in p.parents and "site-packages" not in p.parts:
-                _s.modules.pop(nome, None)
+                do_projeto.append(nome)
+        # processo novo (nada do projeto na memoria): nada a recarregar. Processo antigo sem anotacao
+        # (a primeira publicacao com este bloco): recarrega tambem.
+        if not do_projeto:
+            return
+        for nome in do_projeto:
+            _s.modules.pop(nome, None)
         try:
             import streamlit as _st
 
