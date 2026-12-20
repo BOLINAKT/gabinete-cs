@@ -413,3 +413,13 @@ e qualificatórias que a Liquipedia classifica C) continua no treino, como sempr
 Achados no caminho (15/11): Polymarket parada 3 dias (API passou a exigir gzip) — corrigido; nomes que só mudam a
 caixa casavam com time morto ("HEROIC" → "Heroic" de 2023) — corrigido; grafias alternativas unidas
 (`auditar_nomes.py`); `vigia.py` diário falha em vermelho quando uma fonte fica velha.
+
+## Scripts removidos na arrumação (20/12/2026)
+
+Experimentos já medidos e REJEITADOS (o resultado continua escrito acima), que nada mais importava:
+`sonda_fontes_cs.py`, `sonda_fontes_cs_2.py`, `vrs.py`, `vrs_teste.py`, `lan_online.py`,
+`entrosamento.py`, `sinais_rounds.py`. Para recuperar qualquer um:
+
+```
+git checkout bcaa1b4 -- nome_do_arquivo.py
+```
