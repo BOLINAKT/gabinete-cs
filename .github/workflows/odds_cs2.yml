@@ -6,6 +6,10 @@ name: Odds CS2 (Pinnacle)
 on:
   schedule:
     - cron: "17 */3 * * *"
+    # PERTO DOS JOGOS, de hora em hora (21/12/2026): o GitHub pulou tanto que o robo rodou 3 vezes em
+    # 24 h e linha nova da Pinnacle demorava ate 10 h para aparecer ("sempre sem odd"). LoL e Dota ja
+    # tinham esta segunda faixa. :41 fica longe da hora cheia e dos :47 do Dota.
+    - cron: "41 7-22 * * *"
   workflow_dispatch: {}
 
 permissions:
