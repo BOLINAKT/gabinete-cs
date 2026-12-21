@@ -41,6 +41,13 @@ class TestSerieComMapas(unittest.TestCase):
         j = {"casou": [("A", "exato"), ("B", "exato")], "p_mapa": 0.62, "p_mapa_serie": 0.58}
         self.assertAlmostEqual(vc.serie_com_mapas(_est(), j, [], 3), vc.p_serie([0.58], 3))
 
+    def test_md1_e_o_mapa_do_topo(self):
+        # MD1 = um mapa: a serie MD1 bate com a linha do mapa (base p_mapa), nao com a base da serie
+        est = _est({("A", "Mirage"): [(None, 1, 5)] * 30}, {("B", "Mirage"): [(None, 0, -5)] * 30})
+        j = {"casou": [("A", "exato"), ("B", "exato")], "p_mapa": 0.62, "p_mapa_serie": 0.58}
+        self.assertAlmostEqual(vc.serie_com_mapas(_est(), j, [], 1), 0.62)
+        self.assertAlmostEqual(vc.serie_com_mapas(est, j, ["Mirage"], 1), vc.p_com_mapa(est, "A", "B", "Mirage", 0.62))
+
     def test_mapa_bom_para_a_sobe_a_serie(self):
         est = _est({("A", "Mirage"): [(None, 1, 5)] * 30}, {("B", "Mirage"): [(None, 0, -5)] * 30})
         j = {"casou": [("A", "exato"), ("B", "exato")], "p_mapa": 0.55, "p_mapa_serie": 0.55}

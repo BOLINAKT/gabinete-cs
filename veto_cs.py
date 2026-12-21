@@ -284,7 +284,9 @@ def serie_com_mapas(est, jogo: dict, mapas: list, bo: int) -> float:
     cru com o c da serie, como a serie foi medida). Sem mapa nenhum, da exatamente o MD`bo` do topo; cada mapa
     conhecido entra com o ajuste p_com_mapa. Mapas que faltam contam como o ultimo conhecido."""
     (ta, _), (tb, _) = jogo["casou"]
-    base = jogo.get("p_mapa_serie", jogo.get("p_mapa"))
+    # 21/12/2026: MD1 e UM mapa -- o topo mostra o mapa (p_mapa, c do mapa) e a linha "M1" do veto tambem; com a
+    # base da serie (c da serie) a "Serie MD1" na mesma tela dava outra odd (NAVI Jr x NAVI em Ancient: 24,4 x 16,4)
+    base = jogo.get("p_mapa") if int(bo) == 1 else jogo.get("p_mapa_serie", jogo.get("p_mapa"))
     ps = [p_com_mapa(est, ta, tb, m, base) for m in mapas] or [base]
     return p_serie(ps, bo)
 
