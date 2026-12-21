@@ -1,20 +1,11 @@
 {
- "lido_em": "2026-12-21T11:10:45Z",
+ "lido_em": "2026-12-21T21:20:09Z",
  "jogos": [
   {
    "pagina": "BetBoom/Streamers Battle/7",
    "tier": "B",
-   "inicio_utc": "2026-12-21T12:00:00Z",
-   "time1": "team overdrive",
-   "time2": "team solo",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "BetBoom/Streamers Battle/7",
-   "tier": "B",
-   "inicio_utc": "2026-12-21T15:00:00Z",
-   "time1": "team overdrive",
+   "inicio_utc": "2026-12-22T12:00:00Z",
+   "time1": "team chopper",
    "time2": "team aunkere",
    "bo": 3,
    "mapas_jogados": 0
@@ -22,8 +13,8 @@
   {
    "pagina": "BetBoom/Streamers Battle/7",
    "tier": "B",
-   "inicio_utc": "2026-12-21T18:00:00Z",
-   "time1": "team buster",
+   "inicio_utc": "2026-12-22T15:00:00Z",
+   "time1": "team overdrive",
    "time2": "team shadowkek",
    "bo": 3,
    "mapas_jogados": 0
