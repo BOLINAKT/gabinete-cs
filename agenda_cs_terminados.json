@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T19:36:23+00:00",
+ "atualizado_em": "2026-12-21T00:44:45+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
   {
@@ -1477,6 +1477,22 @@
    "inicio_utc": "2026-12-20T14:00:00+00:00",
    "placar": "1-2",
    "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "HEROIC",
+   "time_b": "B8",
+   "inicio_utc": "2026-12-20T18:05:00+00:00",
+   "placar": "2-0",
+   "torneio": "DraculaN Season 8",
+   "leitor": 2
+  },
+  {
+   "time_a": "9z Team",
+   "time_b": "PAPAGAIO",
+   "inicio_utc": "2026-12-20T20:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "Punto Gamers Cup 2026 Season 2",
    "leitor": 2
   }
  ]

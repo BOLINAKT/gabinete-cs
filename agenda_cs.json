@@ -1,51 +1,6 @@
 {
- "lido_em": "2026-12-20T19:36:22Z",
+ "lido_em": "2026-12-21T00:44:44Z",
  "jogos": [
-  {
-   "pagina": "BetBoom/Streamers Battle/7",
-   "tier": "B",
-   "inicio_utc": "2026-12-20T18:00:00Z",
-   "time1": "team overdrive",
-   "time2": "team strogo",
-   "bo": 3,
-   "mapas_jogados": 1
-  },
-  {
-   "pagina": "DraculaN/Season 8",
-   "tier": "B",
-   "inicio_utc": "2026-12-20T18:05:00Z",
-   "time1": "heroic",
-   "time2": "b8",
-   "bo": 3,
-   "mapas_jogados": 1
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/Europe",
-   "tier": "C",
-   "inicio_utc": "2026-12-20T18:30:00Z",
-   "time1": "falcons force",
-   "time2": "ttg esports",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CCT/2026/Europe/Contenders 12",
-   "tier": "C",
-   "inicio_utc": "2026-12-20T19:15:00Z",
-   "time1": "dnk",
-   "time2": "haze.ru",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Punto Gamers Cup/2026/Season 2",
-   "tier": "C",
-   "inicio_utc": "2026-12-20T20:00:00Z",
-   "time1": "9z",
-   "time2": "papagaio",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
   {
    "pagina": "CCT/2026/Europe/Contenders 12",
    "tier": "C",
@@ -63,6 +18,15 @@
    "time2": "underworld",
    "bo": 3,
    "mapas_jogados": 0
+  },
+  {
+   "pagina": "Punto Gamers Cup/2026/Season 2",
+   "tier": "C",
+   "inicio_utc": "2026-12-20T22:40:00Z",
+   "time1": "shinden",
+   "time2": "9z",
+   "bo": 3,
+   "mapas_jogados": 1
   },
   {
    "pagina": "ESEA/Season 59/Finals/North America",
@@ -98,6 +62,42 @@
    "time1": "team buster",
    "time2": "team shadowkek",
    "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "LG UltraGear/1000Hz Cup",
+   "tier": "C",
+   "inicio_utc": "2026-12-23T06:00:00Z",
+   "time1": "luntiki",
+   "time2": "elimai esports",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "LG UltraGear/1000Hz Cup",
+   "tier": "C",
+   "inicio_utc": "2026-12-23T06:00:00Z",
+   "time1": "alienn academy",
+   "time2": "dnk",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "LG UltraGear/1000Hz Cup",
+   "tier": "C",
+   "inicio_utc": "2026-12-23T06:00:00Z",
+   "time1": "depo",
+   "time2": "chaos enforcers",
+   "bo": 1,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "LG UltraGear/1000Hz Cup",
+   "tier": "C",
+   "inicio_utc": "2026-12-23T06:00:00Z",
+   "time1": "ww team",
+   "time2": "young27",
+   "bo": 1,
    "mapas_jogados": 0
   }
  ]
