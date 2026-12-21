@@ -1,42 +1,6 @@
 {
- "lido_em": "2026-12-21T00:44:44Z",
+ "lido_em": "2026-12-21T11:10:45Z",
  "jogos": [
-  {
-   "pagina": "CCT/2026/Europe/Contenders 12",
-   "tier": "C",
-   "inicio_utc": "2026-12-20T21:45:00Z",
-   "time1": "fortress",
-   "time2": "encelade",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/South America",
-   "tier": "C",
-   "inicio_utc": "2026-12-20T22:30:00Z",
-   "time1": "rush gaming",
-   "time2": "underworld",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Punto Gamers Cup/2026/Season 2",
-   "tier": "C",
-   "inicio_utc": "2026-12-20T22:40:00Z",
-   "time1": "shinden",
-   "time2": "9z",
-   "bo": 3,
-   "mapas_jogados": 1
-  },
-  {
-   "pagina": "ESEA/Season 59/Finals/North America",
-   "tier": "C",
-   "inicio_utc": "2026-12-21T01:30:00Z",
-   "time1": "marsborne",
-   "time2": "farmville",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
   {
    "pagina": "BetBoom/Streamers Battle/7",
    "tier": "B",
