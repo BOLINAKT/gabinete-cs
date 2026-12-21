@@ -510,9 +510,16 @@ def _aba_pesquisar(est) -> None:
     do mesmo precos_core.calcular dos jogos da agenda (jogo montado na hora, sem odd de casa)."""
     import tela_ml_cs as tm
     ativos = sorted([t for t, dt in est.ult.items() if dt >= est.desde], key=lambda t: str(t).lower())
+    # 21/12/2026: ir em "Jogos" e voltar apagava os dois times (o Streamlit descarta o valor de widget que sai da
+    # tela). A escolha fica guardada fora do widget e volta sozinha.
+    ss = st.session_state
+    for k in ("pq_a", "pq_b"):
+        if k not in ss and ss.get("_guarda_" + k) in ativos:
+            ss[k] = ss["_guarda_" + k]
     c1, c2 = st.columns(2)
     ta = c1.selectbox("Time da esquerda", ativos, index=None, placeholder="Digite o nome do time...", key="pq_a")
     tb = c2.selectbox("Time da direita", ativos, index=None, placeholder="Digite o nome do time...", key="pq_b")
+    ss["_guarda_pq_a"], ss["_guarda_pq_b"] = ta, tb
     if not ta or not tb:
         st.caption(f"Escolha os dois times ({len(ativos)} com jogo no último ano).")
         return
