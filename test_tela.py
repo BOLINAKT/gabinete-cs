@@ -252,3 +252,23 @@ class TestTerminou(unittest.TestCase):
         e = self._est([])
         t = [{"time_a": "Astralis", "time_b": "BB", "inicio_utc": "2026-12-04T09:00:00+00:00", "placar": "2-1"}]
         self.assertTrue(pc.terminou(e, "Astralis", "BetBoom Team", "2026-12-04T10:00:00Z", t, 3))
+
+
+class TestMesmoJogoNomesDiferentes(unittest.TestCase):
+    def test_bb_team_e_betboom_sao_o_mesmo_jogo(self):
+        # 21/12/2026: a agenda escreve "BB Team"/"PaiN Gaming", a Pinnacle "BB Team"/"paiN"; o modelo casa
+        # os dois em "BetBoom Team"/"paiN Gaming". Tem de virar UM jogo, com a odd.
+        import pandas as pd
+
+        class E:
+            def casar(self, nome):
+                return ({"BB Team": "BetBoom Team", "PaiN Gaming": "paiN Gaming", "paiN": "paiN Gaming"}.get(nome),
+                        "exato")
+        agenda = {"jogos": [{"pagina": "X/2026", "time1": "PaiN Gaming", "time2": "BB Team",
+                             "inicio_utc": "2026-12-20T14:00:00Z", "bo": 3}]}
+        odds = {"lido_em": "2026-12-20T08:00:00Z", "linhas": [], "jogos": [
+            {"id": 9, "casa": "BB Team", "fora": "paiN", "liga": "CS2 - X", "bo": 3,
+             "inicio_utc": "2026-12-20T14:00:00Z"}]}
+        m = pc.montar_jogos(E(), agenda, odds, agora=pd.Timestamp("2026-12-20 08:00"))
+        self.assertEqual(len(m["jogos"]), 1)
+        self.assertEqual(m["jogos"][0]["fonte"], "liquipedia+pinnacle")

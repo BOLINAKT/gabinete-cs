@@ -389,14 +389,20 @@ def montar_jogos(est: Estado, agenda: dict, odds: dict, agora=None, dias: int = 
     agora = agora if agora is not None else pd.Timestamp.utcnow().tz_localize(None)
     mapa = json.loads((RAIZ / "times_canonicos.json").read_text(encoding="utf-8"))
     pin = list(odds.get("jogos") or [])
-    casados = {pg["id"]: frozenset(t for t, _ in (est.casar(pg["casa"]), est.casar(pg["fora"])) if t) for pg in pin}
+    # 21/12/2026: os DOIS lados pelo mesmo caminho (canonico -> casar do modelo). Antes a agenda ficava so no
+    # canonico e a Pinnacle no casar: "BB Team" x "BetBoom Team", "PaiN Gaming" x "paiN Gaming" nao batiam e o
+    # jogo aparecia duas vezes, uma delas "sem odd ainda" (10 de 75 jogos com Pinnacle de 30/11 a 21/12).
+    def _id_time(nome):
+        c = be.canonico(nome, mapa)
+        return est.casar(c)[0] or est.casar(nome)[0] or c
+    casados = {pg["id"]: frozenset((_id_time(pg["casa"]), _id_time(pg["fora"]))) for pg in pin}
     usados, fora = set(), []
     for a in (agenda or {}).get("jogos", []):
         ini = pd.Timestamp(a["inicio_utc"]).tz_localize(None)
         if not (agora - pd.Timedelta(hours=8) <= ini <= agora + pd.Timedelta(days=dias)):
             continue
         ta, tb = be.canonico(a["time1"], mapa), be.canonico(a["time2"], mapa)
-        par = frozenset((ta, tb))
+        par = frozenset((_id_time(a["time1"]), _id_time(a["time2"])))
         g = next((pg for pg in pin if pg["id"] not in usados and casados[pg["id"]] == par and pg.get("inicio_utc")
                   and abs(pd.Timestamp(pg["inicio_utc"]).tz_localize(None) - ini) <= pd.Timedelta(hours=JANELA_CASAR_H)),
                  None)
