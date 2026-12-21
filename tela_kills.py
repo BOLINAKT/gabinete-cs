@@ -352,6 +352,10 @@ def _buscar_cito() -> dict:
 
 
 # ----------------------------------------------------------------- tela
+def _marcar(estado, chave) -> None:
+    estado[chave] = True
+
+
 def cartoes(m, df, time_id, props: list, n_mapas: int, manual: dict | None = None) -> list:
     """Um cartao por jogador do elenco atual. Linha = a que voce DIGITOU da Stake; senao a que MAIS casas
     oferecem; senao a justa do modelo. Lado que entra = o de odd justa menor. Embaixo de cada lado: a odd da
@@ -558,18 +562,20 @@ def render(st, casa: str | None = None, fora: str | None = None, chave: str = "k
             with c1:
                 pid = st.selectbox("Jogador", list(rot), format_func=rot.get, key=f"{chave}_pid")
             ant = manual.get(pid) or (linha_justa(m, pid, n_mapas), 0.0, 0.0)
+            # 21/12/2026: mexer SO na linha ja leva o cartao para ela (antes so trocava depois de digitar a odd)
+            tocou = f"{chave}_Ltocou_{pid}"
             with c2:
                 L = st.number_input("Linha (mapa)", min_value=0.5, max_value=79.5, step=1.0, value=float(ant[0]),
-                                    key=f"{chave}_L_{pid}")
+                                    key=f"{chave}_L_{pid}", on_change=_marcar, args=(st.session_state, tocou))
             with c3:
                 oo = st.number_input("Odd over", min_value=0.0, value=float(ant[1]), step=0.01, key=f"{chave}_oo_{pid}")
             with c4:
                 ou = st.number_input("Odd under", min_value=0.0, value=float(ant[2]), step=0.01, key=f"{chave}_ou_{pid}")
-            if oo > 1 or ou > 1:
+            if oo > 1 or ou > 1 or st.session_state.get(tocou):
                 manual[pid] = (L, oo, ou)
             else:
                 manual.pop(pid, None)
-            st.caption("Digite a odd e o cartão do jogador muda para a linha da Stake (borda dourada).")
+            st.caption("Mude a linha ou digite a odd: o cartão do jogador passa para a linha da Stake (borda dourada).")
     with c_du, st.container(key=f"kduelo_{chave}"):
         st.markdown('<div class="ktit" style="color:#2daac4">Duelo · quem mata mais</div>', unsafe_allow_html=True)
         if not (ea.empty or eb.empty):
