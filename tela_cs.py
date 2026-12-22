@@ -326,6 +326,18 @@ CSS_MAPAS = """
 _COLS = (("w5", "5"), ("w10", "10"), ("w20", "20"), ("ano", "ano"))
 
 
+CSS_MAPAS_CEL = """
+<style>
+  .m-cel { display:none; }
+  @media (max-width: 600px) {
+    .m-cheia { display:none; } .m-cel { display:block; }
+    .m-cel .mt { min-width:0; } .m-cel .mt td { padding:4px 2px; } .m-cel .mt th { padding:6px 2px; }
+    .m-cel .mt td.mapa { min-width:0; font-size:12.5px; } .m-cel .pk { display:block; margin:2px auto 0; width:max-content; }
+  }
+</style>
+"""
+
+
 def _cel_wr(v, n) -> str:
     if not n:
         return '<td class="vazio"><span class="p">-</span><span class="q">0 jogos</span></td>'
@@ -356,19 +368,25 @@ def html_mapas(j) -> str:
         if vt.get("ban_" + lado) == m:
             return '<span class="pk ban">ban?</span>'
         return ""
-    sub = "".join("<th>{}</th>".format(r) for _, r in _COLS)
-    cab = ('<tr><th class="time" colspan="5">{}</th><th></th><th class="time" colspan="5">{}</th></tr>'
-           '<tr><th>joga</th>{}<th>Mapa</th>{}<th>joga</th></tr>').format(
-        escape(j["casa"]), escape(j["fora"]), "".join(reversed([f"<th>{r}</th>" for _, r in _COLS])), sub)
-    linhas = []
-    for m in pool:
-        fa, fb = (ma or {}).get(m), (mb or {}).get(m)
-        esq = (_cel_joga(fa, tag(m, "a")) + "".join(_cel_wr(*fa[k]) for k, _ in reversed(_COLS))) if fa \
-            else '<td colspan="5" class="vazio">-</td>'
-        dir_ = ("".join(_cel_wr(*fb[k]) for k, _ in _COLS) + _cel_joga(fb, tag(m, "b"))) if fb \
-            else '<td colspan="5" class="vazio">-</td>'
-        linhas.append(f'<tr>{esq}<td class="mapa">{escape(m)}</td>{dir_}</tr>')
-    return (CSS_MAPAS + '<div class="mapas"><table class="mt">' + cab + "".join(linhas) + "</table></div>"
+    def _tabela(cols, classe):
+        n = len(cols) + 1
+        sub = "".join("<th>{}</th>".format(r) for _, r in cols)
+        cab = ('<tr><th class="time" colspan="{n}">{}</th><th></th><th class="time" colspan="{n}">{}</th></tr>'
+               '<tr><th>joga</th>{}<th>Mapa</th>{}<th>joga</th></tr>').format(
+            escape(j["casa"]), escape(j["fora"]), "".join(reversed([f"<th>{r}</th>" for _, r in cols])), sub, n=n)
+        linhas = []
+        for m in pool:
+            fa, fb = (ma or {}).get(m), (mb or {}).get(m)
+            esq = (_cel_joga(fa, tag(m, "a")) + "".join(_cel_wr(*fa[k]) for k, _ in reversed(cols))) if fa \
+                else f'<td colspan="{n}" class="vazio">-</td>'
+            dir_ = ("".join(_cel_wr(*fb[k]) for k, _ in cols) + _cel_joga(fb, tag(m, "b"))) if fb \
+                else f'<td colspan="{n}" class="vazio">-</td>'
+            linhas.append(f'<tr>{esq}<td class="mapa">{escape(m)}</td>{dir_}</tr>')
+        return f'<div class="mapas {classe}"><table class="mt">' + cab + "".join(linhas) + "</table></div>"
+    # 22/12/2026 CELULAR: a tabela cheia (11 colunas, 760 px) escondia o nome do mapa no meio; na tela estreita
+    # entra a compacta (joga, ano, 5 | Mapa | 5, ano, joga) -- os mesmos numeros, sem rolar para o lado.
+    compacta = tuple(c for c in _COLS if c[0] in ("w5", "ano"))
+    return (CSS_MAPAS + CSS_MAPAS_CEL + _tabela(_COLS, "m-cheia") + _tabela(compacta, "m-cel") +
             '<div class="nota"><b>Só jogos de CS2</b> (desde 27/09/2023). <b>5 / 10 / 20</b>: vitórias nos últimos 5, 10 e 20 jogos do time NAQUELE mapa; '
             '<b>ano</b>: últimos 365 dias. Verde ≥ 60%, vermelho ≤ 40% (com 3+ jogos). <b>joga</b>: quanto dos '
             'mapas do time nos últimos 6 meses foi esse — o que mais joga costuma ser o pick (<b>pick?</b>), o '
@@ -531,4 +549,6 @@ def altura_melhores(n, limite=15) -> int:
 
 
 def pagina(corpo: str) -> str:
-    return "<!doctype html><html><head><meta charset='utf-8'>" + CSS + "</head><body>" + corpo + "</body></html>"
+    from auto_altura import SCRIPT as _AUTO   # 22/12/2026: bloco ajusta a propria altura (celular cortava)
+    return ("<!doctype html><html><head><meta charset='utf-8'>" + CSS + "</head><body>" + corpo + _AUTO
+            + "</body></html>")

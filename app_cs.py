@@ -105,18 +105,31 @@ st.markdown("""
 <style>
   .block-container { padding-top: 1.6rem; }
   .st-key-gaveta_dia div[role="radiogroup"], .st-key-gaveta_jogo div[role="radiogroup"] { gap: 6px; }
-  .st-key-gaveta_tela div[role="radiogroup"] { gap: 4px; border-bottom: 1px solid rgba(255,255,255,0.12); margin-bottom: 8px; }
+  .st-key-gaveta_tela div[role="radiogroup"] { gap: 4px; border-bottom: 1px solid rgba(128,128,128,0.35); margin-bottom: 8px; }
   .st-key-gaveta_tela div[role="radiogroup"] > label { padding: 6px 16px; margin: 0; border-bottom: 2px solid transparent; }
   .st-key-gaveta_tela div[role="radiogroup"] > label:has(input:checked) { border-bottom-color: #2daac4; font-weight: 700; }
   .st-key-gaveta_tela div[role="radiogroup"] > label > div:first-child { display: none; }
   .st-key-gaveta_dia div[role="radiogroup"] > label, .st-key-gaveta_jogo div[role="radiogroup"] > label {
-      background: rgba(255,255,255,0.035); border: 1px solid rgba(255,255,255,0.12); border-radius: 10px;
+      background: rgba(128,128,128,0.06); border: 1px solid rgba(128,128,128,0.35); border-radius: 10px;
       padding: 6px 12px; margin: 0; }
   .st-key-gaveta_dia div[role="radiogroup"] > label:has(input:checked),
   .st-key-gaveta_jogo div[role="radiogroup"] > label:has(input:checked) {
       border-color: #2daac4; box-shadow: inset 0 0 0 1px #2daac4; }
   .st-key-gaveta_dia div[role="radiogroup"] > label > div:first-child,
   .st-key-gaveta_jogo div[role="radiogroup"] > label > div:first-child { display: none; }
+  /* 22/12/2026 CELULAR: titulo menor, margens menores, botoes de dia/jogo mais compactos, abas sem quebrar */
+  @media (max-width: 640px) {
+    .block-container { padding-left: 0.8rem; padding-right: 0.8rem; }
+    .block-container h1 { font-size: 1.7rem; padding: 0.2rem 0 0.4rem 0; }
+    .st-key-gaveta_tela div[role="radiogroup"] > label { padding: 6px 14px; }
+    .st-key-gaveta_dia div[role="radiogroup"] > label { padding: 5px 10px; }
+    .st-key-gaveta_jogo div[role="radiogroup"] > label { width: 100%; padding: 6px 10px; }
+    .st-key-gaveta_jogo div[role="radiogroup"] > label p { white-space: normal; }
+    /* mapas do veto: 2 por linha e mais baixos (eram 7 botoes de 96 px um embaixo do outro) */
+    [data-testid="stColumn"]:has([class*="st-key-mcard_"]) { min-width: calc(50% - 0.5rem) !important;
+        flex: 1 1 calc(50% - 0.5rem) !important; }
+    [class*="st-key-mcard_"] button { height: 64px !important; }
+  }
 </style>
 """, unsafe_allow_html=True)
 

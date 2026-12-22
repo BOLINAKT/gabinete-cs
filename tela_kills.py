@@ -21,6 +21,7 @@ import numpy as np
 import pandas as pd
 
 import coletor_cito as cc
+from auto_altura import SCRIPT as _AUTO   # 22/12/2026: bloco ajusta a propria altura (celular)
 import kills_jogador as kj
 
 PARAMS = dict(a_jog=150, b_adv=300, meia_vida=None, com_adv=False)   # escolhido na dobra A
@@ -587,12 +588,12 @@ def render(st, casa: str | None = None, fora: str | None = None, chave: str = "k
             with c2:
                 pb = st.selectbox(nomes[ib], list(rb), format_func=rb.get, key=f"{chave}_pb")
             ga, em, gb = kj.p_duelo(m, pa, pb, n_mapas)
-            components.html(html_duelo(ra[pa], rb[pb], ga, em, gb), height=122, scrolling=False)
+            components.html(html_duelo(ra[pa], rb[pb], ga, em, gb) + _AUTO, height=122, scrolling=False)
 
     ps = props_do_jogo(info["props"], {ia, ib}, inicio_utc)
     times_cart = [(nomes[tid], cartoes(m, df, tid, ps, n_mapas, manual)) for tid in (ia, ib)]
     n_lin = max([len(c) for _, c in times_cart] or [1])
-    components.html(html_cartoes(times_cart, n_mapas), height=70 + 104 * n_lin, scrolling=False)
+    components.html(html_cartoes(times_cart, n_mapas) + _AUTO, height=70 + 104 * n_lin, scrolling=False)
     if info.get("erro"):
         st.caption(f"⚠ A Cito não deu as linhas das casas agora ({info['erro']}); o teste grátis ia até 13/12/2026.")
     else:

@@ -117,7 +117,13 @@ CSS_ML = """
   .mmeio .pc { display:flex; justify-content:space-between; font-size:11.5px; color:var(--fraco); margin-top:3px; }
   .forte { font-weight:800; }
   @media (max-width: 640px) { .justos { grid-template-columns:1fr; } .mrow { grid-template-columns:90px 1fr 1fr; }
-                              .mmeio { display:none; } .nome { font-size:16px; } }
+                              .mmeio { display:none; } .nome { font-size:16px; }
+                              /* 22/12/2026 celular: logo largo (VITALITY, MOUZ) cobria o rating e saia da tela */
+                              .conf { padding:12px 12px 10px; } .conf-topo { gap:6px; }
+                              .lado, .lado.dir { flex-direction:column; text-align:center; gap:6px; }
+                              .escudo { height:38px; min-width:0; max-width:100%; }
+                              .escudo img { max-height:38px; max-width:100%; }
+                              .escudo.sem { width:38px; height:38px; font-size:14px; } }
 </style>
 """ .replace("@A@", COR_A).replace("@B@", COR_B)
 
