@@ -4299,6 +4299,12 @@
 "pendente": false,
 "tier": "S"
 },
+"BLAST/Bounty/2026/Season 1/Online": {
+"fim": "2026-01-18",
+"inicio": "2026-01-13",
+"pendente": true,
+"tier": "A"
+},
 "BLAST/Bounty/2026/Season 1/Qualifier": {
 "fim": "2026-01-18",
 "inicio": "2026-01-13",
@@ -4310,6 +4316,12 @@
 "inicio": "2026-07-30",
 "pendente": false,
 "tier": "S"
+},
+"BLAST/Bounty/2026/Season 2/Online": {
+"fim": "2026-07-26",
+"inicio": "2026-07-21",
+"pendente": true,
+"tier": "A"
 },
 "BLAST/Bounty/2026/Season 2/Qualifier": {
 "fim": "2026-07-26",
