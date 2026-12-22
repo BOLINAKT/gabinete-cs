@@ -4302,7 +4302,7 @@
 "BLAST/Bounty/2026/Season 1/Online": {
 "fim": "2026-01-18",
 "inicio": "2026-01-13",
-"pendente": true,
+"pendente": false,
 "tier": "A"
 },
 "BLAST/Bounty/2026/Season 1/Qualifier": {
@@ -4320,7 +4320,7 @@
 "BLAST/Bounty/2026/Season 2/Online": {
 "fim": "2026-07-26",
 "inicio": "2026-07-21",
-"pendente": true,
+"pendente": false,
 "tier": "A"
 },
 "BLAST/Bounty/2026/Season 2/Qualifier": {
@@ -38026,6 +38026,11 @@
 "FASTCUP/TOPSKIN Cup/7": {
 "fim": "2026-11-14",
 "inicio": "2026-11-14",
+"tier": "C"
+},
+"FASTCUP/TOPSKIN Cup/8": {
+"fim": "2026-12-19",
+"inicio": "2026-12-19",
 "tier": "C"
 },
 "FASTCUP/TROPICS/1": {
