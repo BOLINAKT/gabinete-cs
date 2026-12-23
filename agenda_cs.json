@@ -1,15 +1,6 @@
 {
- "lido_em": "2026-12-22T19:39:32Z",
+ "lido_em": "2026-12-23T01:44:16Z",
  "jogos": [
-  {
-   "pagina": "BetBoom/Streamers Battle/7",
-   "tier": "B",
-   "inicio_utc": "2026-12-22T18:00:00Z",
-   "time1": "team solo",
-   "time2": "team aunkere",
-   "bo": 3,
-   "mapas_jogados": 1
-  },
   {
    "pagina": "LG UltraGear/1000Hz Cup",
    "tier": "C",
@@ -52,6 +43,69 @@
    "inicio_utc": "2026-12-23T12:00:00Z",
    "time1": "team vladragovsky",
    "time2": "team shadowkek",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "BetBoom/Streamers Battle/7",
+   "tier": "B",
+   "inicio_utc": "2026-12-23T15:00:00Z",
+   "time1": "team solo",
+   "time2": "team overdrive",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CyberClash/Season 3",
+   "tier": "C",
+   "inicio_utc": "2026-12-25T12:00:00Z",
+   "time1": "ww team",
+   "time2": "luntiki",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "CyberClash/Season 3",
+   "tier": "C",
+   "inicio_utc": "2026-12-25T15:00:00Z",
+   "time1": "nemesis",
+   "time2": "young27",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "VOID/Masters/2026",
+   "tier": "C",
+   "inicio_utc": "2026-12-25T17:00:00Z",
+   "time1": "lvg",
+   "time2": "dqzs",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "VOID/Masters/2026",
+   "tier": "C",
+   "inicio_utc": "2026-12-25T19:00:00Z",
+   "time1": "5star",
+   "time2": "beast gaming",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "VOID/Masters/2026",
+   "tier": "C",
+   "inicio_utc": "2026-12-25T21:00:00Z",
+   "time1": "kaleido gaming",
+   "time2": "mos",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "VOID/Masters/2026",
+   "tier": "C",
+   "inicio_utc": "2026-12-25T23:00:00Z",
+   "time1": "huns",
+   "time2": "wxm",
    "bo": 3,
    "mapas_jogados": 0
   }
