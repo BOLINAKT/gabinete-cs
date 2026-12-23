@@ -1,15 +1,15 @@
 {
- "coletado_em": "2026-12-23T10:52:28+00:00",
+ "coletado_em": "2026-12-23T18:12:05+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=100780",
  "partidas": [
   {
    "time_a": "Bad Beavers",
    "time_b": "KOMANDA",
-   "p_a": 0.305,
-   "p_b": 0.695,
+   "p_a": 0.255,
+   "p_b": 0.745,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.05,
-   "liquidez": 1213.2456,
+   "spread": 0.09,
+   "liquidez": 2257.921,
    "volume": 60.427778,
    "bo": 3,
    "torneio": "United21 Playoffs",
@@ -25,9 +25,9 @@
       "Bad Beavers",
       "KOMANDA"
      ],
-     "p1": 0.46,
-     "spread": 0.66,
-     "liquidez": 93.0485
+     "p1": 0.495,
+     "spread": 0.59,
+     "liquidez": 149.0756
     },
     {
      "tipo": "child_moneyline",
@@ -38,9 +38,9 @@
       "Bad Beavers",
       "KOMANDA"
      ],
-     "p1": 0.525,
-     "spread": 0.77,
-     "liquidez": 78.4169
+     "p1": 0.44,
+     "spread": 0.44,
+     "liquidez": 140.5654
     },
     {
      "tipo": "totals",
@@ -51,21 +51,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.425,
-     "spread": 0.15,
-     "liquidez": 298.8152
+     "p1": 0.42,
+     "spread": 0.12,
+     "liquidez": 963.7891
     }
    ]
   },
   {
    "time_a": "WW Team",
    "time_b": "LUNTIKI",
-   "p_a": 0.355,
-   "p_b": 0.645,
+   "p_a": 0.275,
+   "p_b": 0.725,
    "fonte_preco": "meio_do_livro",
    "spread": 0.03,
-   "liquidez": 4035.576,
-   "volume": 4.194079,
+   "liquidez": 12470.54925162,
+   "volume": 11714.7808,
    "bo": 3,
    "torneio": "CyberClash Playoffs",
    "inicio_utc": "2026-12-25 12:00:00+00",
@@ -80,9 +80,9 @@
       "WW Team",
       "LUNTIKI"
      ],
-     "p1": 0.39,
-     "spread": 0.04,
-     "liquidez": 2867.739
+     "p1": 0.375,
+     "spread": 0.03,
+     "liquidez": 6086.91955313
     },
     {
      "tipo": "child_moneyline",
@@ -93,9 +93,9 @@
       "WW Team",
       "LUNTIKI"
      ],
-     "p1": 0.395,
-     "spread": 0.07,
-     "liquidez": 1539.2885
+     "p1": 0.32,
+     "spread": 0.04,
+     "liquidez": 3530.85449434
     },
     {
      "tipo": "totals",
@@ -106,9 +106,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.44,
-     "spread": 0.04,
-     "liquidez": 1410.4046
+     "p1": 0.435,
+     "spread": 0.03,
+     "liquidez": 2484.2144
     },
     {
      "tipo": "map_handicap",
@@ -119,131 +119,21 @@
       "LUNTIKI",
       "WW Team"
      ],
-     "p1": 0.395,
-     "spread": 0.03,
-     "liquidez": 1447.1166
-    }
-   ]
-  },
-  {
-   "time_a": "VOIT",
-   "time_b": "Invicta",
-   "p_a": 0.36,
-   "p_b": 0.64,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 10612.66769711,
-   "volume": 549.481314,
-   "bo": 3,
-   "torneio": "United21 Playoffs",
-   "inicio_utc": "2026-12-23 11:30:00+00",
-   "evento": "cs2-voit-invict1-2026-12-23",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: VOIT vs Invicta - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "VOIT",
-      "Invicta"
-     ],
-     "p1": 0.435,
-     "spread": 0.07,
-     "liquidez": 5708.7152
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: VOIT vs Invicta - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "VOIT",
-      "Invicta"
-     ],
-     "p1": 0.44,
-     "spread": 0.12,
-     "liquidez": 3814.0909
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.475,
-     "spread": 0.07,
-     "liquidez": 2571.8035
-    }
-   ]
-  },
-  {
-   "time_a": "Passion Academy",
-   "time_b": "Esport Academy Copenhagen",
-   "p_a": 0.24,
-   "p_b": 0.76,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.08,
-   "liquidez": 3049.0731,
-   "volume": 5.0,
-   "bo": 3,
-   "torneio": "United21 Playoffs",
-   "inicio_utc": "2026-12-24 11:30:00+00",
-   "evento": "cs2-psna-eac-2026-12-24",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Passion Academy vs Esport Academy Copenhagen - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "Passion Academy",
-      "Esport Academy Copenhagen"
-     ],
-     "p1": 0.42,
-     "spread": 0.1,
-     "liquidez": 240.2309
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Passion Academy vs Esport Academy Copenhagen - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "Passion Academy",
-      "Esport Academy Copenhagen"
-     ],
-     "p1": 0.345,
-     "spread": 0.25,
-     "liquidez": 154.2563
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.435,
-     "spread": 0.23,
-     "liquidez": 190.903
+     "p1": 0.445,
+     "spread": 0.05,
+     "liquidez": 5018.8789
     }
    ]
   },
   {
    "time_a": "Team Nemesis",
    "time_b": "Young27",
-   "p_a": 0.845,
-   "p_b": 0.155,
+   "p_a": 0.795,
+   "p_b": 0.205,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.03,
-   "liquidez": 5107.07514701,
-   "volume": 5.882353,
+   "spread": 0.01,
+   "liquidez": 7559.0765,
+   "volume": 2118.68024,
    "bo": 3,
    "torneio": "CyberClash Playoffs",
    "inicio_utc": "2026-12-25 15:00:00+00",
@@ -258,9 +148,9 @@
       "Team Nemesis",
       "Young27"
      ],
-     "p1": 0.77,
-     "spread": 0.04,
-     "liquidez": 4281.6559
+     "p1": 0.755,
+     "spread": 0.03,
+     "liquidez": 4206.2262
     },
     {
      "tipo": "child_moneyline",
@@ -271,9 +161,9 @@
       "Team Nemesis",
       "Young27"
      ],
-     "p1": 0.765,
-     "spread": 0.05,
-     "liquidez": 3973.5472
+     "p1": 0.76,
+     "spread": 0.04,
+     "liquidez": 4371.9699
     },
     {
      "tipo": "totals",
@@ -284,9 +174,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.32,
-     "spread": 0.04,
-     "liquidez": 2014.666
+     "p1": 0.345,
+     "spread": 0.03,
+     "liquidez": 2412.9734
     },
     {
      "tipo": "map_handicap",
@@ -297,76 +187,21 @@
       "Team Nemesis",
       "Young27"
      ],
-     "p1": 0.625,
-     "spread": 0.03,
-     "liquidez": 2357.58
-    }
-   ]
-  },
-  {
-   "time_a": "Team VladRagovsky",
-   "time_b": "Team Shadowkek",
-   "p_a": 0.585,
-   "p_b": 0.415,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 4033.2624,
-   "volume": 654.857178,
-   "bo": 3,
-   "torneio": "BetBoom Streamers Battle Playoffs",
-   "inicio_utc": "2026-12-23 15:00:00+00",
-   "evento": "cs2-vladra-shad-2026-12-23",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Team VladRagovsky vs Team Shadowkek - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "Team VladRagovsky",
-      "Team Shadowkek"
-     ],
-     "p1": 0.6,
-     "spread": 0.14,
-     "liquidez": 200.0322
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Team VladRagovsky vs Team Shadowkek - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "Team VladRagovsky",
-      "Team Shadowkek"
-     ],
-     "p1": 0.595,
-     "spread": 0.15,
-     "liquidez": 266.9077
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.4,
-     "spread": 0.14,
-     "liquidez": 1417.731
+     "p1": 0.61,
+     "spread": 0.02,
+     "liquidez": 2801.55540833
     }
    ]
   },
   {
    "time_a": "Team Solo",
    "time_b": "Team OverDrive",
-   "p_a": 0.5,
-   "p_b": 0.5,
+   "p_a": 0.53,
+   "p_b": 0.47,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 1614.5043,
-   "volume": 20.330689,
+   "spread": 0.04,
+   "liquidez": 1761.2183,
+   "volume": 182.624443,
    "bo": 3,
    "torneio": "BetBoom Streamers Battle Playoffs",
    "inicio_utc": "2026-12-24 10:00:00+00",
@@ -381,9 +216,9 @@
       "Team Solo",
       "Team OverDrive"
      ],
-     "p1": 0.35,
-     "spread": 0.56,
-     "liquidez": 23.946
+     "p1": 0.53,
+     "spread": 0.22,
+     "liquidez": 97.6549
     },
     {
      "tipo": "child_moneyline",
@@ -394,9 +229,9 @@
       "Team Solo",
       "Team OverDrive"
      ],
-     "p1": 0.365,
-     "spread": 0.53,
-     "liquidez": 37.8558
+     "p1": 0.59,
+     "spread": 0.34,
+     "liquidez": 88.6382
     },
     {
      "tipo": "totals",
@@ -407,9 +242,119 @@
       "Over",
       "Under"
      ],
-     "p1": 0.47,
-     "spread": 0.22,
-     "liquidez": 63.8067
+     "p1": 0.445,
+     "spread": 0.11,
+     "liquidez": 68.7058
+    }
+   ]
+  },
+  {
+   "time_a": "Elimai Esports",
+   "time_b": "WW Team",
+   "p_a": 0.19,
+   "p_b": 0.81,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.16,
+   "liquidez": 435.5732442,
+   "volume": 29.966668,
+   "bo": 3,
+   "torneio": "LG UltraGear Cup Playoffs",
+   "inicio_utc": "2026-12-24 09:00:00+00",
+   "evento": "cs2-eli3-ww-2026-12-24",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Elimai Esports vs WW Team - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Elimai Esports",
+      "WW Team"
+     ],
+     "p1": 0.505,
+     "spread": 0.83,
+     "liquidez": 84.6962
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Elimai Esports vs WW Team - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Elimai Esports",
+      "WW Team"
+     ],
+     "p1": 0.505,
+     "spread": 0.87,
+     "liquidez": 85.6846
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.425,
+     "spread": 0.23,
+     "liquidez": 71.7186
+    }
+   ]
+  },
+  {
+   "time_a": "LUNTIKI",
+   "time_b": "Young27",
+   "p_a": 0.73,
+   "p_b": 0.27,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.34,
+   "liquidez": 315.5498,
+   "volume": null,
+   "bo": 3,
+   "torneio": "LG UltraGear Cup Playoffs",
+   "inicio_utc": "2026-12-24 12:00:00+00",
+   "evento": "cs2-lun-young2-2026-12-24",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: LUNTIKI vs Young27 - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "LUNTIKI",
+      "Young27"
+     ],
+     "p1": 0.495,
+     "spread": 0.81,
+     "liquidez": 99.8991
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: LUNTIKI vs Young27 - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "LUNTIKI",
+      "Young27"
+     ],
+     "p1": 0.51,
+     "spread": 0.8,
+     "liquidez": 108.5581
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.58,
+     "spread": 0.7,
+     "liquidez": 44.7991
     }
    ]
   }
