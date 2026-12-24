@@ -1,16 +1,16 @@
 {
- "coletado_em": "2026-12-24T11:55:54+00:00",
+ "coletado_em": "2026-12-24T19:13:57+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=100780",
  "partidas": [
   {
    "time_a": "WW Team",
    "time_b": "LUNTIKI",
-   "p_a": 0.285,
-   "p_b": 0.715,
+   "p_a": 0.275,
+   "p_b": 0.725,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 13106.68186752,
-   "volume": 12317.692856,
+   "liquidez": 14842.4467281,
+   "volume": 13254.153767,
    "bo": 3,
    "torneio": "CyberClash Playoffs",
    "inicio_utc": "2026-12-25 12:00:00+00",
@@ -25,9 +25,9 @@
       "WW Team",
       "LUNTIKI"
      ],
-     "p1": 0.365,
-     "spread": 0.03,
-     "liquidez": 7822.86035313
+     "p1": 0.36,
+     "spread": 0.02,
+     "liquidez": 8759.03655313
     },
     {
      "tipo": "child_moneyline",
@@ -40,7 +40,7 @@
      ],
      "p1": 0.33,
      "spread": 0.02,
-     "liquidez": 5556.166
+     "liquidez": 8070.2024
     },
     {
      "tipo": "totals",
@@ -51,9 +51,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.43,
+     "p1": 0.42,
      "spread": 0.02,
-     "liquidez": 4271.3928
+     "liquidez": 5990.59318816
     },
     {
      "tipo": "map_handicap",
@@ -64,21 +64,21 @@
       "LUNTIKI",
       "WW Team"
      ],
-     "p1": 0.445,
+     "p1": 0.435,
      "spread": 0.03,
-     "liquidez": 4736.1085
+     "liquidez": 6652.4177
     }
    ]
   },
   {
    "time_a": "Team Nemesis",
    "time_b": "Young27",
-   "p_a": 0.795,
-   "p_b": 0.205,
+   "p_a": 0.815,
+   "p_b": 0.185,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 8424.07583307,
-   "volume": 2522.906907,
+   "liquidez": 13068.30763646,
+   "volume": 3604.599695,
    "bo": 3,
    "torneio": "CyberClash Playoffs",
    "inicio_utc": "2026-12-25 15:00:00+00",
@@ -95,7 +95,7 @@
      ],
      "p1": 0.755,
      "spread": 0.03,
-     "liquidez": 5237.4909
+     "liquidez": 6675.2372
     },
     {
      "tipo": "child_moneyline",
@@ -106,9 +106,9 @@
       "Team Nemesis",
       "Young27"
      ],
-     "p1": 0.755,
-     "spread": 0.03,
-     "liquidez": 5102.5477
+     "p1": 0.745,
+     "spread": 0.01,
+     "liquidez": 6572.99528604
     },
     {
      "tipo": "totals",
@@ -119,9 +119,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.345,
-     "spread": 0.03,
-     "liquidez": 2808.6591
+     "p1": 0.34,
+     "spread": 0.02,
+     "liquidez": 3306.9767
     },
     {
      "tipo": "map_handicap",
@@ -132,131 +132,21 @@
       "Team Nemesis",
       "Young27"
      ],
-     "p1": 0.6,
-     "spread": 0.02,
-     "liquidez": 3462.45150655
-    }
-   ]
-  },
-  {
-   "time_a": "LUNTIKI",
-   "time_b": "Young27",
-   "p_a": 0.635,
-   "p_b": 0.365,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 60766.51326479,
-   "volume": 31039.417229,
-   "bo": 3,
-   "torneio": "LG UltraGear Cup Playoffs",
-   "inicio_utc": "2026-12-24 13:00:00+00",
-   "evento": "cs2-lun-young2-2026-12-24",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: LUNTIKI vs Young27 - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "LUNTIKI",
-      "Young27"
-     ],
-     "p1": 0.575,
+     "p1": 0.605,
      "spread": 0.01,
-     "liquidez": 26838.89429301
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: LUNTIKI vs Young27 - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "LUNTIKI",
-      "Young27"
-     ],
-     "p1": 0.6,
-     "spread": 0.04,
-     "liquidez": 25993.9821
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.46,
-     "spread": 0.04,
-     "liquidez": 4564.2035
-    }
-   ]
-  },
-  {
-   "time_a": "Team Aunkere",
-   "time_b": "Team Shadowkek",
-   "p_a": 0.515,
-   "p_b": 0.485,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.03,
-   "liquidez": 2920.298,
-   "volume": 302.792101,
-   "bo": 3,
-   "torneio": "BetBoom Streamers Battle Playoffs",
-   "inicio_utc": "2026-12-24 15:00:00+00",
-   "evento": "cs2-aunk-shad-2026-12-24",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Team Aunkere vs Team Shadowkek - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "Team Aunkere",
-      "Team Shadowkek"
-     ],
-     "p1": 0.505,
-     "spread": 0.07,
-     "liquidez": 1525.2006
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Team Aunkere vs Team Shadowkek - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "Team Aunkere",
-      "Team Shadowkek"
-     ],
-     "p1": 0.515,
-     "spread": 0.07,
-     "liquidez": 987.7311
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.48,
-     "spread": 0.04,
-     "liquidez": 386.2179
+     "liquidez": 9292.63170833
     }
    ]
   },
   {
    "time_a": "Lynn Vision",
    "time_b": "DQZS",
-   "p_a": 0.94,
-   "p_b": 0.06,
+   "p_a": 0.875,
+   "p_b": 0.125,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 1891.606569,
-   "volume": 511.792619,
+   "spread": 0.01,
+   "liquidez": 6306.97436004,
+   "volume": 2895.992768,
    "bo": 3,
    "torneio": "VOID Masters Group A",
    "inicio_utc": "2026-12-25 03:00:00+00",
@@ -271,9 +161,9 @@
       "Lynn Vision",
       "DQZS"
      ],
-     "p1": 0.925,
-     "spread": 0.05,
-     "liquidez": 1031.8789
+     "p1": 0.845,
+     "spread": 0.07,
+     "liquidez": 1835.2445
     },
     {
      "tipo": "child_moneyline",
@@ -284,9 +174,9 @@
       "Lynn Vision",
       "DQZS"
      ],
-     "p1": 0.925,
-     "spread": 0.05,
-     "liquidez": 1114.5115
+     "p1": 0.85,
+     "spread": 0.04,
+     "liquidez": 1407.2402
     },
     {
      "tipo": "totals",
@@ -297,9 +187,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.3,
-     "spread": 0.36,
-     "liquidez": 258.275
+     "p1": 0.265,
+     "spread": 0.15,
+     "liquidez": 632.0499
     }
    ]
   },
@@ -310,8 +200,8 @@
    "p_b": 0.475,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 6860.57926908,
-   "volume": 2526.706634,
+   "liquidez": 6612.95512611,
+   "volume": 3080.567077,
    "bo": 3,
    "torneio": "VOID Masters Group B",
    "inicio_utc": "2026-12-25 09:00:00+00",
@@ -326,9 +216,9 @@
       "The Huns Esports",
       "Wept Xyloid Melancholy"
      ],
-     "p1": 0.57,
-     "spread": 0.1,
-     "liquidez": 2762.27130194
+     "p1": 0.515,
+     "spread": 0.07,
+     "liquidez": 3011.69840194
     },
     {
      "tipo": "child_moneyline",
@@ -339,9 +229,9 @@
       "The Huns Esports",
       "Wept Xyloid Melancholy"
      ],
-     "p1": 0.48,
-     "spread": 0.02,
-     "liquidez": 1759.5623
+     "p1": 0.52,
+     "spread": 0.06,
+     "liquidez": 3158.4139
     },
     {
      "tipo": "totals",
@@ -352,9 +242,64 @@
       "Over",
       "Under"
      ],
-     "p1": 0.475,
-     "spread": 0.05,
-     "liquidez": 2502.6678
+     "p1": 0.48,
+     "spread": 0.04,
+     "liquidez": 2885.2887
+    }
+   ]
+  },
+  {
+   "time_a": "Team chopper",
+   "time_b": "Team OverDrive",
+   "p_a": 0.335,
+   "p_b": 0.665,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.03,
+   "liquidez": 5405.19,
+   "volume": 6499.377132,
+   "bo": 3,
+   "torneio": "BetBoom Streamers Battle Playoffs",
+   "inicio_utc": "2026-12-24 19:30:00+00",
+   "evento": "cs2-cho2-overdrive-2026-12-24",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Team chopper vs Team OverDrive - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Team chopper",
+      "Team OverDrive"
+     ],
+     "p1": 0.37,
+     "spread": 0.1,
+     "liquidez": 1546.2657
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Team chopper vs Team OverDrive - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Team chopper",
+      "Team OverDrive"
+     ],
+     "p1": 0.37,
+     "spread": 0.2,
+     "liquidez": 618.3877
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.54,
+     "spread": 0.04,
+     "liquidez": 992.4198
     }
    ]
   }
