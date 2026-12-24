@@ -1,55 +1,7 @@
 {
- "atualizado_em": "2026-12-24T01:50:59+00:00",
+ "atualizado_em": "2026-12-24T10:55:38+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "MOUZ",
-   "time_b": "100 Thieves",
-   "inicio_utc": "2026-12-03T04:00:00+00:00",
-   "placar": "2-1",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "Team Spirit",
-   "time_b": "Nemiga Gaming",
-   "inicio_utc": "2026-12-03T04:00:00+00:00",
-   "placar": "2-0",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "FUT Esports",
-   "time_b": "G2 Esports",
-   "inicio_utc": "2026-12-03T06:30:00+00:00",
-   "placar": "2-0",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "BB Team",
-   "time_b": "Legacy",
-   "inicio_utc": "2026-12-03T07:10:00+00:00",
-   "placar": "1-2",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "Team Falcons",
-   "time_b": "The One",
-   "inicio_utc": "2026-12-03T08:35:00+00:00",
-   "placar": "0-2",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "Team Vitality",
-   "time_b": "Astralis",
-   "inicio_utc": "2026-12-03T10:45:00+00:00",
-   "placar": "2-0",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
   {
    "time_a": "BIG",
    "time_b": "EYEBALLERS",
