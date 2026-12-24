@@ -1,5 +1,5 @@
 {
- "lido_em": "2026-12-23T19:19:52Z",
+ "lido_em": "2026-12-24T01:50:58Z",
  "jogos": [
   {
    "pagina": "LG UltraGear/1000Hz Cup",
@@ -11,11 +11,29 @@
    "mapas_jogados": 0
   },
   {
+   "pagina": "BetBoom/Streamers Battle/7",
+   "tier": "B",
+   "inicio_utc": "2026-12-24T10:00:00Z",
+   "time1": "team solo",
+   "time2": "team overdrive",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
    "pagina": "LG UltraGear/1000Hz Cup",
    "tier": "C",
    "inicio_utc": "2026-12-24T12:00:00Z",
    "time1": "luntiki",
    "time2": "young27",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "BetBoom/Streamers Battle/7",
+   "tier": "B",
+   "inicio_utc": "2026-12-24T15:00:00Z",
+   "time1": "team aunkere",
+   "time2": "team shadowkek",
    "bo": 3,
    "mapas_jogados": 0
   },
