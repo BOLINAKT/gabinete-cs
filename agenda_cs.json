@@ -1,23 +1,14 @@
 {
- "lido_em": "2026-12-25T11:04:16Z",
+ "lido_em": "2026-12-25T19:01:13Z",
  "jogos": [
   {
    "pagina": "CyberClash/Season 3",
    "tier": "C",
-   "inicio_utc": "2026-12-25T12:00:00Z",
-   "time1": "ww team",
-   "time2": "luntiki",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "CyberClash/Season 3",
-   "tier": "C",
-   "inicio_utc": "2026-12-25T15:00:00Z",
+   "inicio_utc": "2026-12-25T17:00:00Z",
    "time1": "nemesis",
    "time2": "young27",
    "bo": 3,
-   "mapas_jogados": 0
+   "mapas_jogados": 1
   },
   {
    "pagina": "VOID/Masters/2026",

@@ -1,18 +1,10 @@
 {
- "quando": "2026-12-25T11:04:17+00:00",
+ "quando": "2026-12-25T19:01:13+00:00",
  "fonte": "Liquipedia:Matches",
  "janela_dias": 21,
  "prazo_horas": 8,
- "series_conferidas": 141,
+ "series_conferidas": 135,
  "faltando": [
-  {
-   "inicio": "2026-12-04T14:00:00+00:00",
-   "a": "TYLOO",
-   "b": "Not A Squad Esports",
-   "liga": "ECL Season 52: AS Cup #4",
-   "placar": "",
-   "motivo": "a Liquipedia não tem placar desta série (provável W.O. ou adiada) — sem jogo para coletar"
-  },
   {
    "inicio": "2026-12-16T04:00:00+00:00",
    "a": "FlyQuest",
