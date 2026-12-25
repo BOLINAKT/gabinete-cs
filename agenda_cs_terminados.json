@@ -1,63 +1,7 @@
 {
- "atualizado_em": "2026-12-25T01:45:20+00:00",
+ "atualizado_em": "2026-12-25T11:04:17+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "G2 Esports",
-   "time_b": "Legacy",
-   "inicio_utc": "2026-12-04T04:00:00+00:00",
-   "placar": "2-1",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "MOUZ",
-   "time_b": "Nemiga Gaming",
-   "inicio_utc": "2026-12-04T04:00:00+00:00",
-   "placar": "2-1",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "Natus Vincere",
-   "time_b": "Team Vitality",
-   "inicio_utc": "2026-12-04T06:30:00+00:00",
-   "placar": "1-2",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "Team Falcons",
-   "time_b": "Ninjas in Pyjamas",
-   "inicio_utc": "2026-12-04T06:30:00+00:00",
-   "placar": "0-2",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "Fnatic",
-   "time_b": "Sangal Esports",
-   "inicio_utc": "2026-12-04T09:00:00+00:00",
-   "placar": "2-1",
-   "torneio": "Journey Winter 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "Astralis",
-   "time_b": "BB Team",
-   "inicio_utc": "2026-12-04T10:00:00+00:00",
-   "placar": "1-2",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "FUT Esports",
-   "time_b": "Team Spirit",
-   "inicio_utc": "2026-12-04T11:00:00+00:00",
-   "placar": "2-1",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
   {
    "time_a": "BIG",
    "time_b": "Nexus Gaming",

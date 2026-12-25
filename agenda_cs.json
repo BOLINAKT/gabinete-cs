@@ -1,5 +1,5 @@
 {
- "lido_em": "2026-12-25T01:45:19Z",
+ "lido_em": "2026-12-25T11:04:16Z",
  "jogos": [
   {
    "pagina": "CyberClash/Season 3",
@@ -22,26 +22,8 @@
   {
    "pagina": "VOID/Masters/2026",
    "tier": "C",
-   "inicio_utc": "2026-12-25T17:00:00Z",
+   "inicio_utc": "2026-12-26T17:00:00Z",
    "time1": "lvg",
-   "time2": "dqzs",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "VOID/Masters/2026",
-   "tier": "C",
-   "inicio_utc": "2026-12-25T19:00:00Z",
-   "time1": "5star",
-   "time2": "beast gaming",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "VOID/Masters/2026",
-   "tier": "C",
-   "inicio_utc": "2026-12-25T21:00:00Z",
-   "time1": "kaleido gaming",
    "time2": "mos",
    "bo": 3,
    "mapas_jogados": 0
@@ -49,9 +31,27 @@
   {
    "pagina": "VOID/Masters/2026",
    "tier": "C",
-   "inicio_utc": "2026-12-25T23:00:00Z",
-   "time1": "huns",
+   "inicio_utc": "2026-12-26T19:00:00Z",
+   "time1": "5star",
    "time2": "wxm",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "VOID/Masters/2026",
+   "tier": "C",
+   "inicio_utc": "2026-12-26T21:00:00Z",
+   "time1": "dqzs",
+   "time2": "kaleido gaming",
+   "bo": 3,
+   "mapas_jogados": 0
+  },
+  {
+   "pagina": "VOID/Masters/2026",
+   "tier": "C",
+   "inicio_utc": "2026-12-26T23:00:00Z",
+   "time1": "beast gaming",
+   "time2": "huns",
    "bo": 3,
    "mapas_jogados": 0
   },
