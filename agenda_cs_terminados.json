@@ -1,23 +1,7 @@
 {
- "atualizado_em": "2026-12-25T19:01:13+00:00",
+ "atualizado_em": "2026-12-26T01:38:03+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "DENDELE CS",
-   "time_b": "Procyon Team",
-   "inicio_utc": "2026-12-04T22:00:00+00:00",
-   "placar": "2-0",
-   "torneio": "ECL Season 52: SA Cup #4",
-   "leitor": 2
-  },
-  {
-   "time_a": "PaiN Gaming",
-   "time_b": "Galorys",
-   "inicio_utc": "2026-12-04T22:00:00+00:00",
-   "placar": "2-1",
-   "torneio": "ECL Season 52: SA Cup #4",
-   "leitor": 2
-  },
   {
    "time_a": "Nemiga Gaming",
    "time_b": "Legacy",
@@ -1080,6 +1064,14 @@
    "inicio_utc": "2026-12-25T03:00:00+00:00",
    "placar": "2-0",
    "torneio": "VOID Masters 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Team Nemesis",
+   "time_b": "Young27",
+   "inicio_utc": "2026-12-25T17:00:00+00:00",
+   "placar": "0-2",
+   "torneio": "CyberClash Season 3",
    "leitor": 2
   }
  ]
