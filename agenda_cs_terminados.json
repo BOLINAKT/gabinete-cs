@@ -1,39 +1,7 @@
 {
- "atualizado_em": "2026-12-26T01:38:03+00:00",
+ "atualizado_em": "2026-12-26T10:36:14+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "Nemiga Gaming",
-   "time_b": "Legacy",
-   "inicio_utc": "2026-12-05T06:00:00+00:00",
-   "placar": "0-2",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "Ninjas in Pyjamas",
-   "time_b": "Team Vitality",
-   "inicio_utc": "2026-12-05T06:00:00+00:00",
-   "placar": "0-2",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "The One",
-   "time_b": "MOUZ",
-   "inicio_utc": "2026-12-05T08:00:00+00:00",
-   "placar": "2-1",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "Natus Vincere",
-   "time_b": "BB Team",
-   "inicio_utc": "2026-12-05T08:25:00+00:00",
-   "placar": "2-0",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
   {
    "time_a": "Aurora Gaming",
    "time_b": "Team Falcons",
@@ -1072,6 +1040,14 @@
    "inicio_utc": "2026-12-25T17:00:00+00:00",
    "placar": "0-2",
    "torneio": "CyberClash Season 3",
+   "leitor": 2
+  },
+  {
+   "time_a": "Lynn Vision Gaming",
+   "time_b": "Morningstar",
+   "inicio_utc": "2026-12-26T03:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "VOID Masters 2026",
    "leitor": 2
   }
  ]
