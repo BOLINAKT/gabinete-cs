@@ -1,30 +1,12 @@
 {
- "lido_em": "2026-12-26T17:52:52Z",
+ "lido_em": "2026-12-26T22:23:27Z",
  "jogos": [
   {
    "pagina": "CyberClash/Season 3",
    "tier": "C",
-   "inicio_utc": "2026-12-26T15:40:00Z",
-   "time1": "ww team",
+   "inicio_utc": "2026-12-27T12:00:00Z",
+   "time1": "luntiki",
    "time2": "nemesis",
-   "bo": 3,
-   "mapas_jogados": 1
-  },
-  {
-   "pagina": "GLuck Community RAVE/2026",
-   "tier": "C",
-   "inicio_utc": "2026-12-26T18:00:00Z",
-   "time1": "vpp",
-   "time2": "avtostopom po galaktike",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "GLuck Community RAVE/2026",
-   "tier": "C",
-   "inicio_utc": "2026-12-26T18:00:00Z",
-   "time1": "msklaners",
-   "time2": "lunacy team",
    "bo": 3,
    "mapas_jogados": 0
   },

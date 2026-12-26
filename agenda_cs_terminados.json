@@ -1,23 +1,7 @@
 {
- "atualizado_em": "2026-12-26T17:52:54+00:00",
+ "atualizado_em": "2026-12-26T22:23:28+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "BIG",
-   "time_b": "SAW",
-   "inicio_utc": "2026-12-05T18:00:00+00:00",
-   "placar": "2-1",
-   "torneio": "Journey Winter 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "Magic",
-   "time_b": "IC Academy",
-   "inicio_utc": "2026-12-05T18:00:00+00:00",
-   "placar": "2-0",
-   "torneio": "ECL Season 52: EU Cup #13",
-   "leitor": 2
-  },
   {
    "time_a": "Ninjas in Pyjamas",
    "time_b": "Legacy",
@@ -1008,6 +992,14 @@
    "inicio_utc": "2026-12-26T03:00:00+00:00",
    "placar": "2-0",
    "torneio": "VOID Masters 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "WW TEAM",
+   "time_b": "Team Nemesis",
+   "inicio_utc": "2026-12-26T15:40:00+00:00",
+   "placar": "0-2",
+   "torneio": "CyberClash Season 3",
    "leitor": 2
   }
  ]
