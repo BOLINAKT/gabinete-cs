@@ -1,16 +1,16 @@
 {
- "coletado_em": "2026-12-25T20:50:44+00:00",
+ "coletado_em": "2026-12-26T01:44:19+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=100780",
  "partidas": [
   {
    "time_a": "KOMANDA",
    "time_b": "Esport Academy Copenhagen",
-   "p_a": 0.525,
-   "p_b": 0.475,
+   "p_a": 0.52,
+   "p_b": 0.48,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 6034.25779948,
-   "volume": 1484.006081,
+   "spread": 0.02,
+   "liquidez": 8670.7005,
+   "volume": 1746.715631,
    "bo": 3,
    "torneio": "United21 Playoffs",
    "inicio_utc": "2026-12-26 09:00:00+00",
@@ -25,9 +25,9 @@
       "KOMANDA",
       "Esport Academy Copenhagen"
      ],
-     "p1": 0.505,
-     "spread": 0.15,
-     "liquidez": 2018.4528
+     "p1": 0.51,
+     "spread": 0.18,
+     "liquidez": 2176.7165
     },
     {
      "tipo": "child_moneyline",
@@ -39,8 +39,8 @@
       "Esport Academy Copenhagen"
      ],
      "p1": 0.515,
-     "spread": 0.15,
-     "liquidez": 737.2809
+     "spread": 0.19,
+     "liquidez": 2335.3023
     },
     {
      "tipo": "totals",
@@ -53,18 +53,18 @@
      ],
      "p1": 0.45,
      "spread": 0.1,
-     "liquidez": 697.4196
+     "liquidez": 2490.4942
     }
    ]
   },
   {
    "time_a": "Team Shadowkek",
    "time_b": "Team chopper",
-   "p_a": 0.515,
-   "p_b": 0.485,
+   "p_a": 0.525,
+   "p_b": 0.475,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.25,
-   "liquidez": 1515.7375,
+   "spread": 0.27,
+   "liquidez": 1771.7035,
    "volume": 5.0,
    "bo": 3,
    "torneio": "BetBoom Streamers Battle Playoffs",
@@ -80,9 +80,9 @@
       "Team Shadowkek",
       "Team chopper"
      ],
-     "p1": 0.33,
-     "spread": 0.34,
-     "liquidez": 660.3575
+     "p1": 0.355,
+     "spread": 0.29,
+     "liquidez": 718.2877
     },
     {
      "tipo": "child_moneyline",
@@ -93,9 +93,9 @@
       "Team Shadowkek",
       "Team chopper"
      ],
-     "p1": 0.5,
-     "spread": 0.58,
-     "liquidez": 142.445
+     "p1": 0.495,
+     "spread": 0.81,
+     "liquidez": 96.0191
     },
     {
      "tipo": "totals",
@@ -106,9 +106,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.295,
-     "spread": 0.41,
-     "liquidez": 38.9971
+     "p1": 0.3,
+     "spread": 0.4,
+     "liquidez": 47.1893
     }
    ]
   },
@@ -119,8 +119,8 @@
    "p_b": 0.175,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 6410.31260745,
-   "volume": 8181.136071,
+   "liquidez": 25572.34822604,
+   "volume": 18850.175211,
    "bo": 3,
    "torneio": "VOID Masters Group A",
    "inicio_utc": "2026-12-26 03:00:00+00",
@@ -135,9 +135,9 @@
       "Lynn Vision",
       "Morningstar"
      ],
-     "p1": 0.75,
-     "spread": 0.08,
-     "liquidez": 3710.2571
+     "p1": 0.775,
+     "spread": 0.01,
+     "liquidez": 4693.733949
     },
     {
      "tipo": "child_moneyline",
@@ -148,9 +148,9 @@
       "Lynn Vision",
       "Morningstar"
      ],
-     "p1": 0.805,
-     "spread": 0.03,
-     "liquidez": 3406.3625
+     "p1": 0.775,
+     "spread": 0.05,
+     "liquidez": 4589.1384
     },
     {
      "tipo": "totals",
@@ -161,21 +161,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.35,
-     "spread": 0.1,
-     "liquidez": 3039.7102
+     "p1": 0.37,
+     "spread": 0.04,
+     "liquidez": 3889.7951
     }
    ]
   },
   {
    "time_a": "5star",
    "time_b": "Wept Xyloid Melancholy",
-   "p_a": 0.595,
-   "p_b": 0.405,
+   "p_a": 0.49,
+   "p_b": 0.51,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.19,
-   "liquidez": 753.2582,
-   "volume": 0.07,
+   "spread": 0.02,
+   "liquidez": 11400.31882344,
+   "volume": 12427.698959,
    "bo": 3,
    "torneio": "VOID Masters Group B",
    "inicio_utc": "2026-12-26 05:00:00+00",
@@ -190,9 +190,9 @@
       "5star",
       "Wept Xyloid Melancholy"
      ],
-     "p1": 0.485,
-     "spread": 0.83,
-     "liquidez": 227.5759
+     "p1": 0.51,
+     "spread": 0.02,
+     "liquidez": 4073.7619
     },
     {
      "tipo": "child_moneyline",
@@ -203,9 +203,9 @@
       "5star",
       "Wept Xyloid Melancholy"
      ],
-     "p1": 0.5,
-     "spread": 0.86,
-     "liquidez": 212.3904
+     "p1": 0.505,
+     "spread": 0.03,
+     "liquidez": 2509.4537
     },
     {
      "tipo": "totals",
@@ -216,21 +216,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.45,
-     "spread": 0.24,
-     "liquidez": 57.1395
+     "p1": 0.48,
+     "spread": 0.04,
+     "liquidez": 2103.3572
     }
    ]
   },
   {
    "time_a": "Beast Gaming",
    "time_b": "The Huns Esports",
-   "p_a": 0.325,
-   "p_b": 0.675,
+   "p_a": 0.285,
+   "p_b": 0.715,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.07,
-   "liquidez": 525.3627,
-   "volume": 31.25,
+   "spread": 0.01,
+   "liquidez": 7931.39593322,
+   "volume": 133.617761,
    "bo": 3,
    "torneio": "VOID Masters Group B",
    "inicio_utc": "2026-12-26 09:00:00+00",
@@ -245,9 +245,9 @@
       "Beast Gaming",
       "The Huns Esports"
      ],
-     "p1": 0.5,
-     "spread": 0.86,
-     "liquidez": 79.2192
+     "p1": 0.355,
+     "spread": 0.25,
+     "liquidez": 281.772
     },
     {
      "tipo": "child_moneyline",
@@ -258,9 +258,9 @@
       "Beast Gaming",
       "The Huns Esports"
      ],
-     "p1": 0.5,
-     "spread": 0.88,
-     "liquidez": 79.3101
+     "p1": 0.37,
+     "spread": 0.26,
+     "liquidez": 214.6483
     },
     {
      "tipo": "totals",
@@ -271,21 +271,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.43,
-     "spread": 0.24,
-     "liquidez": 54.884
+     "p1": 0.425,
+     "spread": 0.23,
+     "liquidez": 424.355
     }
    ]
   },
   {
    "time_a": "LUNTIKI",
    "time_b": "Young27",
-   "p_a": 0.51,
-   "p_b": 0.49,
+   "p_a": 0.705,
+   "p_b": 0.295,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.8,
-   "liquidez": 101.1794,
-   "volume": null,
+   "spread": 0.01,
+   "liquidez": 8446.63759887,
+   "volume": 5407.924923,
    "bo": 3,
    "torneio": "CyberClash Playoffs",
    "inicio_utc": "2026-12-26 12:00:00+00",
@@ -300,9 +300,9 @@
       "LUNTIKI",
       "Young27"
      ],
-     "p1": 0.5,
-     "spread": 0.86,
-     "liquidez": 78.679
+     "p1": 0.655,
+     "spread": 0.01,
+     "liquidez": 6292.0278
     },
     {
      "tipo": "child_moneyline",
@@ -313,9 +313,9 @@
       "LUNTIKI",
       "Young27"
      ],
-     "p1": 0.5,
-     "spread": 0.86,
-     "liquidez": 78.6788
+     "p1": 0.66,
+     "spread": 0.02,
+     "liquidez": 5961.5111
     },
     {
      "tipo": "totals",
@@ -326,21 +326,34 @@
       "Over",
       "Under"
      ],
-     "p1": 0.5,
-     "spread": 0.88,
-     "liquidez": 7.9991
+     "p1": 0.425,
+     "spread": 0.01,
+     "liquidez": 3731.4322
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: LUN (-1.5) vs Young27 (+1.5)",
+     "grupo": "Map Handicap: LUN (-1.5) vs Young27 (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "LUNTIKI",
+      "Young27"
+     ],
+     "p1": 0.425,
+     "spread": 0.01,
+     "liquidez": 4316.9950404
     }
    ]
   },
   {
    "time_a": "WW Team",
    "time_b": "Team Nemesis",
-   "p_a": 0.265,
-   "p_b": 0.735,
+   "p_a": 0.23,
+   "p_b": 0.77,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.15,
-   "liquidez": 447.1448,
-   "volume": null,
+   "spread": 0.02,
+   "liquidez": 9687.0054,
+   "volume": 207.796116,
    "bo": 3,
    "torneio": "CyberClash Playoffs",
    "inicio_utc": "2026-12-26 15:00:00+00",
@@ -355,9 +368,9 @@
       "WW Team",
       "Team Nemesis"
      ],
-     "p1": 0.36,
-     "spread": 0.2,
-     "liquidez": 237.1536
+     "p1": 0.315,
+     "spread": 0.03,
+     "liquidez": 5845.8089
     },
     {
      "tipo": "child_moneyline",
@@ -368,9 +381,9 @@
       "WW Team",
       "Team Nemesis"
      ],
-     "p1": 0.325,
-     "spread": 0.27,
-     "liquidez": 241.2293
+     "p1": 0.295,
+     "spread": 0.01,
+     "liquidez": 4952.7033324
     },
     {
      "tipo": "totals",
@@ -381,9 +394,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.4,
-     "spread": 0.12,
-     "liquidez": 164.1242
+     "p1": 0.415,
+     "spread": 0.01,
+     "liquidez": 4044.3616
     },
     {
      "tipo": "map_handicap",
@@ -395,8 +408,63 @@
       "WW Team"
      ],
      "p1": 0.495,
-     "spread": 0.09,
-     "liquidez": 134.079
+     "spread": 0.01,
+     "liquidez": 3605.42566338
+    }
+   ]
+  },
+  {
+   "time_a": "Fortress",
+   "time_b": "Invicta",
+   "p_a": 0.44,
+   "p_b": 0.56,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.04,
+   "liquidez": 2972.6964,
+   "volume": 167.292431,
+   "bo": 3,
+   "torneio": "United21 Playoffs",
+   "inicio_utc": "2026-12-26 11:30:00+00",
+   "evento": "cs2-for10-invict1-2026-12-26",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Fortress vs Invicta - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "Fortress",
+      "Invicta"
+     ],
+     "p1": 0.485,
+     "spread": 0.39,
+     "liquidez": 165.5813
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: Fortress vs Invicta - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "Fortress",
+      "Invicta"
+     ],
+     "p1": 0.48,
+     "spread": 0.82,
+     "liquidez": 86.8495
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.455,
+     "spread": 0.23,
+     "liquidez": 427.1754
     }
    ]
   }
