@@ -1,47 +1,7 @@
 {
- "atualizado_em": "2026-12-26T10:36:14+00:00",
+ "atualizado_em": "2026-12-26T17:52:54+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "Aurora Gaming",
-   "time_b": "Team Falcons",
-   "inicio_utc": "2026-12-05T10:50:00+00:00",
-   "placar": "2-1",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "Fnatic",
-   "time_b": "BIG",
-   "inicio_utc": "2026-12-05T11:00:00+00:00",
-   "placar": "0-2",
-   "torneio": "Journey Winter 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "G2 Esports",
-   "time_b": "Team Spirit",
-   "inicio_utc": "2026-12-05T11:25:00+00:00",
-   "placar": "2-0",
-   "torneio": "PGL Major Singapore 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "SAW",
-   "time_b": "B8",
-   "inicio_utc": "2026-12-05T14:00:00+00:00",
-   "placar": "2-0",
-   "torneio": "Journey Winter 2026",
-   "leitor": 2
-  },
-  {
-   "time_a": "Magic",
-   "time_b": "PRIVATE",
-   "inicio_utc": "2026-12-05T14:00:00+00:00",
-   "placar": "2-0",
-   "torneio": "ECL Season 52: EU Cup #13",
-   "leitor": 2
-  },
   {
    "time_a": "BIG",
    "time_b": "SAW",
