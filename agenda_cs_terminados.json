@@ -1,15 +1,7 @@
 {
- "atualizado_em": "2026-12-27T13:55:28+00:00",
+ "atualizado_em": "2026-12-27T20:00:58+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "TYLOO",
-   "time_b": "Kaleido Gaming",
-   "inicio_utc": "2026-12-06T14:00:00+00:00",
-   "placar": "2-0",
-   "torneio": "ECL Season 52: AS Cup #4",
-   "leitor": 2
-  },
   {
    "time_a": "DENDELE CS",
    "time_b": "ShindeN",
@@ -975,6 +967,14 @@
    "time_b": "Team Nemesis",
    "inicio_utc": "2026-12-26T15:40:00+00:00",
    "placar": "0-2",
+   "torneio": "CyberClash Season 3",
+   "leitor": 2
+  },
+  {
+   "time_a": "LUNTIKI",
+   "time_b": "Team Nemesis",
+   "inicio_utc": "2026-12-27T13:00:00+00:00",
+   "placar": "2-0",
    "torneio": "CyberClash Season 3",
    "leitor": 2
   }

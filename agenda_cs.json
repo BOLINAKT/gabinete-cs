@@ -1,24 +1,6 @@
 {
- "lido_em": "2026-12-27T13:55:27Z",
+ "lido_em": "2026-12-27T20:00:57Z",
  "jogos": [
-  {
-   "pagina": "CyberClash/Season 3",
-   "tier": "C",
-   "inicio_utc": "2026-12-27T13:00:00Z",
-   "time1": "luntiki",
-   "time2": "nemesis",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "BetBoom/Streamers Battle/7",
-   "tier": "B",
-   "inicio_utc": "2026-12-27T14:00:00Z",
-   "time1": "team aunkere",
-   "time2": "team shadowkek",
-   "bo": 5,
-   "mapas_jogados": 0
-  },
   {
    "pagina": "VOID/Masters/2026",
    "tier": "C",
