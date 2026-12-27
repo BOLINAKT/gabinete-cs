@@ -1,46 +1,46 @@
 {
- "coletado_em": "2026-12-27T06:31:43+00:00",
+ "coletado_em": "2026-12-27T13:57:11+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=100780",
  "partidas": [
   {
-   "time_a": "Team Shadowkek",
-   "time_b": "Team chopper",
-   "p_a": 0.405,
-   "p_b": 0.595,
+   "time_a": "5star",
+   "time_b": "Morningstar",
+   "p_a": 0.49,
+   "p_b": 0.51,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 7278.54211826,
-   "volume": 3948.548491,
+   "spread": 0.68,
+   "liquidez": 1017.0237,
+   "volume": null,
    "bo": 3,
-   "torneio": "BetBoom Streamers Battle Playoffs",
-   "inicio_utc": "2026-12-27 09:00:00+00",
-   "evento": "cs2-shad-cho2-2026-12-27",
+   "torneio": "VOID Masters Playoffs",
+   "inicio_utc": "2026-12-28 03:00:00+00",
+   "evento": "cs2-5s-mornin-2026-12-27",
    "mercados": [
     {
      "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Team Shadowkek vs Team chopper - Map 1 Winner",
+     "pergunta": "Counter-Strike: 5star vs Morningstar - Map 1 Winner",
      "grupo": "Map 1 Winner",
      "linha": null,
      "lados": [
-      "Team Shadowkek",
-      "Team chopper"
+      "5star",
+      "Morningstar"
      ],
-     "p1": 0.43,
-     "spread": 0.02,
-     "liquidez": 3861.0929
+     "p1": 0.435,
+     "spread": 0.73,
+     "liquidez": 368.6393
     },
     {
      "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Team Shadowkek vs Team chopper - Map 2 Winner",
+     "pergunta": "Counter-Strike: 5star vs Morningstar - Map 2 Winner",
      "grupo": "Map 2 Winner",
      "linha": null,
      "lados": [
-      "Team Shadowkek",
-      "Team chopper"
+      "5star",
+      "Morningstar"
      ],
-     "p1": 0.465,
-     "spread": 0.11,
-     "liquidez": 3701.46
+     "p1": 0.475,
+     "spread": 0.79,
+     "liquidez": 461.5824
     },
     {
      "tipo": "totals",
@@ -51,51 +51,51 @@
       "Over",
       "Under"
      ],
-     "p1": 0.47,
-     "spread": 0.06,
-     "liquidez": 3004.8783
+     "p1": 0.42,
+     "spread": 0.16,
+     "liquidez": 62.5992
     }
    ]
   },
   {
-   "time_a": "Esport Academy Copenhagen",
-   "time_b": "Invicta",
-   "p_a": 0.69,
-   "p_b": 0.31,
+   "time_a": "Lynn Vision",
+   "time_b": "Wept Xyloid Melancholy",
+   "p_a": 0.83,
+   "p_b": 0.17,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 8531.1203,
-   "volume": 979.315706,
+   "spread": 0.12,
+   "liquidez": 1677.78736703,
+   "volume": 17.562673,
    "bo": 3,
-   "torneio": "United21 Playoffs",
-   "inicio_utc": "2026-12-27 09:00:00+00",
-   "evento": "cs2-eac-invict1-2026-12-27",
+   "torneio": "VOID Masters Playoffs",
+   "inicio_utc": "2026-12-28 05:00:00+00",
+   "evento": "cs2-lvg-wxm-2026-12-28",
    "mercados": [
     {
      "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Esport Academy Copenhagen vs Invicta - Map 1 Winner",
+     "pergunta": "Counter-Strike: Lynn Vision vs Wept Xyloid Melancholy - Map 1 Winner",
      "grupo": "Map 1 Winner",
      "linha": null,
      "lados": [
-      "Esport Academy Copenhagen",
-      "Invicta"
+      "Lynn Vision",
+      "Wept Xyloid Melancholy"
      ],
-     "p1": 0.63,
-     "spread": 0.1,
-     "liquidez": 3123.1269
+     "p1": 0.645,
+     "spread": 0.61,
+     "liquidez": 488.7374
     },
     {
      "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Esport Academy Copenhagen vs Invicta - Map 2 Winner",
+     "pergunta": "Counter-Strike: Lynn Vision vs Wept Xyloid Melancholy - Map 2 Winner",
      "grupo": "Map 2 Winner",
      "linha": null,
      "lados": [
-      "Esport Academy Copenhagen",
-      "Invicta"
+      "Lynn Vision",
+      "Wept Xyloid Melancholy"
      ],
-     "p1": 0.635,
-     "spread": 0.09,
-     "liquidez": 3179.2477
+     "p1": 0.67,
+     "spread": 0.54,
+     "liquidez": 535.8254
     },
     {
      "tipo": "totals",
@@ -106,77 +106,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.43,
-     "spread": 0.02,
-     "liquidez": 3337.1092
-    }
-   ]
-  },
-  {
-   "time_a": "LUNTIKI",
-   "time_b": "Team Nemesis",
-   "p_a": 0.355,
-   "p_b": 0.645,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 19265.52277612,
-   "volume": 9400.960055,
-   "bo": 3,
-   "torneio": "CyberClash Playoffs",
-   "inicio_utc": "2026-12-27 12:00:00+00",
-   "evento": "cs2-lun-nem-2026-12-27",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: LUNTIKI vs Team Nemesis - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "LUNTIKI",
-      "Team Nemesis"
-     ],
-     "p1": 0.405,
-     "spread": 0.01,
-     "liquidez": 7373.1123
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: LUNTIKI vs Team Nemesis - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "LUNTIKI",
-      "Team Nemesis"
-     ],
-     "p1": 0.4,
-     "spread": 0.02,
-     "liquidez": 6803.9863
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.445,
-     "spread": 0.01,
-     "liquidez": 5331.7136
-    },
-    {
-     "tipo": "map_handicap",
-     "pergunta": "Map Handicap: NEM (-1.5) vs LUNTIKI (+1.5)",
-     "grupo": "Map Handicap: NEM (-1.5) vs LUNTIKI (+1.5)",
-     "linha": -1.5,
-     "lados": [
-      "Team Nemesis",
-      "LUNTIKI"
-     ],
-     "p1": 0.355,
-     "spread": 0.01,
-     "liquidez": 6315.54846985
+     "p1": 0.37,
+     "spread": 0.26,
+     "liquidez": 24.497
     }
    ]
   }
