@@ -1,12 +1,12 @@
 {
- "lido_em": "2026-12-28T12:18:23Z",
+ "lido_em": "2026-12-28T22:55:23Z",
  "jogos": [
   {
    "pagina": "VOID/Masters/2026",
    "tier": "C",
    "inicio_utc": "2026-12-29T17:00:00Z",
-   "time1": "5star",
-   "time2": "lvg",
+   "time1": "lvg",
+   "time2": "5star",
    "bo": 3,
    "mapas_jogados": 0
   },
@@ -14,8 +14,8 @@
    "pagina": "VOID/Masters/2026",
    "tier": "C",
    "inicio_utc": "2026-12-29T19:00:00Z",
-   "time1": "morningstar",
-   "time2": "wxm",
+   "time1": "wxm",
+   "time2": "morningstar",
    "bo": 3,
    "mapas_jogados": 0
   }

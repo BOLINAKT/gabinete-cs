@@ -1,79 +1,7 @@
 {
- "atualizado_em": "2026-12-28T12:18:24+00:00",
+ "atualizado_em": "2026-12-28T22:55:24+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "Team Nemesis",
-   "time_b": "IC Academy",
-   "inicio_utc": "2026-12-07T14:00:00+00:00",
-   "placar": "0-2",
-   "torneio": "ECL Season 52: EU Cup #14",
-   "leitor": 2
-  },
-  {
-   "time_a": "Virtus.pro",
-   "time_b": "Johnny Speeds",
-   "inicio_utc": "2026-12-07T14:00:00+00:00",
-   "placar": "2-0",
-   "torneio": "ECL Season 52: EU Cup #14",
-   "leitor": 2
-  },
-  {
-   "time_a": "Magic",
-   "time_b": "WhiteBIT Academy",
-   "inicio_utc": "2026-12-07T14:00:00+00:00",
-   "placar": "2-1",
-   "torneio": "ECL Season 52: EU Cup #14",
-   "leitor": 2
-  },
-  {
-   "time_a": "Alliance",
-   "time_b": "Lazer Cats",
-   "inicio_utc": "2026-12-07T14:00:00+00:00",
-   "placar": "0-2",
-   "torneio": "ECL Season 52: EU Cup #14",
-   "leitor": 2
-  },
-  {
-   "time_a": "Team Nemesis",
-   "time_b": "QUAZAR",
-   "inicio_utc": "2026-12-07T18:00:00+00:00",
-   "placar": "2-0",
-   "torneio": "ECL Season 52: EU Cup #14",
-   "leitor": 2
-  },
-  {
-   "time_a": "Virtus.pro",
-   "time_b": "INFINITE",
-   "inicio_utc": "2026-12-07T18:00:00+00:00",
-   "placar": "2-0",
-   "torneio": "ECL Season 52: EU Cup #14",
-   "leitor": 2
-  },
-  {
-   "time_a": "Magic",
-   "time_b": "Lazer Cats",
-   "inicio_utc": "2026-12-07T18:00:00+00:00",
-   "placar": "2-1",
-   "torneio": "ECL Season 52: EU Cup #14",
-   "leitor": 2
-  },
-  {
-   "time_a": "WhiteBIT Academy",
-   "time_b": "Alliance",
-   "inicio_utc": "2026-12-07T18:00:00+00:00",
-   "placar": "2-1",
-   "torneio": "ECL Season 52: EU Cup #14",
-   "leitor": 2
-  },
-  {
-   "time_a": "DENDELE CS",
-   "time_b": "Alka Esports",
-   "inicio_utc": "2026-12-07T22:00:00+00:00",
-   "placar": "2-1",
-   "torneio": "ECL Season 52: SA Cup #4",
-   "leitor": 2
-  },
   {
    "time_a": "Natus Vincere Junior",
    "time_b": "Prestige Esport",
@@ -960,6 +888,14 @@
    "inicio_utc": "2026-12-27T13:00:00+00:00",
    "placar": "2-0",
    "torneio": "CyberClash Season 3",
+   "leitor": 2
+  },
+  {
+   "time_a": "Lynn Vision Gaming",
+   "time_b": "Wept Xyloid Melancholy",
+   "inicio_utc": "2026-12-28T05:30:00+00:00",
+   "placar": "2-0",
+   "torneio": "VOID Masters 2026",
    "leitor": 2
   }
  ]
