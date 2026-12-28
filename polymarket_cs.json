@@ -1,46 +1,46 @@
 {
- "coletado_em": "2026-12-28T03:16:52+00:00",
+ "coletado_em": "2026-12-28T12:24:37+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=100780",
  "partidas": [
   {
-   "time_a": "Lynn Vision",
-   "time_b": "Wept Xyloid Melancholy",
-   "p_a": 0.885,
-   "p_b": 0.115,
+   "time_a": "5star",
+   "time_b": "Lynn Vision",
+   "p_a": 0.24,
+   "p_b": 0.76,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 24910.58159819,
-   "volume": 22561.185353,
+   "spread": 0.02,
+   "liquidez": 4347.32750276,
+   "volume": 1195.311815,
    "bo": 3,
    "torneio": "VOID Masters Playoffs",
-   "inicio_utc": "2026-12-28 05:00:00+00",
-   "evento": "cs2-lvg-wxm-2026-12-28",
+   "inicio_utc": "2026-12-29 03:00:00+00",
+   "evento": "cs2-5s-lvg-2026-12-28",
    "mercados": [
     {
      "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Lynn Vision vs Wept Xyloid Melancholy - Map 1 Winner",
+     "pergunta": "Counter-Strike: 5star vs Lynn Vision - Map 1 Winner",
      "grupo": "Map 1 Winner",
      "linha": null,
      "lados": [
-      "Lynn Vision",
-      "Wept Xyloid Melancholy"
+      "5star",
+      "Lynn Vision"
      ],
-     "p1": 0.78,
-     "spread": 0.02,
-     "liquidez": 3373.2945
+     "p1": 0.315,
+     "spread": 0.11,
+     "liquidez": 2359.7766
     },
     {
      "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Lynn Vision vs Wept Xyloid Melancholy - Map 2 Winner",
+     "pergunta": "Counter-Strike: 5star vs Lynn Vision - Map 2 Winner",
      "grupo": "Map 2 Winner",
      "linha": null,
      "lados": [
-      "Lynn Vision",
-      "Wept Xyloid Melancholy"
+      "5star",
+      "Lynn Vision"
      ],
-     "p1": 0.765,
-     "spread": 0.03,
-     "liquidez": 2855.1366
+     "p1": 0.33,
+     "spread": 0.12,
+     "liquidez": 1213.6097
     },
     {
      "tipo": "totals",
@@ -51,51 +51,51 @@
       "Over",
       "Under"
      ],
-     "p1": 0.335,
-     "spread": 0.01,
-     "liquidez": 1429.5992
+     "p1": 0.395,
+     "spread": 0.17,
+     "liquidez": 511.2859
     }
    ]
   },
   {
-   "time_a": "KOMANDA",
-   "time_b": "Esport Academy Copenhagen",
-   "p_a": 0.54,
-   "p_b": 0.46,
+   "time_a": "Morningstar",
+   "time_b": "Wept Xyloid Melancholy",
+   "p_a": 0.555,
+   "p_b": 0.445,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 8989.0967715,
-   "volume": 1422.418968,
+   "spread": 0.05,
+   "liquidez": 4244.9687,
+   "volume": 30.555661,
    "bo": 3,
-   "torneio": "United21 Playoffs",
-   "inicio_utc": "2026-12-28 09:00:00+00",
-   "evento": "cs2-komand-eac-2026-12-28",
+   "torneio": "VOID Masters Playoffs",
+   "inicio_utc": "2026-12-29 05:00:00+00",
+   "evento": "cs2-mornin-wxm-2026-12-29",
    "mercados": [
     {
      "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: KOMANDA vs Esport Academy Copenhagen - Map 1 Winner",
+     "pergunta": "Counter-Strike: Morningstar vs Wept Xyloid Melancholy - Map 1 Winner",
      "grupo": "Map 1 Winner",
      "linha": null,
      "lados": [
-      "KOMANDA",
-      "Esport Academy Copenhagen"
+      "Morningstar",
+      "Wept Xyloid Melancholy"
      ],
-     "p1": 0.525,
-     "spread": 0.01,
-     "liquidez": 2517.2274
+     "p1": 0.515,
+     "spread": 0.11,
+     "liquidez": 1457.3364
     },
     {
      "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: KOMANDA vs Esport Academy Copenhagen - Map 2 Winner",
+     "pergunta": "Counter-Strike: Morningstar vs Wept Xyloid Melancholy - Map 2 Winner",
      "grupo": "Map 2 Winner",
      "linha": null,
      "lados": [
-      "KOMANDA",
-      "Esport Academy Copenhagen"
+      "Morningstar",
+      "Wept Xyloid Melancholy"
      ],
-     "p1": 0.55,
-     "spread": 0.1,
-     "liquidez": 2492.1816
+     "p1": 0.53,
+     "spread": 0.18,
+     "liquidez": 1614.7273
     },
     {
      "tipo": "totals",
@@ -106,9 +106,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.43,
-     "spread": 0.04,
-     "liquidez": 1174.0348
+     "p1": 0.49,
+     "spread": 0.16,
+     "liquidez": 799.7154
     }
    ]
   }
