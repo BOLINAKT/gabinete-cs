@@ -1,16 +1,16 @@
 {
- "coletado_em": "2026-12-28T12:24:37+00:00",
+ "coletado_em": "2026-12-28T22:57:46+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=100780",
  "partidas": [
   {
    "time_a": "5star",
    "time_b": "Lynn Vision",
-   "p_a": 0.24,
-   "p_b": 0.76,
+   "p_a": 0.22,
+   "p_b": 0.78,
    "fonte_preco": "meio_do_livro",
    "spread": 0.02,
-   "liquidez": 4347.32750276,
-   "volume": 1195.311815,
+   "liquidez": 8739.46834296,
+   "volume": 36576.438823,
    "bo": 3,
    "torneio": "VOID Masters Playoffs",
    "inicio_utc": "2026-12-29 03:00:00+00",
@@ -25,9 +25,9 @@
       "5star",
       "Lynn Vision"
      ],
-     "p1": 0.315,
-     "spread": 0.11,
-     "liquidez": 2359.7766
+     "p1": 0.32,
+     "spread": 0.02,
+     "liquidez": 3909.1631
     },
     {
      "tipo": "child_moneyline",
@@ -38,9 +38,9 @@
       "5star",
       "Lynn Vision"
      ],
-     "p1": 0.33,
-     "spread": 0.12,
-     "liquidez": 1213.6097
+     "p1": 0.3,
+     "spread": 0.08,
+     "liquidez": 2840.4646
     },
     {
      "tipo": "totals",
@@ -51,21 +51,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.395,
-     "spread": 0.17,
-     "liquidez": 511.2859
+     "p1": 0.38,
+     "spread": 0.06,
+     "liquidez": 1882.2264
     }
    ]
   },
   {
    "time_a": "Morningstar",
    "time_b": "Wept Xyloid Melancholy",
-   "p_a": 0.555,
-   "p_b": 0.445,
+   "p_a": 0.525,
+   "p_b": 0.475,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.05,
-   "liquidez": 4244.9687,
-   "volume": 30.555661,
+   "spread": 0.01,
+   "liquidez": 6632.1674327,
+   "volume": 5110.742794,
    "bo": 3,
    "torneio": "VOID Masters Playoffs",
    "inicio_utc": "2026-12-29 05:00:00+00",
@@ -81,8 +81,8 @@
       "Wept Xyloid Melancholy"
      ],
      "p1": 0.515,
-     "spread": 0.11,
-     "liquidez": 1457.3364
+     "spread": 0.03,
+     "liquidez": 3856.3492
     },
     {
      "tipo": "child_moneyline",
@@ -93,9 +93,9 @@
       "Morningstar",
       "Wept Xyloid Melancholy"
      ],
-     "p1": 0.53,
-     "spread": 0.18,
-     "liquidez": 1614.7273
+     "p1": 0.485,
+     "spread": 0.05,
+     "liquidez": 4217.163
     },
     {
      "tipo": "totals",
@@ -106,9 +106,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.49,
-     "spread": 0.16,
-     "liquidez": 799.7154
+     "p1": 0.48,
+     "spread": 0.02,
+     "liquidez": 5732.9668
     }
    ]
   }
