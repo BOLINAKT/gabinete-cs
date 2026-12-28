@@ -1,71 +1,16 @@
 {
- "coletado_em": "2026-12-27T23:14:39+00:00",
+ "coletado_em": "2026-12-28T03:16:52+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=100780",
  "partidas": [
   {
-   "time_a": "5star",
-   "time_b": "Morningstar",
-   "p_a": 0.495,
-   "p_b": 0.505,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 7193.67480408,
-   "volume": 16249.759102,
-   "bo": 3,
-   "torneio": "VOID Masters Playoffs",
-   "inicio_utc": "2026-12-28 03:00:00+00",
-   "evento": "cs2-5s-mornin-2026-12-27",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: 5star vs Morningstar - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "5star",
-      "Morningstar"
-     ],
-     "p1": 0.5,
-     "spread": 0.14,
-     "liquidez": 812.2567
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: 5star vs Morningstar - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "5star",
-      "Morningstar"
-     ],
-     "p1": 0.51,
-     "spread": 0.18,
-     "liquidez": 436.185
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.425,
-     "spread": 0.15,
-     "liquidez": 191.6024
-    }
-   ]
-  },
-  {
    "time_a": "Lynn Vision",
    "time_b": "Wept Xyloid Melancholy",
-   "p_a": 0.81,
-   "p_b": 0.19,
+   "p_a": 0.885,
+   "p_b": 0.115,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 7326.99420891,
-   "volume": 5698.937589,
+   "spread": 0.01,
+   "liquidez": 24910.58159819,
+   "volume": 22561.185353,
    "bo": 3,
    "torneio": "VOID Masters Playoffs",
    "inicio_utc": "2026-12-28 05:00:00+00",
@@ -80,9 +25,9 @@
       "Lynn Vision",
       "Wept Xyloid Melancholy"
      ],
-     "p1": 0.76,
-     "spread": 0.06,
-     "liquidez": 2995.2375
+     "p1": 0.78,
+     "spread": 0.02,
+     "liquidez": 3373.2945
     },
     {
      "tipo": "child_moneyline",
@@ -93,9 +38,9 @@
       "Lynn Vision",
       "Wept Xyloid Melancholy"
      ],
-     "p1": 0.73,
-     "spread": 0.06,
-     "liquidez": 2690.8603
+     "p1": 0.765,
+     "spread": 0.03,
+     "liquidez": 2855.1366
     },
     {
      "tipo": "totals",
@@ -106,9 +51,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.38,
-     "spread": 0.14,
-     "liquidez": 2115.6501
+     "p1": 0.335,
+     "spread": 0.01,
+     "liquidez": 1429.5992
     }
    ]
   },
@@ -119,8 +64,8 @@
    "p_b": 0.46,
    "fonte_preco": "meio_do_livro",
    "spread": 0.02,
-   "liquidez": 7025.18668916,
-   "volume": 1137.694144,
+   "liquidez": 8989.0967715,
+   "volume": 1422.418968,
    "bo": 3,
    "torneio": "United21 Playoffs",
    "inicio_utc": "2026-12-28 09:00:00+00",
@@ -136,8 +81,8 @@
       "Esport Academy Copenhagen"
      ],
      "p1": 0.525,
-     "spread": 0.07,
-     "liquidez": 2988.3144
+     "spread": 0.01,
+     "liquidez": 2517.2274
     },
     {
      "tipo": "child_moneyline",
@@ -149,8 +94,8 @@
       "Esport Academy Copenhagen"
      ],
      "p1": 0.55,
-     "spread": 0.08,
-     "liquidez": 2902.7651
+     "spread": 0.1,
+     "liquidez": 2492.1816
     },
     {
      "tipo": "totals",
@@ -161,9 +106,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.46,
-     "spread": 0.12,
-     "liquidez": 2042.5588
+     "p1": 0.43,
+     "spread": 0.04,
+     "liquidez": 1174.0348
     }
    ]
   }
