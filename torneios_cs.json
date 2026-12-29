@@ -709,8 +709,8 @@
 "tier": "C"
 },
 "5EPLAY/Professional Challenge/Season 2": {
-"fim": "2026-12-27",
-"inicio": "2026-12-24",
+"fim": "2027-02-28",
+"inicio": "2027-02-23",
 "tier": "C"
 },
 "5EPLAY/Streamer Challenger/Season 1": {
@@ -14492,6 +14492,11 @@
 "DACH CS Masters/Season 6/Relegation": {
 "fim": "2026-11-29",
 "inicio": "2026-11-29",
+"tier": "C"
+},
+"DACH CS Masters/Season 7": {
+"fim": "2027-07-03",
+"inicio": "2027-02-22",
 "tier": "C"
 },
 "DAT Team Cup": {
