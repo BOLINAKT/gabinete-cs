@@ -1,16 +1,16 @@
 {
- "coletado_em": "2026-12-29T13:56:45+00:00",
+ "coletado_em": "2026-12-29T21:31:07+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=100780",
  "partidas": [
   {
    "time_a": "Lynn Vision",
    "time_b": "Wept Xyloid Melancholy",
-   "p_a": 0.805,
-   "p_b": 0.195,
+   "p_a": 0.825,
+   "p_b": 0.175,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.03,
-   "liquidez": 4221.74886314,
-   "volume": 565.28699,
+   "spread": 0.01,
+   "liquidez": 6349.2743,
+   "volume": 1758.364674,
    "bo": 3,
    "torneio": "VOID Masters Playoffs",
    "inicio_utc": "2026-12-30 03:00:00+00",
@@ -25,9 +25,9 @@
       "Lynn Vision",
       "Wept Xyloid Melancholy"
      ],
-     "p1": 0.73,
-     "spread": 0.08,
-     "liquidez": 1866.0186
+     "p1": 0.74,
+     "spread": 0.06,
+     "liquidez": 3347.9176
     },
     {
      "tipo": "child_moneyline",
@@ -38,9 +38,9 @@
       "Lynn Vision",
       "Wept Xyloid Melancholy"
      ],
-     "p1": 0.825,
-     "spread": 0.03,
-     "liquidez": 1474.2709
+     "p1": 0.76,
+     "spread": 0.04,
+     "liquidez": 3879.2751
     },
     {
      "tipo": "totals",
@@ -51,131 +51,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.385,
-     "spread": 0.15,
-     "liquidez": 332.8163
-    }
-   ]
-  },
-  {
-   "time_a": "NEXT",
-   "time_b": "Esport Academy Copenhagen",
-   "p_a": 0.055,
-   "p_b": 0.945,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 30464.04156705,
-   "volume": 12500.130141,
-   "bo": 3,
-   "torneio": "United21 Christmas Cup Playoffs",
-   "inicio_utc": "2026-12-29 14:00:00+00",
-   "evento": "cs2-nxt2-eac-2026-12-29",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: NEXT vs Esport Academy Copenhagen - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "NEXT",
-      "Esport Academy Copenhagen"
-     ],
-     "p1": 0.135,
-     "spread": 0.03,
-     "liquidez": 3549.0541
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: NEXT vs Esport Academy Copenhagen - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "NEXT",
-      "Esport Academy Copenhagen"
-     ],
-     "p1": 0.14,
+     "p1": 0.35,
      "spread": 0.06,
-     "liquidez": 4327.340101
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.13,
-     "spread": 0.1,
-     "liquidez": 1895.9731
-    }
-   ]
-  },
-  {
-   "time_a": "KOMANDA",
-   "time_b": "Fortress",
-   "p_a": 0.785,
-   "p_b": 0.215,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 5623.91038864,
-   "volume": 419.387514,
-   "bo": 3,
-   "torneio": "United21 Christmas Cup Playoffs",
-   "inicio_utc": "2026-12-29 16:30:00+00",
-   "evento": "cs2-komand-for10-2026-12-29",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: KOMANDA vs Fortress - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "KOMANDA",
-      "Fortress"
-     ],
-     "p1": 0.66,
-     "spread": 0.1,
-     "liquidez": 845.1859
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: KOMANDA vs Fortress - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "KOMANDA",
-      "Fortress"
-     ],
-     "p1": 0.695,
-     "spread": 0.09,
-     "liquidez": 626.4178
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.375,
-     "spread": 0.03,
-     "liquidez": 1694.6472
+     "liquidez": 2736.8633
     }
    ]
   },
   {
    "time_a": "TOOBISIE",
    "time_b": "BALU TEAM",
-   "p_a": 0.83,
-   "p_b": 0.17,
+   "p_a": 0.915,
+   "p_b": 0.085,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.1,
-   "liquidez": 735.0922,
-   "volume": 79.672863,
+   "spread": 0.03,
+   "liquidez": 4861.8188,
+   "volume": 903.551604,
    "bo": 3,
    "torneio": "United21 Christmas Cup Playoffs",
    "inicio_utc": "2026-12-30 09:00:00+00",
@@ -190,9 +80,9 @@
       "TOOBISIE",
       "BALU TEAM"
      ],
-     "p1": 0.815,
-     "spread": 0.27,
-     "liquidez": 113.5783
+     "p1": 0.79,
+     "spread": 0.14,
+     "liquidez": 378.0902
     },
     {
      "tipo": "child_moneyline",
@@ -203,9 +93,9 @@
       "TOOBISIE",
       "BALU TEAM"
      ],
-     "p1": 0.785,
-     "spread": 0.27,
-     "liquidez": 111.3601
+     "p1": 0.74,
+     "spread": 0.26,
+     "liquidez": 351.7218
     },
     {
      "tipo": "totals",
@@ -216,21 +106,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.33,
-     "spread": 0.32,
-     "liquidez": 43.4688
+     "p1": 0.275,
+     "spread": 0.11,
+     "liquidez": 263.5236
     }
    ]
   },
   {
    "time_a": "Passion Academy",
    "time_b": "HDC LAB",
-   "p_a": 0.565,
-   "p_b": 0.435,
+   "p_a": 0.555,
+   "p_b": 0.445,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.13,
-   "liquidez": 245.83,
-   "volume": null,
+   "spread": 0.07,
+   "liquidez": 2203.7616,
+   "volume": 13.117797,
    "bo": 3,
    "torneio": "United21 Christmas Cup Playoffs",
    "inicio_utc": "2026-12-30 11:30:00+00",
@@ -245,9 +135,9 @@
       "Passion Academy",
       "HDC LAB"
      ],
-     "p1": 0.58,
-     "spread": 0.2,
-     "liquidez": 174.898
+     "p1": 0.55,
+     "spread": 0.22,
+     "liquidez": 742.0882
     },
     {
      "tipo": "child_moneyline",
@@ -258,9 +148,9 @@
       "Passion Academy",
       "HDC LAB"
      ],
-     "p1": 0.59,
-     "spread": 0.16,
-     "liquidez": 118.6713
+     "p1": 0.535,
+     "spread": 0.11,
+     "liquidez": 726.7494
     },
     {
      "tipo": "totals",
@@ -271,20 +161,20 @@
       "Over",
       "Under"
      ],
-     "p1": 0.355,
-     "spread": 0.29,
-     "liquidez": 28.3186
+     "p1": 0.315,
+     "spread": 0.37,
+     "liquidez": 57.7249
     }
    ]
   },
   {
    "time_a": "South Park",
    "time_b": "WIMOK",
-   "p_a": 0.56,
-   "p_b": 0.44,
+   "p_a": 0.645,
+   "p_b": 0.355,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.66,
-   "liquidez": 108.6194,
+   "spread": 0.11,
+   "liquidez": 1799.9578,
    "volume": null,
    "bo": 3,
    "torneio": "United21 Christmas Cup Playoffs",
@@ -300,9 +190,9 @@
       "South Park",
       "WIMOK"
      ],
-     "p1": 0.565,
-     "spread": 0.57,
-     "liquidez": 110.6988
+     "p1": 0.56,
+     "spread": 0.2,
+     "liquidez": 433.3791
     },
     {
      "tipo": "child_moneyline",
@@ -313,9 +203,9 @@
       "South Park",
       "WIMOK"
      ],
-     "p1": 0.565,
-     "spread": 0.57,
-     "liquidez": 111.6284
+     "p1": 0.555,
+     "spread": 0.19,
+     "liquidez": 381.3095
     },
     {
      "tipo": "totals",
@@ -326,21 +216,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.295,
-     "spread": 0.41,
-     "liquidez": 32.7194
+     "p1": 0.44,
+     "spread": 0.08,
+     "liquidez": 250.4502
     }
    ]
   },
   {
    "time_a": "OldMix",
    "time_b": "TheChampionGG",
-   "p_a": 0.475,
-   "p_b": 0.525,
+   "p_a": 0.63,
+   "p_b": 0.37,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.77,
-   "liquidez": 110.119,
-   "volume": null,
+   "spread": 0.2,
+   "liquidez": 514.3501,
+   "volume": 0.07,
    "bo": 3,
    "torneio": "United21 Christmas Cup Playoffs",
    "inicio_utc": "2026-12-30 16:30:00+00",
@@ -355,9 +245,9 @@
       "OldMix",
       "TheChampionGG"
      ],
-     "p1": 0.525,
-     "spread": 0.79,
-     "liquidez": 92.4399
+     "p1": 0.505,
+     "spread": 0.63,
+     "liquidez": 106.7767
     },
     {
      "tipo": "child_moneyline",
@@ -369,8 +259,8 @@
       "TheChampionGG"
      ],
      "p1": 0.5,
-     "spread": 0.78,
-     "liquidez": 98.9981
+     "spread": 0.6,
+     "liquidez": 97.1892
     },
     {
      "tipo": "totals",
@@ -381,9 +271,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.3,
-     "spread": 0.4,
-     "liquidez": 33.4996
+     "p1": 0.385,
+     "spread": 0.15,
+     "liquidez": 91.8324
     }
    ]
   }
