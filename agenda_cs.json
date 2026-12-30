@@ -1,15 +1,6 @@
 {
- "lido_em": "2026-12-30T07:06:19Z",
+ "lido_em": "2026-12-30T17:16:58Z",
  "jogos": [
-  {
-   "pagina": "VOID/Masters/2026",
-   "tier": "C",
-   "inicio_utc": "2026-12-30T17:00:00Z",
-   "time1": "lvg",
-   "time2": "wxm",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
   {
    "pagina": "BLAST/Bounty/2027/Season 1/North America/Open",
    "tier": "C",
@@ -80,24 +71,6 @@
    "time1": "ninefly esports",
    "time2": "seoul",
    "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Douyu Yuyao Mei Jor",
-   "tier": "C",
-   "inicio_utc": "2026-12-31T00:00:00Z",
-   "time1": "fired up",
-   "time2": "wan lai de",
-   "bo": 3,
-   "mapas_jogados": 0
-  },
-  {
-   "pagina": "Douyu Yuyao Mei Jor",
-   "tier": "C",
-   "inicio_utc": "2026-12-31T03:00:00Z",
-   "time1": "shi fen tian",
-   "time2": "plmm",
-   "bo": 5,
    "mapas_jogados": 0
   }
  ]

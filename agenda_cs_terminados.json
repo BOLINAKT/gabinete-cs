@@ -1,23 +1,7 @@
 {
- "atualizado_em": "2026-12-30T07:06:20+00:00",
+ "atualizado_em": "2026-12-30T17:16:59+00:00",
  "fonte": "Liquipedia (CC-BY-SA): Liquipedia:Matches",
  "series": [
-  {
-   "time_a": "WhiteBIT Academy",
-   "time_b": "Team Nemesis",
-   "inicio_utc": "2026-12-09T14:00:00+00:00",
-   "placar": "0-2",
-   "torneio": "ECL Season 52: EU Cup #14",
-   "leitor": 2
-  },
-  {
-   "time_a": "Magic",
-   "time_b": "33",
-   "inicio_utc": "2026-12-09T14:00:00+00:00",
-   "placar": "2-1",
-   "torneio": "ECL Season 52: EU Cup #14",
-   "leitor": 2
-  },
   {
    "time_a": "Team Nemesis",
    "time_b": "Magic",
@@ -838,6 +822,22 @@
    "time_a": "Lynn Vision Gaming",
    "time_b": "5star eSports",
    "inicio_utc": "2026-12-29T03:00:00+00:00",
+   "placar": "0-2",
+   "torneio": "VOID Masters 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "Lynn Vision Gaming",
+   "time_b": "Wept Xyloid Melancholy",
+   "inicio_utc": "2026-12-30T03:00:00+00:00",
+   "placar": "2-0",
+   "torneio": "VOID Masters 2026",
+   "leitor": 2
+  },
+  {
+   "time_a": "5star eSports",
+   "time_b": "Lynn Vision Gaming",
+   "inicio_utc": "2026-12-30T05:00:00+00:00",
    "placar": "0-2",
    "torneio": "VOID Masters 2026",
    "leitor": 2
