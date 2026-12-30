@@ -4658,3 +4658,6 @@
 {"lido_em": "2026-12-29T16:48:24+00:00", "fixtureId": "od174002573611410", "time1": "South Park", "time2": "WIMOK", "inicio_utc": "2026-12-30T14:00:00.000Z", "casa": "polymarket", "mercado": "Série", "odds": [1.471, 2.128]}
 {"lido_em": "2026-12-29T16:48:24+00:00", "fixtureId": "od174002573611410", "time1": "South Park", "time2": "WIMOK", "inicio_utc": "2026-12-30T14:00:00.000Z", "casa": "polymarket", "mercado": "Mapa 1", "odds": [1.205, 1.471]}
 {"lido_em": "2026-12-29T16:48:24+00:00", "fixtureId": "od174002573611410", "time1": "South Park", "time2": "WIMOK", "inicio_utc": "2026-12-30T14:00:00.000Z", "casa": "polymarket", "mercado": "Mapa 2", "odds": [1.205, 1.471]}
+{"lido_em": "2026-12-30T16:35:11+00:00", "fixtureId": "od174002573611400", "time1": "OldMix", "time2": "TheChampionGG", "inicio_utc": "2026-12-30T16:45:00.000Z", "casa": "polymarket", "mercado": "Série", "odds": [1.724, 2.326]}
+{"lido_em": "2026-12-30T16:35:11+00:00", "fixtureId": "od174002573611400", "time1": "OldMix", "time2": "TheChampionGG", "inicio_utc": "2026-12-30T16:45:00.000Z", "casa": "polymarket", "mercado": "Mapa 1", "odds": [1.754, 2.128]}
+{"lido_em": "2026-12-30T16:35:11+00:00", "fixtureId": "od174002573611400", "time1": "OldMix", "time2": "TheChampionGG", "inicio_utc": "2026-12-30T16:45:00.000Z", "casa": "polymarket", "mercado": "Mapa 2", "odds": [1.639, 2.128]}
