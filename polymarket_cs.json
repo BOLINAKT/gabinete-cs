@@ -1,16 +1,16 @@
 {
- "coletado_em": "2026-12-29T21:31:07+00:00",
+ "coletado_em": "2026-12-30T02:12:57+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=100780",
  "partidas": [
   {
    "time_a": "Lynn Vision",
    "time_b": "Wept Xyloid Melancholy",
-   "p_a": 0.825,
-   "p_b": 0.175,
+   "p_a": 0.835,
+   "p_b": 0.165,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 6349.2743,
-   "volume": 1758.364674,
+   "liquidez": 21028.23209104,
+   "volume": 20092.309115,
    "bo": 3,
    "torneio": "VOID Masters Playoffs",
    "inicio_utc": "2026-12-30 03:00:00+00",
@@ -25,9 +25,9 @@
       "Lynn Vision",
       "Wept Xyloid Melancholy"
      ],
-     "p1": 0.74,
-     "spread": 0.06,
-     "liquidez": 3347.9176
+     "p1": 0.745,
+     "spread": 0.01,
+     "liquidez": 6046.609
     },
     {
      "tipo": "child_moneyline",
@@ -38,9 +38,9 @@
       "Lynn Vision",
       "Wept Xyloid Melancholy"
      ],
-     "p1": 0.76,
+     "p1": 0.75,
      "spread": 0.04,
-     "liquidez": 3879.2751
+     "liquidez": 5124.6391
     },
     {
      "tipo": "totals",
@@ -51,21 +51,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.35,
-     "spread": 0.06,
-     "liquidez": 2736.8633
+     "p1": 0.37,
+     "spread": 0.04,
+     "liquidez": 3279.7202
     }
    ]
   },
   {
    "time_a": "TOOBISIE",
    "time_b": "BALU TEAM",
-   "p_a": 0.915,
-   "p_b": 0.085,
+   "p_a": 0.845,
+   "p_b": 0.155,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.03,
-   "liquidez": 4861.8188,
-   "volume": 903.551604,
+   "spread": 0.07,
+   "liquidez": 1710.6456,
+   "volume": 1374.03282,
    "bo": 3,
    "torneio": "United21 Christmas Cup Playoffs",
    "inicio_utc": "2026-12-30 09:00:00+00",
@@ -80,9 +80,9 @@
       "TOOBISIE",
       "BALU TEAM"
      ],
-     "p1": 0.79,
-     "spread": 0.14,
-     "liquidez": 378.0902
+     "p1": 0.76,
+     "spread": 0.1,
+     "liquidez": 394.803
     },
     {
      "tipo": "child_moneyline",
@@ -93,9 +93,9 @@
       "TOOBISIE",
       "BALU TEAM"
      ],
-     "p1": 0.74,
-     "spread": 0.26,
-     "liquidez": 351.7218
+     "p1": 0.735,
+     "spread": 0.15,
+     "liquidez": 293.4068
     },
     {
      "tipo": "totals",
@@ -106,20 +106,20 @@
       "Over",
       "Under"
      ],
-     "p1": 0.275,
-     "spread": 0.11,
-     "liquidez": 263.5236
+     "p1": 0.29,
+     "spread": 0.1,
+     "liquidez": 350.2378
     }
    ]
   },
   {
    "time_a": "Passion Academy",
    "time_b": "HDC LAB",
-   "p_a": 0.555,
-   "p_b": 0.445,
+   "p_a": 0.56,
+   "p_b": 0.44,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.07,
-   "liquidez": 2203.7616,
+   "spread": 0.04,
+   "liquidez": 3034.5428,
    "volume": 13.117797,
    "bo": 3,
    "torneio": "United21 Christmas Cup Playoffs",
@@ -136,8 +136,8 @@
       "HDC LAB"
      ],
      "p1": 0.55,
-     "spread": 0.22,
-     "liquidez": 742.0882
+     "spread": 0.12,
+     "liquidez": 781.4986
     },
     {
      "tipo": "child_moneyline",
@@ -148,9 +148,9 @@
       "Passion Academy",
       "HDC LAB"
      ],
-     "p1": 0.535,
-     "spread": 0.11,
-     "liquidez": 726.7494
+     "p1": 0.545,
+     "spread": 0.21,
+     "liquidez": 615.9556
     },
     {
      "tipo": "totals",
@@ -161,21 +161,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.315,
-     "spread": 0.37,
-     "liquidez": 57.7249
+     "p1": 0.445,
+     "spread": 0.09,
+     "liquidez": 610.287
     }
    ]
   },
   {
    "time_a": "South Park",
    "time_b": "WIMOK",
-   "p_a": 0.645,
-   "p_b": 0.355,
+   "p_a": 0.605,
+   "p_b": 0.395,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.11,
-   "liquidez": 1799.9578,
-   "volume": null,
+   "spread": 0.01,
+   "liquidez": 1813.1668,
+   "volume": 10.0,
    "bo": 3,
    "torneio": "United21 Christmas Cup Playoffs",
    "inicio_utc": "2026-12-30 14:00:00+00",
@@ -190,9 +190,9 @@
       "South Park",
       "WIMOK"
      ],
-     "p1": 0.56,
-     "spread": 0.2,
-     "liquidez": 433.3791
+     "p1": 0.58,
+     "spread": 0.14,
+     "liquidez": 646.231
     },
     {
      "tipo": "child_moneyline",
@@ -203,9 +203,9 @@
       "South Park",
       "WIMOK"
      ],
-     "p1": 0.555,
+     "p1": 0.545,
      "spread": 0.19,
-     "liquidez": 381.3095
+     "liquidez": 590.4179
     },
     {
      "tipo": "totals",
@@ -216,21 +216,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.44,
+     "p1": 0.43,
      "spread": 0.08,
-     "liquidez": 250.4502
+     "liquidez": 351.3149
     }
    ]
   },
   {
    "time_a": "OldMix",
    "time_b": "TheChampionGG",
-   "p_a": 0.63,
-   "p_b": 0.37,
+   "p_a": 0.61,
+   "p_b": 0.39,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.2,
-   "liquidez": 514.3501,
-   "volume": 0.07,
+   "spread": 0.18,
+   "liquidez": 466.5332,
+   "volume": 5.604884,
    "bo": 3,
    "torneio": "United21 Christmas Cup Playoffs",
    "inicio_utc": "2026-12-30 16:30:00+00",
@@ -245,9 +245,9 @@
       "OldMix",
       "TheChampionGG"
      ],
-     "p1": 0.505,
-     "spread": 0.63,
-     "liquidez": 106.7767
+     "p1": 0.455,
+     "spread": 0.49,
+     "liquidez": 102.8897
     },
     {
      "tipo": "child_moneyline",
@@ -258,9 +258,9 @@
       "OldMix",
       "TheChampionGG"
      ],
-     "p1": 0.5,
-     "spread": 0.6,
-     "liquidez": 97.1892
+     "p1": 0.495,
+     "spread": 0.57,
+     "liquidez": 100.0395
     },
     {
      "tipo": "totals",
@@ -271,9 +271,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.385,
-     "spread": 0.15,
-     "liquidez": 91.8324
+     "p1": 0.38,
+     "spread": 0.14,
+     "liquidez": 148.1627
     }
    ]
   }
