@@ -1,126 +1,16 @@
 {
- "coletado_em": "2026-12-30T02:12:57+00:00",
+ "coletado_em": "2026-12-30T09:51:41+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=100780",
  "partidas": [
   {
-   "time_a": "Lynn Vision",
-   "time_b": "Wept Xyloid Melancholy",
-   "p_a": 0.835,
-   "p_b": 0.165,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 21028.23209104,
-   "volume": 20092.309115,
-   "bo": 3,
-   "torneio": "VOID Masters Playoffs",
-   "inicio_utc": "2026-12-30 03:00:00+00",
-   "evento": "cs2-lvg-wxm-2026-12-29",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Lynn Vision vs Wept Xyloid Melancholy - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "Lynn Vision",
-      "Wept Xyloid Melancholy"
-     ],
-     "p1": 0.745,
-     "spread": 0.01,
-     "liquidez": 6046.609
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Lynn Vision vs Wept Xyloid Melancholy - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "Lynn Vision",
-      "Wept Xyloid Melancholy"
-     ],
-     "p1": 0.75,
-     "spread": 0.04,
-     "liquidez": 5124.6391
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.37,
-     "spread": 0.04,
-     "liquidez": 3279.7202
-    }
-   ]
-  },
-  {
-   "time_a": "TOOBISIE",
-   "time_b": "BALU TEAM",
-   "p_a": 0.845,
-   "p_b": 0.155,
-   "fonte_preco": "meio_do_livro",
-   "spread": 0.07,
-   "liquidez": 1710.6456,
-   "volume": 1374.03282,
-   "bo": 3,
-   "torneio": "United21 Christmas Cup Playoffs",
-   "inicio_utc": "2026-12-30 09:00:00+00",
-   "evento": "cs2-toobis-balute-2026-12-30",
-   "mercados": [
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: TOOBISIE vs BALU TEAM - Map 1 Winner",
-     "grupo": "Map 1 Winner",
-     "linha": null,
-     "lados": [
-      "TOOBISIE",
-      "BALU TEAM"
-     ],
-     "p1": 0.76,
-     "spread": 0.1,
-     "liquidez": 394.803
-    },
-    {
-     "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: TOOBISIE vs BALU TEAM - Map 2 Winner",
-     "grupo": "Map 2 Winner",
-     "linha": null,
-     "lados": [
-      "TOOBISIE",
-      "BALU TEAM"
-     ],
-     "p1": 0.735,
-     "spread": 0.15,
-     "liquidez": 293.4068
-    },
-    {
-     "tipo": "totals",
-     "pergunta": "Games Total: O/U 2.5",
-     "grupo": "O/U 2.5 Games",
-     "linha": 2.5,
-     "lados": [
-      "Over",
-      "Under"
-     ],
-     "p1": 0.29,
-     "spread": 0.1,
-     "liquidez": 350.2378
-    }
-   ]
-  },
-  {
    "time_a": "Passion Academy",
    "time_b": "HDC LAB",
-   "p_a": 0.56,
-   "p_b": 0.44,
+   "p_a": 0.545,
+   "p_b": 0.455,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.04,
-   "liquidez": 3034.5428,
-   "volume": 13.117797,
+   "spread": 0.03,
+   "liquidez": 11066.01305164,
+   "volume": 3863.13639,
    "bo": 3,
    "torneio": "United21 Christmas Cup Playoffs",
    "inicio_utc": "2026-12-30 11:30:00+00",
@@ -135,9 +25,9 @@
       "Passion Academy",
       "HDC LAB"
      ],
-     "p1": 0.55,
-     "spread": 0.12,
-     "liquidez": 781.4986
+     "p1": 0.535,
+     "spread": 0.05,
+     "liquidez": 4303.5182
     },
     {
      "tipo": "child_moneyline",
@@ -148,9 +38,9 @@
       "Passion Academy",
       "HDC LAB"
      ],
-     "p1": 0.545,
-     "spread": 0.21,
-     "liquidez": 615.9556
+     "p1": 0.54,
+     "spread": 0.08,
+     "liquidez": 2479.1433
     },
     {
      "tipo": "totals",
@@ -161,21 +51,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.445,
-     "spread": 0.09,
-     "liquidez": 610.287
+     "p1": 0.48,
+     "spread": 0.06,
+     "liquidez": 2183.6413181
     }
    ]
   },
   {
    "time_a": "South Park",
    "time_b": "WIMOK",
-   "p_a": 0.605,
-   "p_b": 0.395,
+   "p_a": 0.54,
+   "p_b": 0.46,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.01,
-   "liquidez": 1813.1668,
-   "volume": 10.0,
+   "spread": 0.02,
+   "liquidez": 10687.1617362,
+   "volume": 3676.705714,
    "bo": 3,
    "torneio": "United21 Christmas Cup Playoffs",
    "inicio_utc": "2026-12-30 14:00:00+00",
@@ -190,9 +80,9 @@
       "South Park",
       "WIMOK"
      ],
-     "p1": 0.58,
-     "spread": 0.14,
-     "liquidez": 646.231
+     "p1": 0.55,
+     "spread": 0.08,
+     "liquidez": 3600.0764
     },
     {
      "tipo": "child_moneyline",
@@ -203,9 +93,9 @@
       "South Park",
       "WIMOK"
      ],
-     "p1": 0.545,
-     "spread": 0.19,
-     "liquidez": 590.4179
+     "p1": 0.535,
+     "spread": 0.07,
+     "liquidez": 3103.8942
     },
     {
      "tipo": "totals",
@@ -216,21 +106,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.43,
-     "spread": 0.08,
-     "liquidez": 351.3149
+     "p1": 0.455,
+     "spread": 0.03,
+     "liquidez": 2223.9804
     }
    ]
   },
   {
    "time_a": "OldMix",
    "time_b": "TheChampionGG",
-   "p_a": 0.61,
-   "p_b": 0.39,
+   "p_a": 0.65,
+   "p_b": 0.35,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.18,
-   "liquidez": 466.5332,
-   "volume": 5.604884,
+   "spread": 0.04,
+   "liquidez": 2275.9848,
+   "volume": 56.127419,
    "bo": 3,
    "torneio": "United21 Christmas Cup Playoffs",
    "inicio_utc": "2026-12-30 16:30:00+00",
@@ -245,9 +135,9 @@
       "OldMix",
       "TheChampionGG"
      ],
-     "p1": 0.455,
-     "spread": 0.49,
-     "liquidez": 102.8897
+     "p1": 0.595,
+     "spread": 0.11,
+     "liquidez": 451.827
     },
     {
      "tipo": "child_moneyline",
@@ -258,9 +148,9 @@
       "OldMix",
       "TheChampionGG"
      ],
-     "p1": 0.495,
-     "spread": 0.57,
-     "liquidez": 100.0395
+     "p1": 0.49,
+     "spread": 0.36,
+     "liquidez": 215.2223
     },
     {
      "tipo": "totals",
@@ -271,9 +161,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.38,
-     "spread": 0.14,
-     "liquidez": 148.1627
+     "p1": 0.395,
+     "spread": 0.11,
+     "liquidez": 1419.6562
     }
    ]
   }
