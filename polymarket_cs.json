@@ -1,46 +1,46 @@
 {
- "coletado_em": "2026-12-30T09:51:41+00:00",
+ "coletado_em": "2026-12-30T17:59:43+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=100780",
  "partidas": [
   {
-   "time_a": "Passion Academy",
-   "time_b": "HDC LAB",
-   "p_a": 0.545,
-   "p_b": 0.455,
+   "time_a": "BIG",
+   "time_b": "1113",
+   "p_a": 0.925,
+   "p_b": 0.075,
    "fonte_preco": "meio_do_livro",
    "spread": 0.03,
-   "liquidez": 11066.01305164,
-   "volume": 3863.13639,
+   "liquidez": 2930.5922,
+   "volume": 77.434474,
    "bo": 3,
-   "torneio": "United21 Christmas Cup Playoffs",
-   "inicio_utc": "2026-12-30 11:30:00+00",
-   "evento": "cs2-psna-hdclab-2026-12-30",
+   "torneio": "RES Showdown Europe Playoffs",
+   "inicio_utc": "2027-01-02 10:00:00+00",
+   "evento": "cs2-big5-1113-2027-01-02",
    "mercados": [
     {
      "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Passion Academy vs HDC LAB - Map 1 Winner",
+     "pergunta": "Counter-Strike: BIG vs 1113 - Map 1 Winner",
      "grupo": "Map 1 Winner",
      "linha": null,
      "lados": [
-      "Passion Academy",
-      "HDC LAB"
+      "BIG",
+      "1113"
      ],
-     "p1": 0.535,
-     "spread": 0.05,
-     "liquidez": 4303.5182
+     "p1": 0.855,
+     "spread": 0.03,
+     "liquidez": 1839.9858
     },
     {
      "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: Passion Academy vs HDC LAB - Map 2 Winner",
+     "pergunta": "Counter-Strike: BIG vs 1113 - Map 2 Winner",
      "grupo": "Map 2 Winner",
      "linha": null,
      "lados": [
-      "Passion Academy",
-      "HDC LAB"
+      "BIG",
+      "1113"
      ],
-     "p1": 0.54,
-     "spread": 0.08,
-     "liquidez": 2479.1433
+     "p1": 0.855,
+     "spread": 0.03,
+     "liquidez": 1617.5421
     },
     {
      "tipo": "totals",
@@ -51,51 +51,64 @@
       "Over",
       "Under"
      ],
-     "p1": 0.48,
-     "spread": 0.06,
-     "liquidez": 2183.6413181
+     "p1": 0.235,
+     "spread": 0.03,
+     "liquidez": 1798.0939
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: BIG (-1.5) vs 1113 (+1.5)",
+     "grupo": "Map Handicap: BIG (-1.5) vs 1113 (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "BIG",
+      "1113"
+     ],
+     "p1": 0.745,
+     "spread": 0.01,
+     "liquidez": 3267.50856292
     }
    ]
   },
   {
-   "time_a": "South Park",
-   "time_b": "WIMOK",
-   "p_a": 0.54,
-   "p_b": 0.46,
+   "time_a": "Inner Circle Esports",
+   "time_b": "Movistar KOI",
+   "p_a": 0.575,
+   "p_b": 0.425,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 10687.1617362,
-   "volume": 3676.705714,
+   "spread": 0.05,
+   "liquidez": 4843.7586664,
+   "volume": 203.146666,
    "bo": 3,
-   "torneio": "United21 Christmas Cup Playoffs",
-   "inicio_utc": "2026-12-30 14:00:00+00",
-   "evento": "cs2-southp-wimok-2026-12-30",
+   "torneio": "RES Showdown Europe Playoffs",
+   "inicio_utc": "2027-01-02 13:00:00+00",
+   "evento": "cs2-ice-koi-2027-01-02",
    "mercados": [
     {
      "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: South Park vs WIMOK - Map 1 Winner",
+     "pergunta": "Counter-Strike: Inner Circle Esports vs Movistar KOI - Map 1 Winner",
      "grupo": "Map 1 Winner",
      "linha": null,
      "lados": [
-      "South Park",
-      "WIMOK"
+      "Inner Circle Esports",
+      "Movistar KOI"
      ],
-     "p1": 0.55,
-     "spread": 0.08,
-     "liquidez": 3600.0764
+     "p1": 0.53,
+     "spread": 0.18,
+     "liquidez": 582.4764
     },
     {
      "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: South Park vs WIMOK - Map 2 Winner",
+     "pergunta": "Counter-Strike: Inner Circle Esports vs Movistar KOI - Map 2 Winner",
      "grupo": "Map 2 Winner",
      "linha": null,
      "lados": [
-      "South Park",
-      "WIMOK"
+      "Inner Circle Esports",
+      "Movistar KOI"
      ],
      "p1": 0.535,
-     "spread": 0.07,
-     "liquidez": 3103.8942
+     "spread": 0.17,
+     "liquidez": 365.8003
     },
     {
      "tipo": "totals",
@@ -107,50 +120,63 @@
       "Under"
      ],
      "p1": 0.455,
-     "spread": 0.03,
-     "liquidez": 2223.9804
+     "spread": 0.13,
+     "liquidez": 280.7561
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: ICE (-1.5) vs Movistar KOI (+1.5)",
+     "grupo": "Map Handicap: ICE (-1.5) vs Movistar KOI (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "Inner Circle Esports",
+      "Movistar KOI"
+     ],
+     "p1": 0.285,
+     "spread": 0.11,
+     "liquidez": 425.4241
     }
    ]
   },
   {
-   "time_a": "OldMix",
-   "time_b": "TheChampionGG",
-   "p_a": 0.65,
-   "p_b": 0.35,
+   "time_a": "DENDELE CS",
+   "time_b": "FAKEDOI",
+   "p_a": 0.905,
+   "p_b": 0.095,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.04,
-   "liquidez": 2275.9848,
-   "volume": 56.127419,
+   "spread": 0.07,
+   "liquidez": 1689.1641,
+   "volume": 7.90986,
    "bo": 3,
-   "torneio": "United21 Christmas Cup Playoffs",
-   "inicio_utc": "2026-12-30 16:30:00+00",
-   "evento": "cs2-oldmix-thecha-2026-12-30",
+   "torneio": "RES Showdown South America Playoffs",
+   "inicio_utc": "2027-01-02 15:00:00+00",
+   "evento": "cs2-dendel-fakedo-2027-01-02",
    "mercados": [
     {
      "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: OldMix vs TheChampionGG - Map 1 Winner",
+     "pergunta": "Counter-Strike: DENDELE CS vs FAKEDOI - Map 1 Winner",
      "grupo": "Map 1 Winner",
      "linha": null,
      "lados": [
-      "OldMix",
-      "TheChampionGG"
+      "DENDELE CS",
+      "FAKEDOI"
      ],
-     "p1": 0.595,
-     "spread": 0.11,
-     "liquidez": 451.827
+     "p1": 0.805,
+     "spread": 0.07,
+     "liquidez": 453.8684
     },
     {
      "tipo": "child_moneyline",
-     "pergunta": "Counter-Strike: OldMix vs TheChampionGG - Map 2 Winner",
+     "pergunta": "Counter-Strike: DENDELE CS vs FAKEDOI - Map 2 Winner",
      "grupo": "Map 2 Winner",
      "linha": null,
      "lados": [
-      "OldMix",
-      "TheChampionGG"
+      "DENDELE CS",
+      "FAKEDOI"
      ],
-     "p1": 0.49,
-     "spread": 0.36,
-     "liquidez": 215.2223
+     "p1": 0.805,
+     "spread": 0.09,
+     "liquidez": 218.4983
     },
     {
      "tipo": "totals",
@@ -161,9 +187,90 @@
       "Over",
       "Under"
      ],
-     "p1": 0.395,
-     "spread": 0.11,
-     "liquidez": 1419.6562
+     "p1": 0.275,
+     "spread": 0.07,
+     "liquidez": 731.3188
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: DEN (-1.5) vs FAKEDOI (+1.5)",
+     "grupo": "Map Handicap: DEN (-1.5) vs FAKEDOI (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "DENDELE CS",
+      "FAKEDOI"
+     ],
+     "p1": 0.68,
+     "spread": 0.08,
+     "liquidez": 753.6597
+    }
+   ]
+  },
+  {
+   "time_a": "fnatic",
+   "time_b": "Johnny Speeds",
+   "p_a": 0.845,
+   "p_b": 0.155,
+   "fonte_preco": "meio_do_livro",
+   "spread": 0.07,
+   "liquidez": 1710.8444,
+   "volume": 10.450544,
+   "bo": 3,
+   "torneio": "RES Showdown Europe Playoffs",
+   "inicio_utc": "2027-01-02 16:00:00+00",
+   "evento": "cs2-fnc-js1-2027-01-02",
+   "mercados": [
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: fnatic vs Johnny Speeds - Map 1 Winner",
+     "grupo": "Map 1 Winner",
+     "linha": null,
+     "lados": [
+      "fnatic",
+      "Johnny Speeds"
+     ],
+     "p1": 0.75,
+     "spread": 0.16,
+     "liquidez": 716.9589
+    },
+    {
+     "tipo": "child_moneyline",
+     "pergunta": "Counter-Strike: fnatic vs Johnny Speeds - Map 2 Winner",
+     "grupo": "Map 2 Winner",
+     "linha": null,
+     "lados": [
+      "fnatic",
+      "Johnny Speeds"
+     ],
+     "p1": 0.81,
+     "spread": 0.2,
+     "liquidez": 709.1162
+    },
+    {
+     "tipo": "totals",
+     "pergunta": "Games Total: O/U 2.5",
+     "grupo": "O/U 2.5 Games",
+     "linha": 2.5,
+     "lados": [
+      "Over",
+      "Under"
+     ],
+     "p1": 0.34,
+     "spread": 0.12,
+     "liquidez": 280.076
+    },
+    {
+     "tipo": "map_handicap",
+     "pergunta": "Map Handicap: FNC (-1.5) vs Johnny Speeds (+1.5)",
+     "grupo": "Map Handicap: FNC (-1.5) vs Johnny Speeds (+1.5)",
+     "linha": -1.5,
+     "lados": [
+      "fnatic",
+      "Johnny Speeds"
+     ],
+     "p1": 0.63,
+     "spread": 0.12,
+     "liquidez": 428.5733
     }
    ]
   }
