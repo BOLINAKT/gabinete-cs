@@ -4365,7 +4365,7 @@
 "tier": "B"
 },
 "BLAST/Bounty/2027/Season 1/North America/Open": {
-"fim": "2026-12-29",
+"fim": "2026-12-30",
 "inicio": "2026-12-29",
 "tier": "C"
 },
@@ -69655,8 +69655,8 @@
 "tier": "B"
 },
 "RLG/RES/Showdown/5/Europe": {
-"fim": "2027-01-03",
-"inicio": "2027-01-01",
+"fim": "2027-01-04",
+"inicio": "2027-01-02",
 "tier": "B"
 },
 "RLG/RES/Showdown/5/Europe/Adria": {
@@ -69684,8 +69684,8 @@
 "tier": "C"
 },
 "RLG/RES/Showdown/5/South America": {
-"fim": "2027-01-03",
-"inicio": "2027-01-01",
+"fim": "2027-01-04",
+"inicio": "2027-01-02",
 "tier": "B"
 },
 "RLG/RES/Showdown/5/South America/Qualifier/1": {
