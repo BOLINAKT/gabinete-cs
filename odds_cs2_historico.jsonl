@@ -103504,3 +103504,5 @@
 {"lido_em": "2026-12-31T21:22:00+00:00", "jogo": 1642712492, "matchup": 1642712492, "tipo": "spread", "periodo": 0, "alternativa": false, "time": null, "unidade": "", "lado": "away", "pontos": 1.5, "americana": -156, "odd": 1.641}
 {"lido_em": "2026-12-31T21:22:00+00:00", "jogo": 1642712492, "matchup": 1642712492, "tipo": "total", "periodo": 0, "alternativa": false, "time": null, "unidade": "", "lado": "over", "pontos": 2.5, "americana": 115, "odd": 2.15}
 {"lido_em": "2026-12-31T21:22:00+00:00", "jogo": 1642712492, "matchup": 1642712492, "tipo": "total", "periodo": 0, "alternativa": false, "time": null, "unidade": "", "lado": "under", "pontos": 2.5, "americana": -148, "odd": 1.6757}
+{"lido_em": "2026-12-31T22:11:26+00:00", "jogo": 1642675807, "matchup": 1642675807, "tipo": "team_total", "periodo": 3, "alternativa": false, "time": "home", "unidade": "", "lado": "over", "pontos": 12.5, "americana": -207, "odd": 1.4831}
+{"lido_em": "2026-12-31T22:11:26+00:00", "jogo": 1642675807, "matchup": 1642675807, "tipo": "team_total", "periodo": 3, "alternativa": false, "time": "home", "unidade": "", "lado": "under", "pontos": 12.5, "americana": 165, "odd": 2.65}
