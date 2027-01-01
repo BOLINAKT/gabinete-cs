@@ -1,16 +1,16 @@
 {
- "coletado_em": "2026-12-31T22:11:25+00:00",
+ "coletado_em": "2027-01-01T03:13:43+00:00",
  "fonte": "https://gamma-api.polymarket.com/events?tag_id=100780",
  "partidas": [
   {
    "time_a": "BIG",
    "time_b": "1113",
-   "p_a": 0.91,
-   "p_b": 0.09,
+   "p_a": 0.915,
+   "p_b": 0.085,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 4769.6705,
-   "volume": 1188.535233,
+   "spread": 0.01,
+   "liquidez": 6950.0224,
+   "volume": 1215.828707,
    "bo": 3,
    "torneio": "RES Showdown Europe Playoffs",
    "inicio_utc": "2027-01-02 10:00:00+00",
@@ -25,9 +25,9 @@
       "BIG",
       "1113"
      ],
-     "p1": 0.84,
-     "spread": 0.02,
-     "liquidez": 4039.0469
+     "p1": 0.835,
+     "spread": 0.03,
+     "liquidez": 4080.6892
     },
     {
      "tipo": "child_moneyline",
@@ -40,7 +40,7 @@
      ],
      "p1": 0.835,
      "spread": 0.01,
-     "liquidez": 3838.5248
+     "liquidez": 3929.2097
     },
     {
      "tipo": "totals",
@@ -51,9 +51,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.235,
-     "spread": 0.03,
-     "liquidez": 1424.6606
+     "p1": 0.24,
+     "spread": 0.02,
+     "liquidez": 1668.9143
     },
     {
      "tipo": "map_handicap",
@@ -66,19 +66,19 @@
      ],
      "p1": 0.735,
      "spread": 0.01,
-     "liquidez": 3826.56576056
+     "liquidez": 4111.19596056
     }
    ]
   },
   {
    "time_a": "Inner Circle Esports",
    "time_b": "Movistar KOI",
-   "p_a": 0.525,
-   "p_b": 0.475,
+   "p_a": 0.56,
+   "p_b": 0.44,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.03,
-   "liquidez": 6526.3988328,
-   "volume": 810.521111,
+   "spread": 0.02,
+   "liquidez": 7215.59423455,
+   "volume": 1231.702172,
    "bo": 3,
    "torneio": "RES Showdown Europe Playoffs",
    "inicio_utc": "2027-01-02 13:00:00+00",
@@ -93,9 +93,9 @@
       "Inner Circle Esports",
       "Movistar KOI"
      ],
-     "p1": 0.48,
-     "spread": 0.1,
-     "liquidez": 1933.2749
+     "p1": 0.5,
+     "spread": 0.04,
+     "liquidez": 2776.8491
     },
     {
      "tipo": "child_moneyline",
@@ -106,9 +106,9 @@
       "Inner Circle Esports",
       "Movistar KOI"
      ],
-     "p1": 0.515,
+     "p1": 0.495,
      "spread": 0.05,
-     "liquidez": 1979.47493268
+     "liquidez": 2589.449
     },
     {
      "tipo": "totals",
@@ -119,9 +119,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.455,
-     "spread": 0.17,
-     "liquidez": 441.6388
+     "p1": 0.445,
+     "spread": 0.09,
+     "liquidez": 1280.1542
     },
     {
      "tipo": "map_handicap",
@@ -132,21 +132,21 @@
       "Inner Circle Esports",
       "Movistar KOI"
      ],
-     "p1": 0.25,
-     "spread": 0.04,
-     "liquidez": 2182.4954
+     "p1": 0.27,
+     "spread": 0.02,
+     "liquidez": 1931.819
     }
    ]
   },
   {
    "time_a": "DENDELE CS",
    "time_b": "FAKEDOI",
-   "p_a": 0.895,
-   "p_b": 0.105,
+   "p_a": 0.885,
+   "p_b": 0.115,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 6607.542289,
-   "volume": 83.03097,
+   "liquidez": 6948.97894506,
+   "volume": 176.756924,
    "bo": 3,
    "torneio": "RES Showdown South America Playoffs",
    "inicio_utc": "2027-01-02 15:00:00+00",
@@ -163,7 +163,7 @@
      ],
      "p1": 0.795,
      "spread": 0.01,
-     "liquidez": 3297.5141
+     "liquidez": 3395.2967
     },
     {
      "tipo": "child_moneyline",
@@ -174,9 +174,9 @@
       "DENDELE CS",
       "FAKEDOI"
      ],
-     "p1": 0.795,
-     "spread": 0.01,
-     "liquidez": 4284.50191901
+     "p1": 0.825,
+     "spread": 0.03,
+     "liquidez": 2946.2652
     },
     {
      "tipo": "totals",
@@ -187,9 +187,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.285,
+     "p1": 0.275,
      "spread": 0.03,
-     "liquidez": 1736.1755
+     "liquidez": 1971.903
     },
     {
      "tipo": "map_handicap",
@@ -200,9 +200,9 @@
       "DENDELE CS",
       "FAKEDOI"
      ],
-     "p1": 0.67,
-     "spread": 0.04,
-     "liquidez": 3457.5192
+     "p1": 0.685,
+     "spread": 0.03,
+     "liquidez": 3742.5793432
     }
    ]
   },
@@ -213,7 +213,7 @@
    "p_b": 0.17,
    "fonte_preco": "meio_do_livro",
    "spread": 0.02,
-   "liquidez": 4632.70172912,
+   "liquidez": 4796.73872912,
    "volume": 84.417345,
    "bo": 3,
    "torneio": "RES Showdown Europe Playoffs",
@@ -229,9 +229,9 @@
       "fnatic",
       "Johnny Speeds"
      ],
-     "p1": 0.725,
-     "spread": 0.05,
-     "liquidez": 1905.6293
+     "p1": 0.735,
+     "spread": 0.03,
+     "liquidez": 2514.1777
     },
     {
      "tipo": "child_moneyline",
@@ -242,9 +242,9 @@
       "fnatic",
       "Johnny Speeds"
      ],
-     "p1": 0.755,
-     "spread": 0.03,
-     "liquidez": 2510.6424
+     "p1": 0.75,
+     "spread": 0.04,
+     "liquidez": 2235.4532
     },
     {
      "tipo": "totals",
@@ -255,9 +255,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.335,
-     "spread": 0.13,
-     "liquidez": 608.9427
+     "p1": 0.35,
+     "spread": 0.08,
+     "liquidez": 613.4874
     },
     {
      "tipo": "map_handicap",
@@ -270,7 +270,7 @@
      ],
      "p1": 0.575,
      "spread": 0.01,
-     "liquidez": 3739.1997
+     "liquidez": 3751.0554
     }
    ]
   },
@@ -281,7 +281,7 @@
    "p_b": 0.23,
    "fonte_preco": "meio_do_livro",
    "spread": 0.02,
-   "liquidez": 10307.2323246,
+   "liquidez": 11302.7936246,
    "volume": 65.349874,
    "bo": 3,
    "torneio": "RES Showdown South America Playoffs",
@@ -297,9 +297,9 @@
       "ShindeN",
       "tao toma"
      ],
-     "p1": 0.655,
-     "spread": 0.03,
-     "liquidez": 4602.8383
+     "p1": 0.66,
+     "spread": 0.02,
+     "liquidez": 4344.306
     },
     {
      "tipo": "child_moneyline",
@@ -312,7 +312,7 @@
      ],
      "p1": 0.705,
      "spread": 0.03,
-     "liquidez": 5486.255
+     "liquidez": 5745.4732
     },
     {
      "tipo": "totals",
@@ -324,8 +324,8 @@
       "Under"
      ],
      "p1": 0.4,
-     "spread": 0.04,
-     "liquidez": 2903.0838
+     "spread": 0.02,
+     "liquidez": 2631.4108
     },
     {
      "tipo": "map_handicap",
@@ -338,7 +338,7 @@
      ],
      "p1": 0.49,
      "spread": 0.02,
-     "liquidez": 4054.4392
+     "liquidez": 4359.3048
     }
    ]
   },
@@ -349,8 +349,8 @@
    "p_b": 0.335,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 9115.73211246,
-   "volume": 1890.293176,
+   "liquidez": 8591.0621065,
+   "volume": 1894.557882,
    "bo": 3,
    "torneio": "RES Showdown Europe Playoffs",
    "inicio_utc": "2027-01-02 19:00:00+00",
@@ -367,7 +367,7 @@
      ],
      "p1": 0.615,
      "spread": 0.03,
-     "liquidez": 4175.4294
+     "liquidez": 4063.803
     },
     {
      "tipo": "child_moneyline",
@@ -378,9 +378,9 @@
       "Virtus.pro",
       "LUNTIKI"
      ],
-     "p1": 0.665,
-     "spread": 0.03,
-     "liquidez": 3028.6566
+     "p1": 0.67,
+     "spread": 0.04,
+     "liquidez": 3364.5283
     },
     {
      "tipo": "totals",
@@ -393,7 +393,7 @@
      ],
      "p1": 0.435,
      "spread": 0.03,
-     "liquidez": 2516.5256
+     "liquidez": 2512.7695
     },
     {
      "tipo": "map_handicap",
@@ -406,19 +406,19 @@
      ],
      "p1": 0.42,
      "spread": 0.02,
-     "liquidez": 5619.3843
+     "liquidez": 5586.8481
     }
    ]
   },
   {
    "time_a": "Imperial",
    "time_b": "DKR",
-   "p_a": 0.9515,
-   "p_b": 0.0485,
+   "p_a": 0.951,
+   "p_b": 0.049,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.013,
-   "liquidez": 6233.55716,
-   "volume": 95.457098,
+   "spread": 0.014,
+   "liquidez": 7312.57559,
+   "volume": 102.457098,
    "bo": 3,
    "torneio": "RES Showdown South America Playoffs",
    "inicio_utc": "2027-01-02 21:00:00+00",
@@ -435,7 +435,7 @@
      ],
      "p1": 0.85,
      "spread": 0.16,
-     "liquidez": 1735.2881
+     "liquidez": 1497.371
     },
     {
      "tipo": "child_moneyline",
@@ -448,7 +448,7 @@
      ],
      "p1": 0.85,
      "spread": 0.16,
-     "liquidez": 1584.9576
+     "liquidez": 1494.4286
     },
     {
      "tipo": "totals",
@@ -459,9 +459,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.25,
-     "spread": 0.34,
-     "liquidez": 390.0317
+     "p1": 0.14,
+     "spread": 0.12,
+     "liquidez": 397.0056
     },
     {
      "tipo": "map_handicap",
@@ -474,19 +474,19 @@
      ],
      "p1": 0.89,
      "spread": 0.08,
-     "liquidez": 3530.0663
+     "liquidez": 3575.297
     }
    ]
   },
   {
    "time_a": "Chinggis Warriors",
    "time_b": "Avengers",
-   "p_a": 0.54,
-   "p_b": 0.46,
+   "p_a": 0.555,
+   "p_b": 0.445,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 5428.1793,
-   "volume": 1504.829615,
+   "spread": 0.01,
+   "liquidez": 6380.77032155,
+   "volume": 1511.407394,
    "bo": 3,
    "torneio": "Asian Champions League Challenger Playoffs",
    "inicio_utc": "2027-01-02 05:00:00+00",
@@ -501,9 +501,9 @@
       "Chinggis Warriors",
       "Avengers"
      ],
-     "p1": 0.54,
+     "p1": 0.53,
      "spread": 0.14,
-     "liquidez": 2523.2075
+     "liquidez": 2219.8497
     },
     {
      "tipo": "child_moneyline",
@@ -514,9 +514,9 @@
       "Chinggis Warriors",
       "Avengers"
      ],
-     "p1": 0.485,
-     "spread": 0.07,
-     "liquidez": 3053.6687
+     "p1": 0.535,
+     "spread": 0.17,
+     "liquidez": 451.7522
     },
     {
      "tipo": "totals",
@@ -527,21 +527,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.47,
-     "spread": 0.12,
-     "liquidez": 1980.3004
+     "p1": 0.48,
+     "spread": 0.1,
+     "liquidez": 638.4973
     }
    ]
   },
   {
    "time_a": "5star",
    "time_b": "The Huns Esports",
-   "p_a": 0.66,
-   "p_b": 0.34,
+   "p_a": 0.655,
+   "p_b": 0.345,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.02,
-   "liquidez": 4022.12169447,
-   "volume": 351.376446,
+   "spread": 0.03,
+   "liquidez": 5854.88534967,
+   "volume": 361.070891,
    "bo": 3,
    "torneio": "Asian Champions League Challenger Playoffs",
    "inicio_utc": "2027-01-02 07:00:00+00",
@@ -556,9 +556,9 @@
       "5star",
       "The Huns Esports"
      ],
-     "p1": 0.61,
-     "spread": 0.3,
-     "liquidez": 606.8345
+     "p1": 0.595,
+     "spread": 0.19,
+     "liquidez": 832.0956
     },
     {
      "tipo": "child_moneyline",
@@ -569,9 +569,9 @@
       "5star",
       "The Huns Esports"
      ],
-     "p1": 0.605,
-     "spread": 0.31,
-     "liquidez": 383.5644
+     "p1": 0.66,
+     "spread": 0.2,
+     "liquidez": 1546.4003
     },
     {
      "tipo": "totals",
@@ -582,9 +582,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.44,
-     "spread": 0.24,
-     "liquidez": 65.8424
+     "p1": 0.43,
+     "spread": 0.22,
+     "liquidez": 80.195
     }
    ]
   },
@@ -595,8 +595,8 @@
    "p_b": 0.065,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 12052.01500902,
-   "volume": 34.053183,
+   "liquidez": 5687.62166504,
+   "volume": 4385.157666,
    "bo": 3,
    "torneio": "Asian Champions League Challenger Playoffs",
    "inicio_utc": "2027-01-02 09:00:00+00",
@@ -611,9 +611,9 @@
       "TYLOO",
       "madlikewizards"
      ],
-     "p1": 0.85,
+     "p1": 0.89,
      "spread": 0.06,
-     "liquidez": 1167.6038
+     "liquidez": 1607.8965
     },
     {
      "tipo": "child_moneyline",
@@ -624,9 +624,9 @@
       "TYLOO",
       "madlikewizards"
      ],
-     "p1": 0.885,
-     "spread": 0.09,
-     "liquidez": 839.5103
+     "p1": 0.88,
+     "spread": 0.08,
+     "liquidez": 1665.6409
     },
     {
      "tipo": "totals",
@@ -637,9 +637,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.2,
-     "spread": 0.18,
-     "liquidez": 75.6719
+     "p1": 0.21,
+     "spread": 0.14,
+     "liquidez": 236.4759
     }
    ]
   },
@@ -650,8 +650,8 @@
    "p_b": 0.36,
    "fonte_preco": "meio_do_livro",
    "spread": 0.02,
-   "liquidez": 8465.45586467,
-   "volume": 210.527358,
+   "liquidez": 8520.84297787,
+   "volume": 251.590145,
    "bo": 3,
    "torneio": "Asian Champions League Challenger Playoffs",
    "inicio_utc": "2027-01-02 11:00:00+00",
@@ -666,9 +666,9 @@
       "NEXVOID",
       "Morningstar"
      ],
-     "p1": 0.585,
-     "spread": 0.03,
-     "liquidez": 2529.6842
+     "p1": 0.6,
+     "spread": 0.04,
+     "liquidez": 3346.4692
     },
     {
      "tipo": "child_moneyline",
@@ -679,9 +679,9 @@
       "NEXVOID",
       "Morningstar"
      ],
-     "p1": 0.6,
-     "spread": 0.12,
-     "liquidez": 2147.7098
+     "p1": 0.585,
+     "spread": 0.05,
+     "liquidez": 3018.7652
     },
     {
      "tipo": "totals",
@@ -692,9 +692,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.445,
-     "spread": 0.13,
-     "liquidez": 1581.442
+     "p1": 0.45,
+     "spread": 0.14,
+     "liquidez": 1712.3317
     }
    ]
   },
@@ -705,8 +705,8 @@
    "p_b": 0.275,
    "fonte_preco": "meio_do_livro",
    "spread": 0.01,
-   "liquidez": 6152.15128665,
-   "volume": 417.126546,
+   "liquidez": 7776.28146752,
+   "volume": 650.523256,
    "bo": 3,
    "torneio": "RES Showdown South America Playoffs",
    "inicio_utc": "2027-01-03 00:00:00+00",
@@ -721,9 +721,9 @@
       "paiN",
       "Telas"
      ],
-     "p1": 0.605,
-     "spread": 0.05,
-     "liquidez": 2313.2047
+     "p1": 0.6,
+     "spread": 0.02,
+     "liquidez": 2690.9213
     },
     {
      "tipo": "child_moneyline",
@@ -734,9 +734,9 @@
       "paiN",
       "Telas"
      ],
-     "p1": 0.665,
-     "spread": 0.05,
-     "liquidez": 2892.8228
+     "p1": 0.675,
+     "spread": 0.03,
+     "liquidez": 3087.4323
     },
     {
      "tipo": "totals",
@@ -748,8 +748,8 @@
       "Under"
      ],
      "p1": 0.435,
-     "spread": 0.05,
-     "liquidez": 2865.4508
+     "spread": 0.03,
+     "liquidez": 2901.529
     },
     {
      "tipo": "map_handicap",
@@ -762,18 +762,18 @@
      ],
      "p1": 0.445,
      "spread": 0.01,
-     "liquidez": 3340.5407
+     "liquidez": 3073.21355708
     }
    ]
   },
   {
    "time_a": "WRAITH PCIFIC",
    "time_b": "Bad Beavers",
-   "p_a": 0.725,
-   "p_b": 0.275,
+   "p_a": 0.76,
+   "p_b": 0.24,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.21,
-   "liquidez": 1219.1134,
+   "spread": 0.12,
+   "liquidez": 1123.6445,
    "volume": null,
    "bo": 3,
    "torneio": "United21 Christmas Cup Playoffs",
@@ -789,9 +789,9 @@
       "WRAITH PCIFIC",
       "Bad Beavers"
      ],
-     "p1": 0.69,
-     "spread": 0.26,
-     "liquidez": 134.125
+     "p1": 0.685,
+     "spread": 0.25,
+     "liquidez": 212.7248
     },
     {
      "tipo": "child_moneyline",
@@ -802,9 +802,9 @@
       "WRAITH PCIFIC",
       "Bad Beavers"
      ],
-     "p1": 0.685,
-     "spread": 0.25,
-     "liquidez": 134.1337
+     "p1": 0.69,
+     "spread": 0.26,
+     "liquidez": 165.5924
     },
     {
      "tipo": "totals",
@@ -815,20 +815,20 @@
       "Over",
       "Under"
      ],
-     "p1": 0.51,
-     "spread": 0.76,
-     "liquidez": 47.0584
+     "p1": 0.38,
+     "spread": 0.4,
+     "liquidez": 86.389
     }
    ]
   },
   {
    "time_a": "Esport Academy Copenhagen",
    "time_b": "KOMANDA",
-   "p_a": 0.395,
-   "p_b": 0.605,
+   "p_a": 0.37,
+   "p_b": 0.63,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.33,
-   "liquidez": 1210.1238,
+   "spread": 0.2,
+   "liquidez": 1235.6476,
    "volume": null,
    "bo": 3,
    "torneio": "United21 Christmas Cup Playoffs",
@@ -844,9 +844,9 @@
       "Esport Academy Copenhagen",
       "KOMANDA"
      ],
-     "p1": 0.395,
-     "spread": 0.27,
-     "liquidez": 136.692
+     "p1": 0.405,
+     "spread": 0.23,
+     "liquidez": 178.9828
     },
     {
      "tipo": "child_moneyline",
@@ -857,9 +857,9 @@
       "Esport Academy Copenhagen",
       "KOMANDA"
      ],
-     "p1": 0.395,
-     "spread": 0.27,
-     "liquidez": 136.7304
+     "p1": 0.425,
+     "spread": 0.19,
+     "liquidez": 172.0702
     },
     {
      "tipo": "totals",
@@ -870,20 +870,20 @@
       "Over",
       "Under"
      ],
-     "p1": 0.505,
-     "spread": 0.77,
-     "liquidez": 47.3592
+     "p1": 0.36,
+     "spread": 0.52,
+     "liquidez": 51.3989
     }
    ]
   },
   {
    "time_a": "TOOBISIE",
    "time_b": "Passion Academy",
-   "p_a": 0.795,
-   "p_b": 0.205,
+   "p_a": 0.73,
+   "p_b": 0.27,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.25,
-   "liquidez": 498.2614,
+   "spread": 0.36,
+   "liquidez": 579.2607,
    "volume": null,
    "bo": 3,
    "torneio": "United21 Christmas Cup Playoffs",
@@ -899,9 +899,9 @@
       "TOOBISIE",
       "Passion Academy"
      ],
-     "p1": 0.75,
-     "spread": 0.32,
-     "liquidez": 126.7475
+     "p1": 0.735,
+     "spread": 0.35,
+     "liquidez": 137.5628
     },
     {
      "tipo": "child_moneyline",
@@ -914,7 +914,7 @@
      ],
      "p1": 0.75,
      "spread": 0.32,
-     "liquidez": 121.6045
+     "liquidez": 142.4419
     },
     {
      "tipo": "totals",
@@ -925,21 +925,21 @@
       "Over",
       "Under"
      ],
-     "p1": 0.51,
-     "spread": 0.86,
-     "liquidez": 25.6996
+     "p1": 0.495,
+     "spread": 0.83,
+     "liquidez": 26.499
     }
    ]
   },
   {
    "time_a": "WIMOK",
    "time_b": "TheChampionGG",
-   "p_a": 0.575,
-   "p_b": 0.425,
+   "p_a": 0.595,
+   "p_b": 0.405,
    "fonte_preco": "meio_do_livro",
-   "spread": 0.17,
-   "liquidez": 515.1805,
-   "volume": null,
+   "spread": 0.21,
+   "liquidez": 616.4235,
+   "volume": 2.02,
    "bo": 3,
    "torneio": "United21 Christmas Cup Playoffs",
    "inicio_utc": "2027-01-03 16:30:00+00",
@@ -954,9 +954,9 @@
       "WIMOK",
       "TheChampionGG"
      ],
-     "p1": 0.56,
-     "spread": 0.22,
-     "liquidez": 141.1285
+     "p1": 0.54,
+     "spread": 0.18,
+     "liquidez": 234.9794
     },
     {
      "tipo": "child_moneyline",
@@ -967,9 +967,9 @@
       "WIMOK",
       "TheChampionGG"
      ],
-     "p1": 0.56,
-     "spread": 0.22,
-     "liquidez": 141.6197
+     "p1": 0.54,
+     "spread": 0.18,
+     "liquidez": 248.8722
     },
     {
      "tipo": "totals",
@@ -980,9 +980,9 @@
       "Over",
       "Under"
      ],
-     "p1": 0.515,
-     "spread": 0.77,
-     "liquidez": 46.5873
+     "p1": 0.475,
+     "spread": 0.41,
+     "liquidez": 56.9992
     }
    ]
   }
